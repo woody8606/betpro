@@ -5,5 +5,108 @@
   "kickoff": "18:30",
   "checked": "17:23"
  },
- "_cache": {}
+ "1651632": {
+  "status": "ok",
+  "h": {
+   "team": "Velez Sarsfield",
+   "changes": 1,
+   "out": [
+    "R. Martinez"
+   ],
+   "xi": [
+    "T. Marchiori",
+    "J. García",
+    "Thiago Silveor",
+    "L. Magallán",
+    "Elías Gómez",
+    "R. Aliendro",
+    "C. Baeza",
+    "M. Pellegrini",
+    "D. Valdés",
+    "M. Lanzini",
+    "R. Martínez"
+   ]
+  },
+  "a": {
+   "team": "Independiente",
+   "changes": 1,
+   "out": [
+    "S. Mele"
+   ],
+   "xi": [
+    "S. Mele",
+    "L. Godoy",
+    "S. Valdez",
+    "J. Arrayago",
+    "N. Banegas",
+    "M. Perez",
+    "I. Marcone",
+    "S. Montiel",
+    "M. Meza",
+    "J. Palais",
+    "F. Tempone"
+   ]
+  },
+  "name": "Velez Sarsfield - Independiente",
+  "kickoff": "23:00",
+  "checked": "22:57"
+ },
+ "_cache": {
+  "438:2026-11-28": {
+   "ids": [
+    534,
+    2473,
+    2561,
+    5343,
+    6028,
+    6411,
+    6704,
+    44435,
+    95314,
+    129896,
+    515537
+   ],
+   "players": [
+    "T. Marchiori",
+    "J. Garcia",
+    "L. Magallan",
+    "L. Cristaldo",
+    "E. Gomez",
+    "R. Aliendro",
+    "C. Baeza",
+    "M. Pellegrini",
+    "D. Valdes",
+    "M. Lanzini",
+    "R. Martinez"
+   ]
+  },
+  "453:2026-11-28": {
+   "ids": [
+    30,
+    2474,
+    5879,
+    35550,
+    61895,
+    119830,
+    265973,
+    560306,
+    560363,
+    599937,
+    669570
+   ],
+   "players": [
+    "S. Mele",
+    "S. Arias",
+    "S. Valdez",
+    "J. Arrayago",
+    "N. Banegas",
+    "M. Perez Curci",
+    "I. Marcone",
+    "S. Montiel",
+    "M. Meza",
+    "J. Palais",
+    "F. Tempone"
+   ]
+  }
+ }
 }
