@@ -33,7 +33,8 @@ def test_app():
     assert not at.exception, at.exception
     print("titlu:", [t.value for t in at.title])
     print("tabele:", len(at.dataframe))
-    at.checkbox(key="mari").uncheck().run()      # datele de test nu sunt din ligi "cunoscute"
+    at.checkbox(key="mari").uncheck()            # datele de test nu sunt din ligi "cunoscute"
+    at.button(key="afiseaza").click().run()      # filtrele se aplica la "Afiseaza"
     assert not at.exception, at.exception
     at.button(key="propune").click().run()
     assert not at.exception, at.exception

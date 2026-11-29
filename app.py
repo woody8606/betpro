@@ -488,17 +488,21 @@ with tab_bilet:
 
     PIETE = {"Over 1.5": "O15", "Over 2.5": "O25", "Over 3.5": "O35", "GG": "GG", "Gazde peste 1.5": "H15",
              "Oaspeti peste 1.5": "A15", "Over 0.5 pauza": "O05HT", "Over 1.5 pauza": "O15HT", "1": "1", "X": "X", "2": "2"}
-    f1, f2, f3 = st.columns([2, 1, 1])
-    alese = f1.multiselect("Piete", list(PIETE), default=["Over 1.5", "Over 2.5", "GG", "Gazde peste 1.5", "Oaspeti peste 1.5"],
-                           key="piete")
-    ora_min = f2.selectbox("De la ora", [f"{h:02d}:00" for h in range(0, 24)], index=0, key="ora_min")
-    doar_verzi = f3.checkbox("Doar ✅", value=True, key="verzi")
-    g1, g2 = st.columns([2, 1])
-    cauta = g1.text_input("Cauta echipa sau liga", "", key="cauta").strip().lower()
-    mari = g2.checkbox("Doar ligi cunoscute", value=True, key="mari",
-                       help="Fara tineret, amatori, rezerve: meciuri pe care uneori nu le gasesti in aplicatia Betfair.")
+    # filtrele se aplica doar cand apesi "Afiseaza" (pe telefon nu se mai reincarca la fiecare atingere)
+    with st.form("filtre_bilet", border=True):
+        alese = st.multiselect("Piete", list(PIETE),
+                               default=["Over 1.5", "Over 2.5", "GG", "Gazde peste 1.5", "Oaspeti peste 1.5"], key="piete")
+        f2, f3 = st.columns(2)
+        ora_min = f2.selectbox("De la ora", [f"{h:02d}:00" for h in range(0, 24)], index=0, key="ora_min")
+        ora_max = f3.selectbox("Pana la ora", [f"{h:02d}:59" for h in range(0, 24)], index=23, key="ora_max")
+        cauta = st.text_input("Cauta echipa sau liga", "", key="cauta").strip().lower()
+        g1, g2 = st.columns(2)
+        doar_verzi = g1.checkbox("Doar ✅", value=True, key="verzi")
+        mari = g2.checkbox("Doar ligi cunoscute", value=True, key="mari",
+                           help="Fara tineret, amatori, rezerve: meciuri pe care uneori nu le gasesti in aplicatia Betfair.")
+        st.form_submit_button("🔍 Afiseaza", type="primary", width="stretch", key="afiseaza")
 
-    pool = [m for m in matches if m["kickoff"] >= ora_min and (not mari or picks.is_known(m))]
+    pool = [m for m in matches if ora_min <= m["kickoff"] <= ora_max and (not mari or picks.is_known(m))]
     opts = {}
     for m in sorted(pool, key=lambda m: (m["kickoff"], m["name"])):
         for mk in [PIETE[x] for x in alese] or BUILD_MARKETS:
@@ -563,7 +567,7 @@ with tab_bilet:
         e = p * o - 1
         mark = "✅" if e >= 0.03 else ("➖" if e >= 0 else "❌")
         txt = (m["name"] + " " + m["league"]).lower()
-        if k not in sel and ((doar_verzi and mark != "✅") or (cauta and cauta not in txt) or m["kickoff"] < ora_min):
+        if k not in sel and ((doar_verzi and mark != "✅") or (cauta and cauta not in txt) or not ora_min <= m["kickoff"] <= ora_max):
             continue
         rows.append({"✔": k in sel, "Ora": m["kickoff"], "Meci": m["name"], "Pariu": label(mk), "Cota": o,
                      "Sansa %": round(100 * p), "Cota corecta": round(1 / p, 2), "": mark, "Liga": m["league"], "_k": k})
