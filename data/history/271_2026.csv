@@ -83,3 +83,6 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1560281,1795359600,2403,2392,Nyiregyhaza,Debreceni VSC,2,6,0,2,0.92,2.29
 1560280,1795368600,576,2390,Budapest Honved,Paks,2,1,1,1,1.65,2.84
 1560286,1795804200,2402,2392,Gyori ETO FC,Debreceni VSC,2,2,1,1,1.09,2.78
+1560290,1795869000,675,576,Vasas,Budapest Honved,2,1,0,1,1.08,0.7
+1560288,1795880700,2396,2255,MTK Budapest,Ujpest,2,3,2,1,0.9,2.0
+1560287,1795889700,2394,2403,Kisvarda FC,Nyiregyhaza,3,2,0,1,1.24,1.75

@@ -150,3 +150,7 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1585830,1795453200,3583,6342,Bodrum FK,Vanspor FK,2,1,0,0
 1585847,1795798800,3577,3597,Ümraniyespor,Manisa F.K.,2,2,0,1
 1585845,1795798800,3605,3578,Sarıyer,İstanbulspor,1,0,1,0
+1585846,1795861800,1002,3583,Sivasspor,Bodrum FK,0,4,0,2
+1585840,1795861800,3584,7395,Bandırmaspor,Batman Petrolspor,1,4,0,1
+1585848,1795870800,6342,1003,Vanspor FK,Bursaspor,1,1,1,1
+1585843,1795881600,7414,6533,Muğlaspor,Mardin 1969,3,0,1,0

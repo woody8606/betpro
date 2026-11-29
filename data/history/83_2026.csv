@@ -176,3 +176,6 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1586313,1795266000,9337,14621,Wacker Burghausen,Ansbach,0,2,0,0
 1586317,1795352400,9332,12893,Nürnberg II,Vilzing,4,2,2,1
 1586328,1795802400,786,1635,TSV 1860 München,FC Schweinfurt 05,4,2,3,0
+1586326,1795870800,1314,9332,SpVgg Unterhaching,Nürnberg II,1,3,0,2
+1586325,1795870800,12849,9330,Schwaben Augsburg,Illertissen,1,1,1,0
+1586324,1795870800,14717,9324,Landsberg,Augsburg II,1,1,0,1

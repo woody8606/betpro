@@ -107,3 +107,6 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1615254,1795363200,24960,9741,Marbelli,Almería II,1,0,1,0
 1615258,1795365000,9743,28108,Ciudad de Torredonjimeno,Cantoria,2,1,0,1
 1615256,1795366800,9751,28107,Motril,Atletico de Marbella,5,0,2,0
+1615266,1795885200,9751,5268,Motril,Melilla,3,0,2,0
+1615260,1795886100,28107,15357,Atletico de Marbella,Alhaurino,0,3,0,3
+1615265,1795888800,9752,9743,Málaga II,Ciudad de Torredonjimeno,4,1,2,0

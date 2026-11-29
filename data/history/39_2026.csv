@@ -110,3 +110,6 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1557473,1795365000,40,33,Liverpool,Manchester United,4,0,2,0,4.39,0.68
 1557469,1795464000,55,45,Brentford,Everton,4,0,2,0,2.61,0.25
 1557485,1795809600,65,49,Nottingham Forest,Chelsea,3,2,1,0,1.54,1.28
+1557484,1795878000,33,55,Manchester United,Brentford,0,4,0,2,2.47,2.42
+1557483,1795878000,63,1346,Leeds,Coventry,3,0,2,0,2.85,0.59
+1557482,1795887000,57,66,Ipswich,Aston Villa,2,2,1,2,0.88,2.24

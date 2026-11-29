@@ -107,3 +107,7 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1614030,1795345200,28101,5258,Martinenc,Cornellà,1,0,1,0
 1614027,1795363200,5250,9677,Badalona,Pobla Mafumet,2,3,0,0
 1614034,1795365000,9683,26542,Vilassar Mar,Vilanova,0,0,0,0
+1614035,1795881600,24574,9683,Atlètic Lleida,Vilassar Mar,0,2,0,1
+1614037,1795884300,26542,9678,Vilanova,San Cristóbal,0,0,0,0
+1614038,1795886100,5258,15345,Cornellà,Montañesa,0,0,0,0
+1614043,1795887900,28102,5250,San Juan Atletico de Montcada,Badalona,4,4,3,3

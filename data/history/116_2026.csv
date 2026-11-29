@@ -231,3 +231,8 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1526037,1795356000,391,385,FC Isloch Minsk R.,Torpedo Zhodino,4,3,2,1
 1526033,1795356000,394,380,Dinamo Minsk,FC Minsk,4,0,1,0
 1526038,1795356000,7808,751,ML Vitebsk,Slavia Mozyr,2,1,0,0
+1526041,1795860000,380,384,FC Minsk,FC Dnepr Mogilev,0,2,0,1
+1526045,1795860000,382,9419,FC Vitebsk,Arsenal,4,1,1,0
+1526039,1795860000,388,391,Bate Borisov,FC Isloch Minsk R.,1,1,0,0
+1526042,1795860000,750,394,Naftan,Dinamo Minsk,1,2,1,2
+1526040,1795860000,3384,7808,Belshina,ML Vitebsk,0,2,0,1

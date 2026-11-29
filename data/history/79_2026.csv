@@ -109,3 +109,7 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1576234,1795350600,1320,159,Energie Cottbus,Hertha BSC,0,4,0,1,1.06,2.4
 1576242,1795800600,176,181,VfL Bochum,SV Darmstadt 98,2,0,0,0,1.98,0.95
 1576245,1795800600,180,171,1. FC Heidenheim,1. FC Nürnberg,3,1,1,1,2.26,1.12
+1576246,1795867200,159,785,Hertha BSC,Karlsruher SC,4,0,1,0,3.71,0.59
+1576249,1795867200,183,186,Dynamo Dresden,FC St. Pauli,2,1,0,0,1.65,1.47
+1576247,1795867200,191,745,Holstein Kiel,1. FC Kaiserslautern,3,0,0,0,3.24,0.5
+1576250,1795894200,1324,166,VfL Osnabrück,Hannover 96,0,1,0,0,0.62,1.35

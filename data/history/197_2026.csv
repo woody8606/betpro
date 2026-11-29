@@ -75,3 +75,6 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1593362,1795366800,553,17991,Olympiakos Piraeus,Iraklis 1908,6,2,2,2,2.6,0.98
 1593365,1795368600,619,5050,PAOK,Kifisia,4,0,1,0,3.42,0.36
 1593359,1795446000,955,1123,Asteras Tripolis,Aris Thessalonikis,0,1,0,0,0.67,0.69
+1593372,1795878000,2110,955,Volos NFC,Asteras Tripolis,0,0,0,0,1.28,0.9
+1593369,1795878000,17991,949,Iraklis 1908,Panetolikos,3,0,1,0,1.87,0.1
+1593370,1795888800,5050,5046,Kifisia,Kalamata,2,2,1,1,2.4,0.91

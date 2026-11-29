@@ -125,3 +125,6 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1582936,1795354200,5964,24556,Union Namur,Stade Mouscronnois,0,0,0.0,0.0
 1582942,1795356000,5770,5917,Crossing Schaerbeek,SG-Tertre-Hautrage,4,2,1.0,1.0
 1582941,1795356000,5836,20403,Jette,RUS Binche,1,0,0.0,0.0
+1582944,1795890600,8461,5964,La Calamine,Union Namur,1,0,1.0,0.0
+1582945,1795892400,5913,5832,Richelle United,Huy,1,1,0.0,0.0
+1582946,1795892400,24556,5836,Stade Mouscronnois,Jette,2,2,1.0,0.0

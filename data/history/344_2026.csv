@@ -208,3 +208,7 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1645548,1795460400,20252,3704,Real Oruro,Guabirá,0,3,0,1
 1645549,1795468500,17762,22266,Universitario de Vinto,Gualberto Villarroel SJ,3,0,0,0
 1645551,1795820400,15702,20252,Independiente Petrolero,Real Oruro,4,1,1,1
+1645550,1795824000,17743,15708,ABB,Real Tomayapo,1,0,1,0
+1645552,1795892400,22266,3708,Gualberto Villarroel SJ,Real Potosí,2,3,1,2
+1645553,1795900500,3704,17762,Guabirá,Universitario de Vinto,0,2,0,1
+1645554,1795908600,3706,3707,Nacional Potosí,Oriente Petrolero,5,0,1,0

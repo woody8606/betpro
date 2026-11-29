@@ -90,3 +90,8 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1575224,1795357800,170,164,FC Augsburg,FSV Mainz 05,3,1,2,0,3.59,1.22
 1575227,1795365000,162,175,Werder Bremen,Hamburger SV,4,0,0,0,1.6,1.6
 1575237,1795807800,162,163,Werder Bremen,Borussia Mönchengladbach,3,3,1,1,1.51,2.73
+1575234,1795876200,164,182,FSV Mainz 05,Union Berlin,2,1,0,1,1.59,0.65
+1575235,1795876200,175,157,Hamburger SV,Bayern München,0,0,0,0,0.69,0.52
+1575238,1795876200,185,174,SC Paderborn 07,FC Schalke 04,8,1,3,0,5.39,1.28
+1575236,1795876200,192,1660,1. FC Köln,SV Elversberg,5,0,3,0,2.46,2.2
+1575231,1795887000,172,169,VfB Stuttgart,Eintracht Frankfurt,2,2,1,1,2.26,1.1
