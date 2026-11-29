@@ -22,7 +22,7 @@ jobs:
         working-directory: desktop
         run: |
           npm install --no-audit --no-fund
-          npx electron-builder --win nsis portable --publish never
+          npx electron-builder --win --publish never
       - name: Publica pe GitHub Releases
         shell: bash
         env:

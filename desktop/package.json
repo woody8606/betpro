@@ -6,7 +6,7 @@
   "main": "main.js",
   "author": "Urs",
   "scripts": {
-    "dist": "electron-builder --win nsis portable --publish never"
+    "dist": "electron-builder --win --publish never"
   },
   "devDependencies": {
     "electron": "31.7.7",
@@ -21,8 +21,20 @@
     ],
     "win": {
       "target": [
-        "nsis",
-        "portable"
+        {
+          "target": "nsis",
+          "arch": [
+            "x64",
+            "ia32"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64",
+            "ia32"
+          ]
+        }
       ],
       "icon": "build/icon.ico"
     },
