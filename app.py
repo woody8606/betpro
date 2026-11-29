@@ -19,9 +19,59 @@ DATA = ROOT / "data"
 
 st.set_page_config(page_title="BET PRO", page_icon="⚽", layout="wide")
 st.markdown("""<style>
-.block-container{padding-top:1rem;padding-left:.8rem;padding-right:.8rem}
-div[data-testid="stMetricValue"]{font-size:1.4rem}
+/* ---- aspect de aplicatie: fara elementele Streamlit ---- */
+#MainMenu, footer, [data-testid="stDecoration"], [data-testid="stStatusWidget"] {display:none !important}
+header[data-testid="stHeader"] {background:transparent; height:0}
+.block-container {padding-top:.6rem; padding-left:.7rem; padding-right:.7rem; max-width:1100px}
+div[data-testid="stMetricValue"] {font-size:1.4rem}
+/* bara de sus */
+.bp-bar {background:#1F388C; color:#fff; border-radius:14px; padding:12px 16px; margin-bottom:10px;
+         display:flex; justify-content:space-between; align-items:center}
+.bp-bar b {font-size:1.35rem; letter-spacing:.5px} .bp-bar b span {color:#FFC928}
+.bp-bar small {opacity:.85}
+/* tab-uri ca butoane mari */
+.stTabs [data-baseweb="tab-list"] {gap:6px; overflow-x:auto; position:sticky; top:0; z-index:5;
+         background:#F3F5FB; padding:4px 0}
+.stTabs [data-baseweb="tab"] {background:#fff; border-radius:999px; padding:8px 14px; border:1px solid #D9DFEE;
+         height:auto; white-space:nowrap}
+.stTabs [aria-selected="true"] {background:#1F388C !important; color:#fff !important; border-color:#1F388C}
+.stTabs [aria-selected="true"] p {color:#fff !important}
+.stTabs [data-baseweb="tab-highlight"], .stTabs [data-baseweb="tab-border"] {display:none}
+/* carduri */
+.bp-grid {display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:10px; margin:6px 0 14px}
+.bp-card {background:#fff; border-radius:14px; padding:12px 14px; border:1px solid #E1E6F2;
+          box-shadow:0 1px 3px rgba(20,32,61,.06)}
+.bp-top {display:flex; justify-content:space-between; font-size:.78rem; color:#5B6683; gap:8px}
+.bp-top span:last-child {text-align:right; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; max-width:65%}
+.bp-match {font-weight:700; font-size:1.02rem; margin:4px 0 8px; line-height:1.25}
+.bp-row {display:flex; justify-content:space-between; align-items:center; gap:8px}
+.bp-bet {background:#EAF0FF; color:#1F388C; font-weight:700; border-radius:999px; padding:4px 10px; font-size:.86rem}
+.bp-odds {font-size:1.5rem; font-weight:800; color:#14203D}
+.bp-odds small {font-size:.7rem; color:#5B6683; font-weight:600; display:block; text-align:right}
+.bp-meta {display:flex; gap:12px; font-size:.8rem; color:#5B6683; margin-top:8px; flex-wrap:wrap}
+.bp-meta b {color:#14203D}
+.bp-flag {font-size:.78rem; margin-top:6px; color:#5B6683}
+.bp-green {border-left:5px solid #1E9E5A} .bp-gold {border-left:5px solid #FFC928} .bp-blue {border-left:5px solid #1F388C}
 </style>""", unsafe_allow_html=True)
+
+
+def _esc(x):
+    import html as _h
+    return _h.escape(str(x))
+
+
+def cards(rows, color="bp-blue"):
+    """rows: dict(ora, liga, meci, pariu, cota, sansa, extra[list of (eticheta, valoare)], flag)"""
+    out = []
+    for r in rows:
+        meta = "".join(f"<span>{_esc(k)} <b>{_esc(v)}</b></span>" for k, v in r.get("extra", []))
+        flag = f"<div class='bp-flag'>{_esc(r['flag'])}</div>" if r.get("flag") and r["flag"] not in ("-", "⏳") else ""
+        out.append(f"<div class='bp-card {color}'><div class='bp-top'><span>🕒 {_esc(r['ora'])}</span>"
+                   f"<span>{_esc(r['liga'])}</span></div><div class='bp-match'>{_esc(r['meci'])}</div>"
+                   f"<div class='bp-row'><span class='bp-bet'>{_esc(r['pariu'])}</span>"
+                   f"<span class='bp-odds'>{r['cota']}<small>cota</small></span></div>"
+                   f"<div class='bp-meta'>{meta}</div>{flag}</div>")
+    st.markdown("<div class='bp-grid'>" + "".join(out) + "</div>", unsafe_allow_html=True)
 
 BUILD_MARKETS = ["O15", "O25", "O35", "GG", "H15", "A15", "O05HT", "O15HT", "O25HT", "1", "X", "2"]
 
@@ -64,7 +114,8 @@ def pct(x):
 
 
 data = load_today()
-st.title("⚽ BET PRO")
+st.markdown("<div class='bp-bar'><b>⚽ BET <span>PRO</span></b><small>" +
+            (f"{data['date']} · actualizat {data['updated']}" if data else "") + "</small></div>", unsafe_allow_html=True)
 if not data:
     st.warning("Inca nu sunt date. Botul ruleaza dimineata pe GitHub.")
     st.stop()
@@ -83,8 +134,7 @@ def _began(m):
 
 
 matches = [m for m in all_matches if not _began(m)]   # Azi / Biletul meu: doar ce n-a inceput
-st.caption(f"{data['date']} · actualizat la {data['updated']} · {len(matches)} meciuri din {data['leagues']} ligi · "
-           "cote Betfair · nicio selectie nu e sigura")
+st.caption(f"{len(matches)} meciuri din {data['leagues']} ligi · cote Betfair · nicio selectie nu e sigura")
 
 tab_azi, tab_live, tab_bilet, tab_scor, tab_jurnal, tab_lotto = st.tabs(["📋 Azi", "🔴 LIVE", "🎟️ Biletul meu", "🎯 Scoruri Yankee", "📒 Jurnal", "🎱 Lotto"])
 
@@ -96,22 +146,20 @@ with tab_azi:
                "⚠️ = o echipa are 5+ schimbari fata de meciul trecut.")
     top = picks.top_picks(matches)
     if top:
-        st.dataframe(pd.DataFrame([{
-            "Ora": c["match"]["kickoff"], "Meci": c["match"]["name"], "Pariu": label(c["mk"]), "Sansa %": pct(c["p"]),
-            "Cota corecta": round(1 / c["p"], 2), "Cota Betfair": c["odds"], "Echipe de start": echipe(c["match"]),
-            "Lipsesc": lips(c["match"]), "Liga": c["match"]["league"]} for c in top]), hide_index=True, width="stretch")
+        cards([dict(ora=c["match"]["kickoff"], liga=c["match"]["league"], meci=c["match"]["name"], pariu=label(c["mk"]),
+                    cota=f"{c['odds']:.2f}", extra=[("Sansa", f"{pct(c['p'])}%"), ("Cota corecta", f"{1 / c['p']:.2f}"),
+                                                     ("Lipsesc", lips(c["match"]))],
+                    flag=echipe(c["match"])) for c in top], "bp-gold")
     else:
         st.info("Acum nu sunt 3 pariuri destul de bune peste cota 2.")
     value, suspect = picks.value_picks(matches)
     st.subheader("Value")
     st.caption("Cota Betfair e peste cota corecta. Avantaj = sansa x cota - 1. Un pariu pe meci, miza mica si egala.")
     if value:
-        st.dataframe(pd.DataFrame([{
-            "Ora": c["match"]["kickoff"], "Meci": c["match"]["name"], "Pariu": label(c["mk"]),
-            "Cota": c["odds"], "Sansa %": pct(c["p"]), "Avantaj %": round(100 * c["edge"], 1),
-            "Echipe de start": echipe(c["match"]), "Lipsesc (gazde/oaspeti)": lips(c["match"]),
-            "Liga": c["match"]["league"]} for c in value]),
-            hide_index=True, width="stretch")
+        cards([dict(ora=c["match"]["kickoff"], liga=c["match"]["league"], meci=c["match"]["name"], pariu=label(c["mk"]),
+                    cota=f"{c['odds']:.2f}", extra=[("Sansa", f"{pct(c['p'])}%"), ("Avantaj", f"+{100 * c['edge']:.0f}%"),
+                                                     ("Lipsesc", lips(c["match"]))],
+                    flag=echipe(c["match"])) for c in value], "bp-green")
     else:
         st.info("Azi nu e niciun value realist.")
     if suspect:
@@ -124,9 +172,9 @@ with tab_azi:
     st.subheader("Sigure jucabile (cota ≥ 1.25)")
     sure = picks.sure_picks(matches)
     if sure:
-        st.dataframe(pd.DataFrame([{
-            "Ora": c["match"]["kickoff"], "Meci": c["match"]["name"], "Pariu": label(c["mk"]), "Sansa %": pct(c["p"]),
-            "Cota corecta": round(1 / c["p"], 2), "Cota": c["odds"]} for c in sure]), hide_index=True, width="stretch")
+        cards([dict(ora=c["match"]["kickoff"], liga=c["match"]["league"], meci=c["match"]["name"], pariu=label(c["mk"]),
+                    cota=f"{c['odds']:.2f}", extra=[("Sansa", f"{pct(c['p'])}%"), ("Cota corecta", f"{1 / c['p']:.2f}")])
+               for c in sure], "bp-blue")
     else:
         st.info("Azi nu e nimic sigur la o cota care sa merite.")
 
