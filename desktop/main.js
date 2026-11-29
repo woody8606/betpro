@@ -5,13 +5,18 @@ const path = require("path");
 const APP_URL = "https://betpro-laamkrsjryitxjuadqeyn2.streamlit.app/?embed_options=light_theme";
 const OK = ["streamlit.app", "streamlit.io", "streamlitusercontent.com"];
 
+// laptopuri mai vechi: placa video poate bloca fereastra -> desenam fara accelerare
+app.disableHardwareAcceleration();
+app.commandLine.appendSwitch("no-sandbox");
+
 function create() {
   const win = new BrowserWindow({
     width: 1280, height: 900, minWidth: 420, minHeight: 600,
     title: "BET PRO", backgroundColor: "#1F388C",
     icon: path.join(__dirname, "build", "icon.png"),
     autoHideMenuBar: true,
-    webPreferences: { contextIsolation: true, sandbox: true },
+    webPreferences: { contextIsolation: true, sandbox: false },
+    show: true,
   });
   Menu.setApplicationMenu(null);
   win.loadURL(APP_URL);
