@@ -21,6 +21,9 @@ def test_app():
     import json
     tj = dst / "today.json"
     js = json.loads(tj.read_text())
+    import datetime as _dt
+    from zoneinfo import ZoneInfo
+    js["date"] = _dt.datetime.now(ZoneInfo("Europe/London")).strftime("%Y-%m-%d")
     for i, m in enumerate(js["matches"]):
         m["kickoff"] = f"23:{10 + i % 50:02d}"
         m.pop("started", None)
