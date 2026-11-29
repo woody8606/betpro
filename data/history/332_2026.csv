@@ -89,3 +89,7 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1551601,1795280400,3552,1120,Zemplín Michalovce,Spartak Trnava,0,1,0,0,-1.0,-1.0
 1551600,1795357800,10534,10542,FK Košice,Skalica,1,1,1,0,2.76,1.6
 1551599,1795366800,2257,10535,Dunajska Streda,Komárno,3,0,2,0,4.59,1.39
+1551607,1795876200,3548,2257,Podbrezová,Dunajska Streda,1,1,0,1,-1.0,-1.0
+1551605,1795876200,10533,3549,Dukla Banská Bystrica,Ružomberok,1,0,0,0,-1.0,-1.0
+1551606,1795876200,10535,3554,Komárno,Žilina,0,3,0,2,-1.0,-1.0
+1551609,1795885200,656,10534,Slovan Bratislava,FK Košice,3,0,0,0,-1.0,-1.0

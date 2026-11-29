@@ -21,9 +21,10 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1647095,1794074400,24810,24806,Flamengo SE,Caninde,0,1,,
 1647098,1794074400,24813,10001,Independente Simão Dias,Frei Paulistano,1,6,,
 1647099,1794160800,24819,10686,Socorro Sport,Estanciano,2,3,0.0,0.0
-1647100,1794333600,13120,24810,América de Pedrinhas,Flamengo SE,0,3,0.0,0.0
 1647102,1794333600,22819,22820,Carmópolis,Olímpico SE,2,2,1.0,1.0
 1647101,1794333600,24806,24818,Caninde,Socorrense,2,1,1.0,0.0
 1647103,1794420000,15605,24813,Maruinense,Independente Simão Dias,1,1,1.0,0.0
 1649966,1794679200,15605,24806,Maruinense,Caninde,2,0,0.0,0.0
 1649965,1794679200,22819,10001,Carmópolis,Frei Paulistano,1,1,1.0,0.0
+1649968,1795284000,10001,22819,Frei Paulistano,Carmópolis,2,1,2.0,1.0
+1649967,1795284000,24806,15605,Caninde,Maruinense,2,4,1.0,2.0

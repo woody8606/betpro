@@ -220,3 +220,5 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1505566,1795359600,2328,5635,Huachipato,Concepción,0,0,0,0
 1505564,1795381200,2315,2994,Colo Colo,U. Catolica,3,0,1,0
 1505567,1795390200,16730,2341,Deportes Limache,D. La Serena,1,2,0,0
+1505573,1795899600,2330,16730,Coquimbo Unido,Deportes Limache,3,1,1,1
+1505572,1795908600,2315,2341,Colo Colo,D. La Serena,2,2,0,1

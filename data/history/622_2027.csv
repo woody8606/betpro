@@ -73,3 +73,5 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1649827,1794772800,2210,12289,Central SC,Ypiranga PE,1,0,0.0,0.0
 1650571,1795287600,12299,7819,Petrolina,América PE,1,0,0.0,0.0
 1650572,1795291200,2210,18319,Central SC,Íbis,2,0,0.0,0.0
+1650573,1795633200,7819,2210,América PE,Central SC,3,2,2.0,1.0
+1650574,1795633200,12299,18319,Petrolina,Íbis,2,2,1.0,1.0
