@@ -2,7 +2,7 @@
 const { app, BrowserWindow, shell, Menu } = require("electron");
 const path = require("path");
 
-const URL = "https://betpro-laamkrsjryitxjuadqeyn2.streamlit.app/?embed_options=light_theme";
+const APP_URL = "https://betpro-laamkrsjryitxjuadqeyn2.streamlit.app/?embed_options=light_theme";
 const OK = ["streamlit.app", "streamlit.io", "streamlitusercontent.com"];
 
 function create() {
@@ -14,7 +14,7 @@ function create() {
     webPreferences: { contextIsolation: true, sandbox: true },
   });
   Menu.setApplicationMenu(null);
-  win.loadURL(URL);
+  win.loadURL(APP_URL);
   win.on("page-title-updated", (e) => { e.preventDefault(); win.setTitle("BET PRO"); });
 
   const external = (url) => {
@@ -31,7 +31,7 @@ function create() {
     win.loadURL("data:text/html;charset=utf-8," + encodeURIComponent(
       "<body style='background:#1F388C;color:#fff;font-family:Segoe UI,Arial;display:flex;align-items:center;" +
       "justify-content:center;height:100vh;text-align:center'><div><h1>⚽ BET PRO</h1>" +
-      "<p>Fara internet sau botul doarme.</p><p><a style='color:#FFC928' href='" + URL + "'>Incearca din nou</a></p></div></body>"));
+      "<p>Fara internet sau botul doarme.</p><p><a style='color:#FFC928' href='" + APP_URL + "'>Incearca din nou</a></p></div></body>"));
   });
 }
 
