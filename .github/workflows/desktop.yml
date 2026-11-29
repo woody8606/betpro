@@ -22,7 +22,7 @@ jobs:
         working-directory: desktop
         run: |
           npm install --no-audit --no-fund
-          npx electron-builder --win portable --publish never
+          npx electron-builder --win nsis portable --publish never
       - name: Publica pe GitHub Releases
         shell: bash
         env:
@@ -30,5 +30,5 @@ jobs:
         run: |
           ls desktop/dist
           gh release delete desktop -y --cleanup-tag || true
-          gh release create desktop desktop/dist/BetPro.exe --title "BET PRO pentru Windows" \
-            --notes "Descarca BetPro.exe si porneste-l (nu trebuie instalat). Daca Windows zice 'Windows protected your PC': More info > Run anyway."
+          gh release create desktop desktop/dist/BetPro-Setup.exe desktop/dist/BetPro.exe --title "BET PRO pentru Windows" \
+            --notes "BetPro-Setup.exe = instalare normala (recomandat). BetPro.exe = varianta portabila. Daca Windows zice 'Windows protected your PC': More info > Run anyway."
