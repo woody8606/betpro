@@ -1,0 +1,21 @@
+{
+  "name": "betpro",
+  "productName": "BET PRO",
+  "version": "1.0.0",
+  "description": "BET PRO - botul de pariuri al lui Urs",
+  "main": "main.js",
+  "author": "Urs",
+  "scripts": { "dist": "electron-builder --win portable --publish never" },
+  "devDependencies": {
+    "electron": "31.7.7",
+    "electron-builder": "24.13.3"
+  },
+  "build": {
+    "appId": "uk.betpro.desktop",
+    "productName": "BET PRO",
+    "artifactName": "BetPro.exe",
+    "files": ["main.js", "build/icon.png"],
+    "win": { "target": "portable", "icon": "build/icon.ico" },
+    "portable": { "artifactName": "BetPro.exe" }
+  }
+}
