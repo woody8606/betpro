@@ -60,12 +60,25 @@ div[data-testid="stMetricValue"] {font-size:1.4rem}
 .lv-chip {background:#F3F5FB; border:1px solid #E1E6F2; border-radius:8px; padding:4px 8px; font-size:.8rem}
 .lv-chip.ok {background:#D7F5DF; border-color:#7FD88F} .lv-chip.no {background:#FBE0E3; border-color:#F4A3AD}
 div[data-testid="stCheckbox"] {margin-bottom:-6px}
+div[role="radiogroup"] {gap:6px; flex-wrap:wrap}
+div[role="radiogroup"] label {background:#fff; border:1px solid #D9DFEE; border-radius:999px; padding:4px 12px; margin:0}
 </style>""", unsafe_allow_html=True)
 
 
 def _esc(x):
     import html as _h
     return _h.escape(str(x))
+
+
+SORT_OPTS = ["🕒 Ora", "📈 Sansa %", "💰 Cota"]
+
+
+def sort_picks(lst, how):
+    if how == "📈 Sansa %":
+        return sorted(lst, key=lambda c: -c["p"])
+    if how == "💰 Cota":
+        return sorted(lst, key=lambda c: -c["odds"])
+    return sorted(lst, key=lambda c: c["match"]["kickoff"])
 
 
 def cards(rows, color="bp-blue"):
@@ -148,11 +161,12 @@ tab_azi, tab_live, tab_bilet, tab_scor, tab_jurnal, tab_lotto = st.tabs(["📋 A
 
 # ---------------------------------------------------------------- AZI
 with tab_azi:
+    sort_how = st.radio("Sorteaza dupa", SORT_OPTS, horizontal=True, key="sort_azi")
     st.subheader("⭐ TOP ale zilei")
     st.caption("3-5 pariuri simple la cota peste 2, cu sansa cea mai mare, verificate cu Pinnacle. Aceeasi miza pe fiecare. "
                "Echipe de start: ⏳ = inca neanuntate (apar cu ~1 ora inainte), ✅ = fara rotatie mare, "
                "⚠️ = o echipa are 5+ schimbari fata de meciul trecut.")
-    top = picks.top_picks(matches)
+    top = sort_picks(picks.top_picks(matches), sort_how)
     if top:
         cards([dict(ora=c["match"]["kickoff"], liga=c["match"]["league"], meci=c["match"]["name"], pariu=label(c["mk"]),
                     cota=f"{c['odds']:.2f}", extra=[("Sansa", f"{pct(c['p'])}%"), ("Cota corecta", f"{1 / c['p']:.2f}"),
@@ -161,6 +175,7 @@ with tab_azi:
     else:
         st.info("Acum nu sunt 3 pariuri destul de bune peste cota 2.")
     value, suspect = picks.value_picks(matches)
+    value = sort_picks(value, sort_how)
     st.subheader("Value")
     st.caption("Cota Betfair e peste cota corecta. Avantaj = sansa x cota - 1. Un pariu pe meci, miza mica si egala.")
     if value:
@@ -178,7 +193,7 @@ with tab_azi:
                 for c in suspect]), hide_index=True, width="stretch")
 
     st.subheader("Sigure jucabile (cota ≥ 1.25)")
-    sure = picks.sure_picks(matches)
+    sure = sort_picks(picks.sure_picks(matches), sort_how)
     if sure:
         cards([dict(ora=c["match"]["kickoff"], liga=c["match"]["league"], meci=c["match"]["name"], pariu=label(c["mk"]),
                     cota=f"{c['odds']:.2f}", extra=[("Sansa", f"{pct(c['p'])}%"), ("Cota corecta", f"{1 / c['p']:.2f}")])
@@ -388,7 +403,16 @@ with tab_live:
                    "da PESTE cota corecta. Bifeaza ⭐ la meciurile pe care le joci: urca sus. Se actualizeaza singur la minut.")
         show = [f for f in fx if f["fixture"]["status"]["short"] == "1H" or f["fixture"]["id"] in marked]
         show += [f for f in extra if f["fixture"]["id"] in marked and f not in show]
-        show.sort(key=lambda f: (f["fixture"]["id"] not in marked, -(f["fixture"]["status"].get("elapsed") or 0)))
+        lv_how = st.radio("Sorteaza dupa", ["🕒 Minut", "📈 Sansa 0.5 pauza", "📈 Sansa 1.5 pauza"], horizontal=True,
+                          key="sort_live")
+        _mk = {"📈 Sansa 0.5 pauza": "O05HT", "📈 Sansa 1.5 pauza": "O15HT"}.get(lv_how)
+
+        def _lv_key(f):
+            if _mk:
+                pv = calc(f)[0][_mk]
+                return (f["fixture"]["id"] not in marked, -(pv if 0.005 < pv < 0.995 else -1))
+            return (f["fixture"]["id"] not in marked, -(f["fixture"]["status"].get("elapsed") or 0))
+        show.sort(key=_lv_key)
         new_marked = set()
         if show:
             mine_cards = []
@@ -736,10 +760,12 @@ with tab_scor:
     if not sc:
         st.info("Azi nu mai sunt meciuri din ligile mari care n-au inceput.")
     else:
+        sc_how = st.radio("Sorteaza dupa", ["📈 Sansa %", "🕒 Ora"], horizontal=True, key="sort_scor")
+        sc_show = sorted(sc[:15], key=lambda r: r["kickoff"]) if sc_how == "🕒 Ora" else sc[:15]
         cards([dict(ora=r["kickoff"], liga=r["league"], meci=r["name"], pariu=r["groups"][0][1],
                     cota=f"{1 / r['groups'][0][2]:.2f}",
                     extra=[("Sansa", f"{100 * r['groups'][0][2]:.0f}%"),
-                           ("A doua", f"{r['groups'][1][1]} · {1 / r['groups'][1][2]:.2f}")]) for r in sc[:15]], "bp-blue")
+                           ("A doua", f"{r['groups'][1][1]} · {1 / r['groups'][1][2]:.2f}")]) for r in sc_show], "bp-blue")
         st.caption("Pe carduri: cota CORECTA (a botului). Joaca doar daca Betfair da peste ea.")
         names = {f"{r['kickoff']} {r['name']}": r for r in sc}
         chosen = st.multiselect("Alege 4 meciuri pentru Yankee", list(names), default=list(names)[:4], max_selections=4,
