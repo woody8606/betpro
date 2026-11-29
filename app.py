@@ -51,7 +51,15 @@ div[data-testid="stMetricValue"] {font-size:1.4rem}
 .bp-meta {display:flex; gap:12px; font-size:.8rem; color:#5B6683; margin-top:8px; flex-wrap:wrap}
 .bp-meta b {color:#14203D}
 .bp-flag {font-size:.78rem; margin-top:6px; color:#5B6683}
-.bp-green {border-left:5px solid #1E9E5A} .bp-gold {border-left:5px solid #FFC928} .bp-blue {border-left:5px solid #1F388C}
+.bp-green {border-left:5px solid #1E9E5A} .bp-red {border-left:5px solid #E5383B} .bp-gold {border-left:5px solid #FFC928} .bp-blue {border-left:5px solid #1F388C}
+.lv-min {background:#E5383B; color:#fff; border-radius:999px; padding:1px 8px; font-weight:700}
+.lv-score {display:grid; grid-template-columns:1fr auto 1fr; gap:8px; align-items:center; margin:8px 0; font-weight:600}
+.lv-score span:last-child {text-align:right}
+.lv-score b {font-size:1.6rem; background:#14203D; color:#fff; border-radius:8px; padding:2px 10px}
+.lv-chips {display:flex; flex-wrap:wrap; gap:6px}
+.lv-chip {background:#F3F5FB; border:1px solid #E1E6F2; border-radius:8px; padding:4px 8px; font-size:.8rem}
+.lv-chip.ok {background:#D7F5DF; border-color:#7FD88F} .lv-chip.no {background:#FBE0E3; border-color:#F4A3AD}
+div[data-testid="stCheckbox"] {margin-bottom:-6px}
 </style>""", unsafe_allow_html=True)
 
 
@@ -358,50 +366,51 @@ with tab_live:
         allfx = {f["fixture"]["id"]: f for f in fx + extra}
         mine_box = st.container()          # aici apar meciurile bifate
 
-        rows = []
-        for f in fx + [f for f in extra if f["fixture"]["id"] in marked]:
+        def chip(lbl, v):
+            cls = "ok" if v == "✅" else "no" if v == "❌" else ""
+            return f"<span class='lv-chip {cls}'>{_esc(lbl)} <b>{_esc(v)}</b></span>"
+
+        def live_card(f, starred):
             st_ = f["fixture"]["status"]
-            p, cn = calc(f)
+            g = f.get("goals") or {}
+            p, _ = calc(f)
             final = st_["short"] in ("FT", "AET", "PEN")
-            row = {"_fid": f["fixture"]["id"], "Min": 90 if final else int(st_.get("elapsed") or 0), "Meci": title(f),
-                   "O0.5 pauza": c(p["O05HT"]), "O1.5 pauza": c(p["O15HT"]), "O2.5 pauza": c(p["O25HT"]),
-                   "GG pauza": c(p["GGHT"])}
-            row["_rep1"] = st_["short"] == "1H"
-            rows.append(row)
-        st.caption("Bifeaza ⭐ in stanga la meciurile pe care le joci: urca sus, in 'Meciurile mele' (verde = iesit, rosu = pierdut). "
-                   "Sansa botului acum · cota corecta. Joaca doar daca Betfair LIVE da PESTE cota corecta. "
-                   "Se actualizeaza singur la fiecare minut. Aici apar doar meciurile din prima repriza.")
-        # ⭐ = meciurile mele (bifate cu mouse-ul), pastrate in adresa paginii
-        if rows:
-            df = pd.DataFrame(rows)
-            df.insert(0, "⭐", df["_fid"].isin(marked))
-            df = df[df["⭐"] | df["_rep1"]]                      # pauza si repriza 2 dispar (raman doar cele bifate)
-            df = df.sort_values(["⭐", "Min"], ascending=[False, False]).reset_index(drop=True)
-            ed = st.data_editor(df, hide_index=True, width="stretch", disabled=[c for c in df.columns if c != "⭐"],
-                                column_config={"_fid": None, "_rep1": None,
-                                               "⭐": st.column_config.CheckboxColumn("⭐", help="Bifeaza meciurile pe care le joci"),
-                                               "Min": st.column_config.NumberColumn("Min", format="%d'")})
-            new_marked = set(int(x) for x in ed.loc[ed["⭐"], "_fid"])
-            # meciurile bifate care s-au terminat raman pana le debifezi
+            mn = "Final" if final else ("Pauza" if st_["short"] == "HT" else f"{int(st_.get('elapsed') or 0)}'")
+            chips = "".join(chip(l, c(p[k])) for l, k in (("0.5 pauza", "O05HT"), ("1.5 pauza", "O15HT"),
+                                                          ("2.5 pauza", "O25HT"), ("GG pauza", "GGHT")))
+            return (f"<div class='bp-card {'bp-gold' if starred else 'bp-blue'}'>"
+                    f"<div class='bp-top'><span class='lv-min'>{_esc(mn)}</span><span>{_esc(f['league']['name'])}</span></div>"
+                    f"<div class='lv-score'><span>{_esc(f['teams']['home']['name'])}</span>"
+                    f"<b>{g.get('home', 0)} - {g.get('away', 0)}</b><span>{_esc(f['teams']['away']['name'])}</span></div>"
+                    f"<div class='lv-chips'>{chips}</div></div>")
+
+        st.caption("Pe fiecare pariu: sansa botului acum · cota corecta (✅ iesit, ❌ pierdut). Joaca doar daca Betfair LIVE "
+                   "da PESTE cota corecta. Bifeaza ⭐ la meciurile pe care le joci: urca sus. Se actualizeaza singur la minut.")
+        show = [f for f in fx if f["fixture"]["status"]["short"] == "1H" or f["fixture"]["id"] in marked]
+        show += [f for f in extra if f["fixture"]["id"] in marked and f not in show]
+        show.sort(key=lambda f: (f["fixture"]["id"] not in marked, -(f["fixture"]["status"].get("elapsed") or 0)))
+        new_marked = set()
+        if show:
+            mine_cards = []
+            for f in show:
+                fid = f["fixture"]["id"]
+                star = st.checkbox(f"⭐ {title(f)}", value=fid in marked, key=f"lv_{fid}")
+                if star:
+                    new_marked.add(fid)
+                    mine_cards.append(live_card(f, True))
+                else:
+                    st.markdown(live_card(f, False), unsafe_allow_html=True)
+            if mine_cards:
+                with mine_box:
+                    st.markdown("**⭐ Meciurile mele**")
+                    st.markdown("<div class='bp-grid'>" + "".join(mine_cards) + "</div>", unsafe_allow_html=True)
             if new_marked != marked:
                 try:
                     st.query_params["m"] = ",".join(map(str, sorted(new_marked)))
                 except Exception:
                     pass
-            mine = ed[ed["⭐"]].drop(columns=["⭐", "_fid", "_rep1"])
-            if len(mine):
-                def paint(v):
-                    if v == "✅":
-                        return "background-color:#7fd88f;color:#111;font-weight:700"
-                    if v == "❌":
-                        return "background-color:#f4a3ad;color:#111"
-                    return "background-color:#fff2b3;color:#111"
-                with mine_box:
-                    st.markdown("**⭐ Meciurile mele**")
-                    st.dataframe(mine.style.map(paint), hide_index=True, width="stretch",
-                                 column_config={"Min": st.column_config.NumberColumn("Min", format="%d'")})
         else:
-            st.info("Acum nu se joaca niciun meci analizat de bot.")
+            st.info("Acum nu se joaca niciun meci analizat de bot in prima repriza.")
 
         # ---- Yankee: 4 meciuri din prima repriza (11 pariuri: 6 duble, 4 triple, 1 de 4)
         st.subheader("🎰 Yankee recomandat (4 meciuri)")
@@ -422,9 +431,9 @@ with tab_live:
         if len(legs) < 4:
             st.info("Acum nu sunt 4 meciuri potrivite in primele 30 de minute. Se reface singur la fiecare minut.")
         else:
-            st.dataframe(pd.DataFrame([{"Min": f"{c['mn']}'", "Meci": title(c["f"]), "Pariu": LAB[c["mk"]],
-                                        "Sansa": f"{c['p']:.0%}", "Cota minima Betfair": round(1 / c["p"], 2)}
-                                       for c in legs]), hide_index=True, width="stretch")
+            cards([dict(ora=f"{c_['mn']}'", liga=c_["f"]["league"]["name"], meci=title(c_["f"]), pariu=LAB[c_["mk"]],
+                        cota=f"{1 / c_['p']:.2f}", extra=[("Sansa", f"{c_['p']:.0%}"), ("Joaca doar peste cota", f"{1 / c_['p']:.2f}")])
+                   for c_ in legs], "bp-gold")
             from itertools import combinations, product
             ps = [c["p"] for c in legs]
             os_ = [1 / c["p"] for c in legs]
@@ -622,57 +631,90 @@ with tab_bilet:
 with tab_jurnal:
     pk = load_csv("picks.csv")
     tk = load_csv("tickets.csv")
+
+    def stat_cards(items):
+        """items: (titlu, valoare mare, linie mica, culoare)"""
+        st.markdown("<div class='bp-grid'>" + "".join(
+            f"<div class='bp-card {col}'><div class='bp-top'><span>{_esc(t)}</span></div>"
+            f"<div class='bp-odds' style='margin:4px 0'>{_esc(v)}</div><div class='bp-meta'>{small}</div></div>"
+            for t, v, small, col in items) + "</div>", unsafe_allow_html=True)
+
     if pk.empty:
         st.info("Jurnalul porneste de azi. Rezultatele apar a doua zi dimineata.")
     else:
+        pk["profit"] = pd.to_numeric(pk["profit"], errors="coerce")
         done = pk[pk["result"].isin(["iesit", "pierdut"])]
-        for kind, nume in (("top", "TOP ale zilei"), ("value", "Value"), ("sigur", "Sigure"), ("bomba HT/FT", "Bombe HT/FT"),
-                           ("bomba scor", "Bombe scor corect")):
-            s = done[done["kind"] == kind]
-            if s.empty:
+        st.subheader("📒 Cum merge botul")
+        items = []
+        for kind, nume in (("top", "⭐ TOP"), ("value", "💎 Value"), ("sigur", "🛡️ Sigure"), ("bomba HT/FT", "💣 Bombe HT/FT"),
+                           ("bomba scor", "💣 Bombe scor")):
+            x = done[done["kind"] == kind]
+            if x.empty:
                 continue
-            prof = pd.to_numeric(s["profit"], errors="coerce").sum()
-            won = (s["result"] == "iesit").sum()
-            c1, c2, c3 = st.columns(3)
-            c1.metric(nume, f"{won} / {len(s)}")
-            c2.metric("Profit (unitati)", f"{prof:+.1f}")
-            clv = pd.to_numeric(s.get("clv"), errors="coerce").dropna()
-            c3.metric("CLV mediu", f"{clv.mean():+.1%}" if len(clv) else "-")
-        show = pk.sort_values(["date", "kickoff"], ascending=[False, True]).head(200).copy()
-        show["Piata"] = show["market"].map(label)
-        show["Sansa %"] = (100 * show["p"]).round()
-        show = show.rename(columns={"date": "Data", "kickoff": "Ora", "match": "Meci", "kind": "Tip", "odds": "Cota",
-                                    "result": "Rezultat", "profit": "Profit", "close_odds": "Cota la start"})
-        st.dataframe(show[["Data", "Ora", "Meci", "Tip", "Piata", "Sansa %", "Cota", "Cota la start", "Rezultat", "Profit"]],
-                     hide_index=True, width="stretch")
+            prof = x["profit"].sum()
+            won = int((x["result"] == "iesit").sum())
+            clv = pd.to_numeric(x.get("clv"), errors="coerce").dropna()
+            items.append((nume, f"{prof:+.1f} u", f"<span>Iesite <b>{won}/{len(x)}</b></span><span>CLV <b>"
+                          + (f"{clv.mean():+.1%}" if len(clv) else "-") + "</b></span>",
+                          "bp-green" if prof >= 0 else "bp-red"))
+        stat_cards(items)
+
+        st.subheader("Ultimele zile")
+        days = []
+        for d, x in sorted(done.groupby("date"), reverse=True)[:7]:
+            prof = x["profit"].sum()
+            won = int((x["result"] == "iesit").sum())
+            tp = x[x["kind"] == "top"]
+            days.append((d, f"{prof:+.1f} u", f"<span>Iesite <b>{won}/{len(x)}</b></span>"
+                         f"<span>TOP <b>{int((tp['result'] == 'iesit').sum())}/{len(tp)}</b></span>",
+                         "bp-green" if prof >= 0 else "bp-red"))
+        stat_cards(days)
+
+        last = sorted(done["date"].unique())[-1] if len(done) else None
+        if last:
+            st.subheader(f"Pariurile din {last}")
+            x = done[(done["date"] == last) & done["kind"].isin(["top", "value", "sigur"])].sort_values("kickoff")
+            cards([dict(ora=r.kickoff, liga=r.league, meci=r.match, pariu=label(r.market), cota=f"{r.odds:.2f}",
+                        extra=[("Tip", r.kind), ("Rezultat", "✅ iesit" if r.result == "iesit" else "❌ pierdut"),
+                               ("Profit", f"{r.profit:+.2f}")])
+                   for r in x.itertuples()][:40], "bp-blue")
+        with st.expander("Tot istoricul (tabel)"):
+            show = pk.sort_values(["date", "kickoff"], ascending=[False, True]).head(300).copy()
+            show["Piata"] = show["market"].map(label)
+            show["Sansa %"] = (100 * show["p"]).round()
+            show = show.rename(columns={"date": "Data", "kickoff": "Ora", "match": "Meci", "kind": "Tip", "odds": "Cota",
+                                        "result": "Rezultat", "profit": "Profit", "close_odds": "Cota la start"})
+            st.dataframe(show[["Data", "Ora", "Meci", "Tip", "Piata", "Sansa %", "Cota", "Cota la start", "Rezultat", "Profit"]],
+                         hide_index=True, width="stretch")
     if not tk.empty:
-        st.subheader("Bilete")
-        tk2 = tk.copy()
-        tk2["Meciuri"] = tk2["legs"].map(lambda s: " + ".join(f"{l['match']} ({label(l['market'])})" for l in json.loads(s)))
-        st.dataframe(tk2.rename(columns={"date": "Data", "target": "Tinta", "odds": "Cota", "result": "Rezultat"})
-                     [["Data", "Tinta", "Cota", "Meciuri", "Rezultat"]], hide_index=True, width="stretch")
+        with st.expander("Biletele botului"):
+            tk2 = tk.copy()
+            tk2["Meciuri"] = tk2["legs"].map(lambda s_: " + ".join(f"{l['match']} ({label(l['market'])})" for l in json.loads(s_)))
+            st.dataframe(tk2.rename(columns={"date": "Data", "target": "Tinta", "odds": "Cota", "result": "Rezultat"})
+                         [["Data", "Tinta", "Cota", "Meciuri", "Rezultat"]], hide_index=True, width="stretch")
 
     # ---- biletele jucate de Urs (scrise de mana in data/bilete_urs.csv)
     bu = load_csv("bilete_urs.csv")
     if not bu.empty:
         st.subheader("🎟️ Biletele lui Urs (bani reali)")
-        st.caption("'Urs' = ales de Urs, 'Urs (din lista botului)' = Urs a ales din lista botului si a facut liniile mai sigure, "
-                   "'Bot exact' = jucat exact cum a dat botul.")
-        for c in ("miza", "incasat", "ar_fi_platit"):
-            bu[c] = pd.to_numeric(bu[c], errors="coerce")
-        rows = []
+        for c_ in ("miza", "incasat", "ar_fi_platit", "cota"):
+            bu[c_] = pd.to_numeric(bu[c_], errors="coerce")
+        items = []
         for src, g in bu.groupby("sursa", sort=False):
-            known = g.dropna(subset=["incasat"])
-            rows.append({"Cine a ales": src, "Bilete": len(g),
-                         "Iesite / cash out": int(g["rezultat"].isin(["castigat", "cash out"]).sum()),
-                         "Pus £": round(known["miza"].sum(), 2), "Incasat £": round(known["incasat"].sum(), 2),
-                         "Profit £": round(known["incasat"].sum() - known["miza"].sum(), 2),
-                         "Fara cash out ar fi fost £": round(known["ar_fi_platit"].sum() - known["miza"].sum(), 2)})
-        st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
-        st.dataframe(bu.sort_values("data", ascending=False).rename(columns={
-            "data": "Data", "sursa": "Cine", "bilet": "Bilet", "meciuri": "Meciuri", "cota": "Cota", "miza": "Miza £",
-            "rezultat": "Rezultat", "incasat": "Incasat £", "ar_fi_platit": "Ar fi platit £", "nota": "Nota"}),
-            hide_index=True, width="stretch")
+            kn = g.dropna(subset=["incasat"])
+            prof = kn["incasat"].sum() - kn["miza"].sum()
+            items.append((src, f"£{prof:+.2f}", f"<span>Pus <b>£{kn['miza'].sum():.2f}</b></span>"
+                          f"<span>Incasat <b>£{kn['incasat'].sum():.2f}</b></span><span>Bilete <b>{len(g)}</b></span>",
+                          "bp-green" if prof >= 0 else "bp-red"))
+        stat_cards(items)
+        col = {"castigat": "bp-green", "cash out": "bp-gold", "pierdut": "bp-red"}
+        st.markdown("<div class='bp-grid'>" + "".join(
+            f"<div class='bp-card {col.get(r.rezultat, 'bp-blue')}'><div class='bp-top'><span>{_esc(r.data)}</span>"
+            f"<span>{_esc(r.sursa)}</span></div><div class='bp-match'>{_esc(r.bilet)}</div>"
+            f"<div class='bp-row'><span class='bp-bet'>{_esc(r.rezultat)}</span><span class='bp-odds'>"
+            f"{'£%.2f' % r.incasat if r.incasat == r.incasat else '-'}<small>din £{r.miza:.2f}</small></span></div>"
+            f"<div class='bp-flag'>{_esc(r.meciuri)}</div></div>"
+            for r in bu.sort_values("data", ascending=False).itertuples()) + "</div>", unsafe_allow_html=True)
 
 
 # ---------------------------------------------------------------- YANKEE PE SCORURI COMBINATE
@@ -694,11 +736,11 @@ with tab_scor:
     if not sc:
         st.info("Azi nu mai sunt meciuri din ligile mari care n-au inceput.")
     else:
-        st.dataframe(pd.DataFrame([{"Ora": r["kickoff"], "Meci": r["name"], "Liga": r["league"],
-                                    "Cea mai probabila": r["groups"][0][1], "Sansa %": round(100 * r["groups"][0][2]),
-                                    "Cota corecta": round(1 / r["groups"][0][2], 2),
-                                    "A doua": f"{r['groups'][1][1]} ({1 / r['groups'][1][2]:.2f})"} for r in sc[:15]]),
-                     hide_index=True, width="stretch", height=420)
+        cards([dict(ora=r["kickoff"], liga=r["league"], meci=r["name"], pariu=r["groups"][0][1],
+                    cota=f"{1 / r['groups'][0][2]:.2f}",
+                    extra=[("Sansa", f"{100 * r['groups'][0][2]:.0f}%"),
+                           ("A doua", f"{r['groups'][1][1]} · {1 / r['groups'][1][2]:.2f}")]) for r in sc[:15]], "bp-blue")
+        st.caption("Pe carduri: cota CORECTA (a botului). Joaca doar daca Betfair da peste ea.")
         names = {f"{r['kickoff']} {r['name']}": r for r in sc}
         chosen = st.multiselect("Alege 4 meciuri pentru Yankee", list(names), default=list(names)[:4], max_selections=4,
                                 key="scor_sel")
