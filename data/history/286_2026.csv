@@ -112,3 +112,6 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1553915,1795363200,2637,702,Macva,Vojvodina,1,5,0,2,1.17,1.96
 1553905,1795608000,2254,12360,Radnicki NIS,Železničar Pančevo,0,2,0,1,0.88,1.86
 1553921,1795795200,12316,2637,IMT Novi Beograd,Macva,2,1,0,1,3.0999999999999996,0.72
+1553924,1795870800,2657,702,Radnik Surdulica,Vojvodina,1,2,0,1,1.46,1.94
+1553920,1795878000,2656,699,Cukaricki,Mladost Lucani,3,1,1,0,3.08,1.64
+1553923,1795887000,573,2254,FK Partizan,Radnicki NIS,1,0,1,0,1.08,0.8
