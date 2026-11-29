@@ -1113,3 +1113,4 @@ date,kickoff,fid,league,match,kind,market,p,p_bot,p_ref,odds,book,book_id,edge,c
 2026-11-28,19:30,1576250,Germany - 2. Bundesliga,VfL Osnabrück - Hannover 96,top,H15,0.4014,0.4465,0.3714,2.5,Betfair,3.0,0.0036,,,,
 2026-11-28,23:00,1651632,Argentina - Liga Profesional Argentina,Velez Sarsfield - Independiente,top,O25,0.4544,0.5211,0.41,2.38,Betfair,3.0,0.0816,,,,
 2026-11-28,23:30,1505572,Chile - Primera División,Colo Colo - D. La Serena,top,O35,0.4223,0.4573,0.399,2.38,Betfair,3.0,0.0051,,,,
+2026-11-30,16:00,1584481,Turkey - Süper Lig,Göztepe - Trabzonspor,value,H15,0.4166,0.4654,0.384,2.5,Betfair,3.0,0.0414,,,,

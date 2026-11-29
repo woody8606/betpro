@@ -119,3 +119,6 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1561446,1795345200,1088,621,Dynamo,FC Krasnodar,1,1,1,1,0.31,1.7
 1561445,1795354200,6813,558,Dinamo Makhachkala,Spartak Moscow,1,1,0,1,2.66,0.35
 1561449,1795363200,6822,597,Rodina Moskva,Lokomotiv,0,1,0,1,1.78,0.58
+1561458,1795863600,1083,6786,Rubin,Akron,3,0,2,0,2.32,0.43
+1561452,1795872600,555,596,CSKA Moscow,Zenit,1,4,0,2,0.86,1.89
+1561451,1795881600,2006,1085,Baltika,Akhmat,1,0,0,0,1.5,0.51

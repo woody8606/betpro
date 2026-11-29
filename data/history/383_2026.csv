@@ -70,3 +70,8 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1555545,1794072600,6181,657,Ironi Tiberias,Beitar Jerusalem,1,1,0,0
 1555544,1794162600,563,4501,Hapoel Beer Sheva,Hapoel Tel Aviv,0,1,0,0
 1555552,1795780800,4495,4501,Maccabi Petah Tikva,Hapoel Tel Aviv,2,0,1,0
+1555555,1795870800,4481,4195,Bnei Sakhnin,Maccabi Haifa,1,0,1,0
+1555551,1795879800,4489,4510,Hapoel Ramat Gan,Ironi Kiryat Shmona,1,0,1,0
+1555550,1795881600,2253,6181,Hapoel Haifa,Ironi Tiberias,1,1,0,1
+1555553,1795885200,604,4488,Maccabi Tel Aviv,Hapoel Petah Tikva,3,1,0,0
+1555549,1795889700,657,4486,Beitar Jerusalem,Hapoel Katamon,3,1,1,1

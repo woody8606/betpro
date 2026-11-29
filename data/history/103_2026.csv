@@ -215,3 +215,5 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1494804,1795363200,757,331,Aalesund,Rosenborg,2,2,1,1,1.35,2.26
 1494806,1795363200,2143,319,KFUM Oslo,Brann,3,4,1,2,1.38,2.24
 1494809,1795371300,333,321,Sarpsborg 08 FF,Lillestrom,0,2,0,0,2.88,1.4
+1494812,1795878000,327,2143,Bodo/Glimt,KFUM Oslo,6,0,3,0,3.12,1.4
+1494816,1795885200,331,329,Rosenborg,Molde,2,1,1,1,3.31,0.54

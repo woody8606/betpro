@@ -134,3 +134,6 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1553233,1795456800,17115,14562,Wieczysta Kraków,Motor Lublin,2,1,1,1,2.28,2.1
 1553241,1795798800,3491,349,Raków Częstochowa,Piast Gliwice,1,2,0,2,1.14,0.4
 1553236,1795807800,340,341,Gornik Zabrze,Wisla Plock,3,2,2,0,2.43,1.21
+1553243,1795873500,6962,345,Widzew Łódź,Zaglebie Lubin,2,0,2,0,1.95,1.79
+1553242,1795883400,337,3484,Slask Wroclaw,GKS Katowice,0,3,0,1,0.92,2.71
+1553244,1795893300,338,14562,Wisla Krakow,Motor Lublin,1,1,0,0,0.97,0.98
