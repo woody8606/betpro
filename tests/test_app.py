@@ -17,6 +17,14 @@ def test_app():
     for f in ("today.json", "picks.csv", "tickets.csv"):
         if (src / f).exists():
             shutil.copy(src / f, dst / f)
+    # aplicatia ascunde meciurile care au inceput deja: in test le mutam seara tarziu, ca sa fie "neincepute"
+    import json
+    tj = dst / "today.json"
+    js = json.loads(tj.read_text())
+    for i, m in enumerate(js["matches"]):
+        m["kickoff"] = f"23:{10 + i % 50:02d}"
+        m.pop("started", None)
+    tj.write_text(json.dumps(js))
     from streamlit.testing.v1 import AppTest
     at = AppTest.from_file(str(ROOT / "app.py"), default_timeout=60).run()
     assert not at.exception, at.exception
