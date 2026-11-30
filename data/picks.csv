@@ -666,7 +666,7 @@ date,kickoff,fid,league,match,kind,market,p,p_bot,p_ref,odds,book,book_id,edge,c
 2026-11-21,15:00,1558683,Belgium - Jupiler Pro League,Charleroi - St. Truiden,value,O15HT,0.4328,0.4971,0.39,2.5,Betfair,3.0,0.0821,2.5,0.0,iesit,1.5
 2026-11-21,15:00,1494805,Norway - Eliteserien,Ham-Kam - Fredrikstad,value,O35,0.3718,0.4082,0.3475,2.88,Betfair,3.0,0.0708,2.88,0.0,pierdut,-1.0
 2026-11-21,15:00,1563265,England - Championship,Lincoln - Wrexham,value,O35,0.2696,0.3208,0.2355,4.2,Betfair,3.0,0.1324,4.33,-0.03,pierdut,-1.0
-2026-11-21,15:00,1592927,Mexico - Liga MX U21,UNAM Pumas U21 - Monterrey U21,value,O15HT,0.3893,0.4609,0.3416,2.88,Betfair,3.0,0.1212,,,,
+2026-11-21,15:00,1592927,Mexico - Liga MX U21,UNAM Pumas U21 - Monterrey U21,value,O15HT,0.3893,0.4609,0.3416,2.88,Betfair,3.0,0.1212,,,pierdut,-1.0
 2026-11-21,16:15,1601607,Italy - Serie B,Catanzaro - Palermo,value,O35,0.415,0.4717,0.3771,2.55,Betfair,3.0,0.0581,2.55,0.0,iesit,1.55
 2026-11-21,21:30,1650861,Chile - Primera B,Cobreloa - San Luis,value,H15,0.4051,0.4634,0.3663,2.63,Betfair,3.0,0.0655,3.0,-0.1233,pierdut,-1.0
 2026-11-21,13:30,1624115,Italy - Serie D - Girone A,Borgosesia - Biellese,sigur,O05HT,0.7219,0.8248,0.6534,1.36,Betfair,3.0,-0.0181,,,pierdut,-1.0
@@ -1139,3 +1139,6 @@ date,kickoff,fid,league,match,kind,market,p,p_bot,p_ref,odds,book,book_id,edge,c
 2026-11-30,12:00,1637730,Indonesia - Liga 2,Bekasi City - Semen Padang,value,1,0.4129,0.4554,0.3847,2.6,Betfair,3.0,0.0736,,,,
 2026-11-30,10:00,1581986,Ukraine - Persha Liga,Chernihiv - Probiy Horodenka,bomba HT/FT,HTFT_1_1,0.2973,0.2973,0.2506,3.4,Betfair,3.0,,,,,
 2026-11-30,08:30,1637729,Indonesia - Liga 2,Persiku Kudus - PSMS Medan,bomba scor,CS_1_1,0.1173,0.1173,,11.0,Betfair,3.0,,,,,
+2026-11-30,22:05,1653345,Jamaica - Premier League,Waterhouse - Molynes United,bomba scor,CS_1_0,0.136,0.136,,8.0,Betfair,3.0,,,,,
+2026-11-30,20:00,1570467,Spain - La Liga,Espanyol - Getafe,bomba scor,CS_0_0,0.1255,0.1255,0.111,8.5,Betfair,3.0,,,,,
+2026-11-30,20:15,1575547,Portugal - Primeira Liga,Benfica - Famalicao,bomba scor,CS_1_0,0.1109,0.1109,0.1045,10.0,Betfair,3.0,,,,,
