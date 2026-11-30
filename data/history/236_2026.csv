@@ -172,3 +172,8 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1577602,1795701600,1084,1077,Ural,Arsenal Tula,1,1,0,0
 1577598,1795708800,2011,3984,Nizhny Novgorod,Tekstilshchik,1,2,1,1
 1577610,1795797000,3985,1087,Torpedo Moskva,Ska-khabarovsk,2,0,1,0
+1577604,1795950000,6811,6834,Leningradets,Volga Ulyanovsk,2,3,2,1
+1577611,1795950000,6833,1078,Veles,FC UFA,4,1,2,0
+1577605,1795953600,2001,2011,FK Neftekhimik,Nizhny Novgorod,0,0,0,0
+1577606,1795953600,2010,6801,Rotor Volgograd,KAMAZ,1,0,1,0
+1577608,1795960800,19449,6790,Spartak Kostroma,Chelyabinsk,0,2,0,1

@@ -137,3 +137,6 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1553243,1795873500,6962,345,Widzew Łódź,Zaglebie Lubin,2,0,2,0,1.95,1.79
 1553242,1795883400,337,3484,Slask Wroclaw,GKS Katowice,0,3,0,1,0.92,2.71
 1553244,1795893300,338,14562,Wisla Krakow,Motor Lublin,1,1,0,0,0.97,0.98
+1553239,1795959900,347,348,Lech Poznan,Pogon Szczecin,0,3,0,2,0.6,2.44
+1553240,1795969800,339,17115,Legia Warszawa,Wieczysta Kraków,2,0,2,0,2.56,0.34
+1553237,1795979700,336,4248,Jagiellonia,Radomiak Radom,2,1,1,1,2.56,0.39

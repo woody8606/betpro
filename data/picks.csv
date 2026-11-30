@@ -1075,16 +1075,16 @@ date,kickoff,fid,league,match,kind,market,p,p_bot,p_ref,odds,book,book_id,edge,c
 2026-11-28,17:00,1650266,France - Coupe de France,Chambly Thelle FC - Avranches,value,O25,0.4893,0.5477,0.4504,2.1,Betfair,3.0,0.0276,2.0,0.05,pierdut,-1.0
 2026-11-28,17:30,1635110,Bosnia - Premijer Liga,Siroki Brijeg - Zrinjski,value,O25,0.4909,0.5446,0.455,2.1,Betfair,3.0,0.0308,1.95,0.0769,iesit,1.1
 2026-11-28,23:00,1651632,Argentina - Liga Profesional Argentina,Velez Sarsfield - Independiente,value,O25,0.4573,0.5211,0.4148,2.3,Betfair,3.0,0.0518,2.38,-0.0336,pierdut,-1.0
-2026-11-29,05:00,1510507,South-Korea - K League 2,Asan Mugunghwa - Busan I Park,top,H15,0.4834,0.5402,0.4456,2.1,Betfair,3.0,0.0152,,,,
-2026-11-29,10:30,1601943,Azerbaijan - Premyer Liqa,Şamaxı FK - Qabala,top,O25,0.4695,0.5028,0.4474,2.15,Betfair,3.0,0.0095,,,,
-2026-11-29,11:00,1572445,Spain - Segunda División RFEF - Group 2,Barbastro - SD Logroñés,top,1,0.5077,0.5342,0.49,2.0,Betfair,3.0,0.0153,,,,
-2026-11-29,16:00,1561976,Austria - Bundesliga,Red Bull Salzburg - Lask Linz,top,O35,0.4828,0.5195,0.4583,2.1,Betfair,3.0,0.0139,,,,
-2026-11-29,16:30,1608761,Italy - Serie C - Girone B,Atalanta II - Forli,top,H15,0.5175,0.5875,0.4709,2.1,Betfair,3.0,0.0868,,,,
-2026-11-29,00:30,1651153,Colombia - Primera A,Santa Fe - Atletico Nacional,value,H15,0.4216,0.4853,0.3791,2.5,Betfair,3.0,0.0539,,,,
-2026-11-29,13:00,1597973,Qatar - Stars League,Al Shamal - Al-Rayyan SC,value,H15,0.4644,0.5338,0.4182,2.2,Betfair,3.0,0.0218,,,,
-2026-11-29,16:15,1552836,France - Ligue 1,Toulouse - Rennes,value,1,0.425,0.4662,0.3976,2.4,Betfair,3.0,0.0201,,,,
-2026-11-29,16:30,1608761,Italy - Serie C - Girone B,Atalanta II - Forli,value,H15,0.5175,0.5875,0.4709,2.1,Betfair,3.0,0.0868,,,,
-2026-11-29,16:30,1558051,Slovenia - 1. SNL,Koper - Celje,value,1,0.4163,0.4875,0.3688,2.55,Betfair,3.0,0.0615,,,,
+2026-11-29,05:00,1510507,South-Korea - K League 2,Asan Mugunghwa - Busan I Park,top,H15,0.4834,0.5402,0.4456,2.1,Betfair,3.0,0.0152,,,pierdut,-1.0
+2026-11-29,10:30,1601943,Azerbaijan - Premyer Liqa,Şamaxı FK - Qabala,top,O25,0.4695,0.5028,0.4474,2.15,Betfair,3.0,0.0095,,,pierdut,-1.0
+2026-11-29,11:00,1572445,Spain - Segunda División RFEF - Group 2,Barbastro - SD Logroñés,top,1,0.5077,0.5342,0.49,2.0,Betfair,3.0,0.0153,,,pierdut,-1.0
+2026-11-29,16:00,1561976,Austria - Bundesliga,Red Bull Salzburg - Lask Linz,top,O35,0.4828,0.5195,0.4583,2.1,Betfair,3.0,0.0139,,,pierdut,-1.0
+2026-11-29,16:30,1608761,Italy - Serie C - Girone B,Atalanta II - Forli,top,H15,0.5175,0.5875,0.4709,2.1,Betfair,3.0,0.0868,,,pierdut,-1.0
+2026-11-29,00:30,1651153,Colombia - Primera A,Santa Fe - Atletico Nacional,value,H15,0.4216,0.4853,0.3791,2.5,Betfair,3.0,0.0539,3.2,-0.2188,pierdut,-1.0
+2026-11-29,13:00,1597973,Qatar - Stars League,Al Shamal - Al-Rayyan SC,value,H15,0.4644,0.5338,0.4182,2.2,Betfair,3.0,0.0218,2.25,-0.0222,iesit,1.2
+2026-11-29,16:15,1552836,France - Ligue 1,Toulouse - Rennes,value,1,0.425,0.4662,0.3976,2.4,Betfair,3.0,0.0201,2.25,0.0667,iesit,1.4
+2026-11-29,16:30,1608761,Italy - Serie C - Girone B,Atalanta II - Forli,value,H15,0.5175,0.5875,0.4709,2.1,Betfair,3.0,0.0868,2.1,0.0,pierdut,-1.0
+2026-11-29,16:30,1558051,Slovenia - 1. SNL,Koper - Celje,value,1,0.4163,0.4875,0.3688,2.55,Betfair,3.0,0.0615,2.5,0.02,pierdut,-1.0
 2026-11-29,21:00,1639841,Ecuador - Liga Pro,Mushuc Runa SC - Tecnico Universitario,value,1,0.4257,0.4741,0.3935,2.4,Betfair,3.0,0.0218,,,,
 2026-11-28,13:00,1647677,World - CAF Champions League,Young Africans - MC Alger,top,H15,0.4644,0.5115,0.4331,2.25,Betfair,3.0,0.045,,,pierdut,-1.0
 2026-11-28,17:30,1603081,Saudi-Arabia - Pro League,Al-Ahli Jeddah - Al Taawon,top,O35,0.4595,0.5103,0.4256,2.2,Betfair,3.0,0.0109,,,iesit,1.2
@@ -1106,33 +1106,36 @@ date,kickoff,fid,league,match,kind,market,p,p_bot,p_ref,odds,book,book_id,edge,c
 2026-11-28,18:00,1573058,Spain - Segunda División RFEF - Group 4,Badajoz - Mijas Las Lagunas,bomba scor,CS_1_0,0.143,0.143,,7.0,Betfair,3.0,,,,pierdut,-1.0
 2026-11-28,17:00,1650263,France - Coupe de France,Bourg-en-bresse 01 - Thionville Lusitanos,top,A15,0.4664,0.5254,0.4271,2.2,Betfair,3.0,0.0261,,,pierdut,-1.0
 2026-11-28,17:00,1555436,Switzerland - Super League,FC Vaduz - FC Zurich,top,1,0.4703,0.5256,0.4335,2.15,Betfair,3.0,0.0112,,,pierdut,-1.0
-2026-11-29,09:15,1559846,Czech-Republic - FNL,Slavia Praha II - Arsenal Česká Lípa,top,O35,0.4679,0.5066,0.4421,2.15,Betfair,3.0,0.006,,,,
-2026-11-29,13:00,1597973,Qatar - Stars League,Al Shamal - Al-Rayyan SC,top,H15,0.465,0.5338,0.419,2.25,Betfair,3.0,0.0461,,,,
-2026-11-29,05:00,1510507,South-Korea - K League 2,Asan Mugunghwa - Busan I Park,value,H15,0.4889,0.5402,0.4548,2.1,Betfair,3.0,0.0268,,,,
+2026-11-29,09:15,1559846,Czech-Republic - FNL,Slavia Praha II - Arsenal Česká Lípa,top,O35,0.4679,0.5066,0.4421,2.15,Betfair,3.0,0.006,,,pierdut,-1.0
+2026-11-29,13:00,1597973,Qatar - Stars League,Al Shamal - Al-Rayyan SC,top,H15,0.465,0.5338,0.419,2.25,Betfair,3.0,0.0461,,,iesit,1.25
+2026-11-29,05:00,1510507,South-Korea - K League 2,Asan Mugunghwa - Busan I Park,value,H15,0.4889,0.5402,0.4548,2.1,Betfair,3.0,0.0268,1.91,0.0995,pierdut,-1.0
 2026-11-28,19:30,1555433,Switzerland - Super League,Servette FC - Lausanne,top,1,0.5021,0.5431,0.4748,2.0,Betfair,3.0,0.0042,,,pierdut,-1.0
 2026-11-28,19:30,1576250,Germany - 2. Bundesliga,VfL Osnabrück - Hannover 96,top,H15,0.4014,0.4465,0.3714,2.5,Betfair,3.0,0.0036,,,pierdut,-1.0
 2026-11-28,23:00,1651632,Argentina - Liga Profesional Argentina,Velez Sarsfield - Independiente,top,O25,0.4544,0.5211,0.41,2.38,Betfair,3.0,0.0816,,,pierdut,-1.0
 2026-11-28,23:30,1505572,Chile - Primera División,Colo Colo - D. La Serena,top,O35,0.4223,0.4573,0.399,2.38,Betfair,3.0,0.0051,,,iesit,1.38
 2026-11-30,16:00,1584481,Turkey - Süper Lig,Göztepe - Trabzonspor,value,H15,0.4166,0.4654,0.384,2.5,Betfair,3.0,0.0414,,,,
-2026-11-29,12:00,1560086,Czech-Republic - Czech Liga,Slavia Praha - Baník Ostrava,top,O35,0.4817,0.4914,0.4752,2.1,Betfair,3.0,0.0115,,,,
-2026-11-29,07:30,1647386,South-Korea - K League 1,Incheon United - Gangwon FC,value,O25,0.4566,0.5227,0.4125,2.45,Betfair,3.0,0.1186,,,,
-2026-11-29,10:30,1601943,Azerbaijan - Premyer Liqa,Şamaxı FK - Qabala,value,O25,0.4734,0.5028,0.4538,2.2,Betfair,3.0,0.0415,,,,
-2026-11-29,13:00,1647723,World - CAF Confederation Cup,Maniema Union - Singida Black Stars,value,O25,0.4572,0.5025,0.4271,2.25,Betfair,3.0,0.0288,,,,
-2026-11-29,13:30,1608384,Italy - Serie C - Girone A,Cittadella - PRO Vercelli,bomba HT/FT,HTFT_X_1,0.2509,0.2509,0.2137,4.0,Betfair,3.0,,,,,
-2026-11-29,20:00,1651255,Argentina - Primera B Metropolitana,Deportivo Armenio - Arsenal Sarandi,bomba scor,CS_0_0,0.2591,0.2591,,5.5,Betfair,3.0,,,,,
-2026-11-29,12:40,1644296,United-Arab-Emirates - Division 1,Al Urooba - Al Bataeh,bomba scor,CS_1_0,0.2188,0.2188,,6.5,Betfair,3.0,,,,,
-2026-11-29,11:00,1615572,Spain - Tercera División RFEF - Group 10,Linense - Bollullos,bomba scor,CS_1_0,0.2083,0.2083,,5.5,Betfair,3.0,,,,,
-2026-11-29,14:30,1575233,Germany - Bundesliga,SC Freiburg - RB Leipzig,top,1,0.4106,0.4702,0.371,2.5,Betfair,3.0,0.0266,,,,
-2026-11-29,15:30,1555435,Switzerland - Super League,FC Thun - FC ST. Gallen,top,O35,0.4737,0.5369,0.4315,2.2,Betfair,3.0,0.042,,,,
-2026-11-29,16:30,1608770,Italy - Serie C - Girone B,Vis Pesaro - Sambenedettese,top,A15,0.4637,0.5109,0.4323,2.2,Betfair,3.0,0.0202,,,,
-2026-11-29,17:00,1551610,Slovakia - Super Liga,Spartak Trnava - AS Trencin,top,O35,0.4252,0.4246,0.4256,2.45,Betfair,3.0,0.0418,,,,
-2026-11-29,14:30,1575233,Germany - Bundesliga,SC Freiburg - RB Leipzig,value,1,0.4106,0.4702,0.371,2.5,Betfair,3.0,0.0266,,,,
-2026-11-29,15:00,1549064,Denmark - Superliga,FC Copenhagen - FC Midtjylland,value,1,0.4662,0.4757,0.4599,2.2,Betfair,3.0,0.0257,,,,
-2026-11-29,16:00,1558569,Montenegro - First League,Dečić - Sutjeska,bomba scor,CS_0_0,0.2001,0.2001,,6.5,Betfair,3.0,,,,,
-2026-11-29,17:00,1573064,Spain - Segunda División RFEF - Group 4,Xerez - Linares Deportivo,bomba scor,CS_0_0,0.1579,0.1579,,8.5,Betfair,3.0,,,,,
-2026-11-29,19:45,1552833,France - Ligue 1,Lyon - Monaco,value,1,0.4689,0.5364,0.4238,2.3,Betfair,3.0,0.0784,,,,
-2026-11-29,22:00,1600700,Chile - Segunda División,Deportes Rengo - Provincial Ovalle,bomba scor,CS_1_0,0.1026,0.1026,,10.0,Betfair,3.0,,,,,
+2026-11-29,12:00,1560086,Czech-Republic - Czech Liga,Slavia Praha - Baník Ostrava,top,O35,0.4817,0.4914,0.4752,2.1,Betfair,3.0,0.0115,,,iesit,1.1
+2026-11-29,07:30,1647386,South-Korea - K League 1,Incheon United - Gangwon FC,value,O25,0.4566,0.5227,0.4125,2.45,Betfair,3.0,0.1186,2.4,0.0208,iesit,1.45
+2026-11-29,10:30,1601943,Azerbaijan - Premyer Liqa,Şamaxı FK - Qabala,value,O25,0.4734,0.5028,0.4538,2.2,Betfair,3.0,0.0415,2.2,0.0,pierdut,-1.0
+2026-11-29,13:00,1647723,World - CAF Confederation Cup,Maniema Union - Singida Black Stars,value,O25,0.4572,0.5025,0.4271,2.25,Betfair,3.0,0.0288,2.25,0.0,pierdut,-1.0
+2026-11-29,13:30,1608384,Italy - Serie C - Girone A,Cittadella - PRO Vercelli,bomba HT/FT,HTFT_X_1,0.2509,0.2509,0.2137,4.0,Betfair,3.0,,,,pierdut,-1.0
+2026-11-29,20:00,1651255,Argentina - Primera B Metropolitana,Deportivo Armenio - Arsenal Sarandi,bomba scor,CS_0_0,0.2591,0.2591,,5.5,Betfair,3.0,,,,iesit,4.5
+2026-11-29,12:40,1644296,United-Arab-Emirates - Division 1,Al Urooba - Al Bataeh,bomba scor,CS_1_0,0.2188,0.2188,,6.5,Betfair,3.0,,,,pierdut,-1.0
+2026-11-29,11:00,1615572,Spain - Tercera División RFEF - Group 10,Linense - Bollullos,bomba scor,CS_1_0,0.2083,0.2083,,5.5,Betfair,3.0,,,,iesit,4.5
+2026-11-29,14:30,1575233,Germany - Bundesliga,SC Freiburg - RB Leipzig,top,1,0.4106,0.4702,0.371,2.5,Betfair,3.0,0.0266,,,pierdut,-1.0
+2026-11-29,15:30,1555435,Switzerland - Super League,FC Thun - FC ST. Gallen,top,O35,0.4737,0.5369,0.4315,2.2,Betfair,3.0,0.042,,,pierdut,-1.0
+2026-11-29,16:30,1608770,Italy - Serie C - Girone B,Vis Pesaro - Sambenedettese,top,A15,0.4637,0.5109,0.4323,2.2,Betfair,3.0,0.0202,,,pierdut,-1.0
+2026-11-29,17:00,1551610,Slovakia - Super Liga,Spartak Trnava - AS Trencin,top,O35,0.4252,0.4246,0.4256,2.45,Betfair,3.0,0.0418,,,pierdut,-1.0
+2026-11-29,14:30,1575233,Germany - Bundesliga,SC Freiburg - RB Leipzig,value,1,0.4106,0.4702,0.371,2.5,Betfair,3.0,0.0266,2.5,0.0,pierdut,-1.0
+2026-11-29,15:00,1549064,Denmark - Superliga,FC Copenhagen - FC Midtjylland,value,1,0.4662,0.4757,0.4599,2.2,Betfair,3.0,0.0257,2.2,0.0,pierdut,-1.0
+2026-11-29,16:00,1558569,Montenegro - First League,Dečić - Sutjeska,bomba scor,CS_0_0,0.2001,0.2001,,6.5,Betfair,3.0,,,,iesit,5.5
+2026-11-29,17:00,1573064,Spain - Segunda División RFEF - Group 4,Xerez - Linares Deportivo,bomba scor,CS_0_0,0.1579,0.1579,,8.5,Betfair,3.0,,,,pierdut,-1.0
+2026-11-29,19:45,1552833,France - Ligue 1,Lyon - Monaco,value,1,0.4689,0.5364,0.4238,2.3,Betfair,3.0,0.0784,2.25,0.0222,pierdut,-1.0
+2026-11-29,22:00,1600700,Chile - Segunda División,Deportes Rengo - Provincial Ovalle,bomba scor,CS_1_0,0.1026,0.1026,,10.0,Betfair,3.0,,,,pierdut,-1.0
 2026-12-01,19:00,1564445,England - League One,Leyton Orient - Peterborough,top,1,0.4553,0.4532,0.4567,2.2,Betfair,3.0,0.0017,,,,
 2026-12-01,19:45,1564439,England - League One,Barnsley - Wycombe,top,O35,0.435,0.4714,0.4107,2.38,Betfair,3.0,0.0352,,,,
 2026-12-01,19:45,1564440,England - League One,Blackpool - Luton,top,O35,0.431,0.4615,0.4107,2.45,Betfair,3.0,0.056,,,,
 2026-12-01,19:45,1563898,England - League Two,York - Shrewsbury,value,1,0.5395,0.562,0.5246,1.9,Betfair,3.0,0.0251,,,,
+2026-11-30,12:00,1637730,Indonesia - Liga 2,Bekasi City - Semen Padang,value,1,0.4129,0.4554,0.3847,2.6,Betfair,3.0,0.0736,,,,
+2026-11-30,10:00,1581986,Ukraine - Persha Liga,Chernihiv - Probiy Horodenka,bomba HT/FT,HTFT_1_1,0.2973,0.2973,0.2506,3.4,Betfair,3.0,,,,,
+2026-11-30,08:30,1637729,Indonesia - Liga 2,Persiku Kudus - PSMS Medan,bomba scor,CS_1_1,0.1173,0.1173,,11.0,Betfair,3.0,,,,,

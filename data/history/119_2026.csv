@@ -90,3 +90,7 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1549061,1795366800,398,400,FC Nordsjaelland,FC Copenhagen,5,0,1,0,1.9,0.51
 1549059,1795456800,407,397,Brondby,FC Midtjylland,0,2,0,1,0.69,1.1
 1549069,1795802400,396,407,Sonderjyske,Brondby,1,1,1,0,0.98,2.05
+1549067,1795957200,401,404,Randers FC,AC Horsens,1,0,0,0,2.54,0.6
+1549065,1795957200,625,2070,Lyngby,Viborg,2,4,1,1,1.99,1.72
+1549064,1795964400,400,397,FC Copenhagen,FC Midtjylland,0,0,0,0,0.82,1.6
+1549068,1795971600,2073,406,Silkeborg,Aarhus,0,3,0,1,0.76,2.0
