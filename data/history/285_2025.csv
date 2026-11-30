@@ -1,0 +1,151 @@
+fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
+1417612,1752935400,6905,26206,Săcele,Prima,2,0,,
+1417610,1752935400,6917,26203,Unirea Tășnad,Voinţa Livezile,1,1,,
+1417616,1752935400,7494,26205,Victoria Cumpăna,Covurluiul,2,0,,
+1417615,1752935400,24361,26208,Axi Adunații-Copăceni,Valenii de Munte,4,0,,
+1417614,1752935400,26201,26204,Păușești,Academica Balș,2,1,,
+1417611,1752935400,26202,19175,Sânandrei,Gloria al Oraşului Geoag,2,2,,
+1417613,1752935400,26207,6887,Răuceşti,Paşcani,0,4,,
+1416229,1753799400,7473,6909,Gheorgheni,Târgu Secuiesc,3,2,1.0,1.0
+1416543,1753885800,2609,14593,Olimpia Satu Mare,Sighetu Marmaţiei,0,2,0.0,2.0
+1416262,1753885800,6847,21430,Axiopolis,Gloria Băneasa,1,5,1.0,1.0
+1416260,1753885800,6862,24379,Flacăra Moreni,Urban Titu,2,0,1.0,0.0
+1416259,1753885800,6868,21680,Gloria Lunca Teuz Cermei,Viitorul Arad,1,2,0.0,0.0
+1416243,1753885800,6876,14596,Metalurgistul Cugir,Universitatea Alba Iulia,1,2,0.0,1.0
+1416428,1753885800,6887,21678,Paşcani,USV Iaşi,5,2,3.0,2.0
+1416250,1753885800,6893,22203,Pucioasa,Tricolorul Breaza,3,2,2.0,2.0
+1416248,1753885800,6894,16293,Păuleşti,Plopeni,1,2,0.0,1.0
+1416247,1753885800,6900,19174,Sporting Roşiori,Cetatea,1,3,0.0,1.0
+1416538,1753885800,6905,14588,Săcele,Olimpic Zărneşti,4,2,2.0,0.0
+1416240,1753885800,6912,7493,Unirea Bascov,Vediţa Coloneşti,1,2,0.0,1.0
+1416258,1753885800,6923,2593,Viitorul Onesti,Aerostar Bacau,0,0,0.0,0.0
+1416233,1753885800,6932,2582,Înainte Modelu,Dunarea Calarasi,0,2,0.0,1.0
+1416251,1753885800,7459,7483,Avântul Periam,Progresul Pecica,2,2,0.0,1.0
+1416253,1753885800,7467,14579,CSM FC Vaslui,CSM Bacău,15,0,6.0,0.0
+1416249,1753885800,7490,19172,Sânmartin,Crişul Sântandrei,2,1,1.0,0.0
+1416255,1753885800,14584,14586,Gilortul,Jiul Petroşani,1,3,0.0,2.0
+1416254,1753885800,16297,19179,Petrolul Potcoava,Oltul Curtişoara,2,3,1.0,1.0
+1416257,1753885800,19171,22208,Codlea,ACS Mediaş 2022,0,4,0.0,2.0
+1416263,1753885800,19180,14592,Progresul Fundulea,Recolta Gheorghe Doja,3,2,2.0,1.0
+1416242,1753885800,19847,6841,CSM Fetești,Agricola Borcea,0,4,0.0,3.0
+1416238,1753885800,21684,6861,Vulturii Fărcăşeşti,Filiaşi,9,0,3.0,0.0
+1416231,1753885800,23382,6842,LPS HD Clinceni,Alexandria,1,0,0.0,0.0
+1416539,1753885800,24361,14582,Axi Adunații-Copăceni,Dunărea 2020 Giurgiu,2,1,1.0,1.0
+1416234,1753885800,24841,6906,CIL Blaj,Sănătatea Cluj,0,2,0.0,0.0
+1416239,1753885800,24842,22206,Timişul Şag,Peciu Nou,10,0,5.0,0.0
+1416541,1753885800,24845,21686,Sport Team Bucureşti,Ştefăneşti,0,7,0.0,4.0
+1416542,1753885800,26201,14598,Păușești,Viitorul Dăești,2,0,1.0,0.0
+1416545,1753885800,26202,6865,Sânandrei,Ghiroda şi Giarmata Vii,1,1,1.0,0.0
+1416540,1753885800,26203,6914,Voinţa Livezile,Unirea Dej,4,1,0.0,0.0
+1423662,1754404200,7490,16279,Sânmartin,CSM Satu Mare,0,10,0.0,6.0
+1423673,1754490600,6841,2582,Agricola Borcea,Dunarea Calarasi,3,1,1.0,1.0
+1423674,1754490600,6846,6906,Avântul Reghin,Sănătatea Cluj,0,8,0.0,4.0
+1423664,1754490600,6862,2586,Flacăra Moreni,Chindia Targoviste,1,3,1.0,0.0
+1423683,1754490600,6887,2610,Paşcani,Stiinta Miroslava,4,1,2.0,0.0
+1423670,1754490600,6893,20831,Pucioasa,Muscelul Câmpulung Elite,0,3,0.0,1.0
+1423686,1754490600,6899,19186,Sporting Lieşti,Unirea Braniştea,3,1,2.0,1.0
+1424357,1754490600,6905,22208,Săcele,ACS Mediaş 2022,1,3,,
+1423690,1754490600,6923,21665,Viitorul Onesti,CSM Adjud,1,0,1.0,0.0
+1423667,1754490600,7461,19170,Blejoi,CS Dinamo București,1,3,1.0,2.0
+1423679,1754490600,7467,22000,CSM FC Vaslui,FC Bacau,1,3,1.0,0.0
+1423691,1754490600,7494,21430,Victoria Cumpăna,Gloria Băneasa,1,1,1.0,0.0
+1423681,1754490600,10163,6897,Braila,Râmnicu Sărat,4,4,2.0,1.0
+1423685,1754490600,14586,24371,Jiul Petroşani,Minerul Lupeni,1,0,0.0,0.0
+1423672,1754490600,14593,6878,Sighetu Marmaţiei,Minaur Baia Mare,0,0,0.0,0.0
+1423671,1754490600,14596,6911,Universitatea Alba Iulia,Unirea Alba Iulia,1,4,1.0,3.0
+1423689,1754490600,16293,24839,Plopeni,Baicoi,1,1,0.0,0.0
+1423678,1754490600,19179,7493,Oltul Curtişoara,Vediţa Coloneşti,3,0,2.0,0.0
+1423680,1754490600,19180,6891,Progresul Fundulea,Popești-Leordeni,2,3,0.0,2.0
+1423675,1754490600,19851,7488,Viitorul Cluj,SCM Zalău,1,1,1.0,0.0
+1423668,1754490600,20831,16292,Muscelul Câmpulung Elite,Kids Tâmpa Braşov,1,0,,
+1423684,1754490600,21680,7483,Viitorul Arad,Progresul Pecica,2,1,2.0,0.0
+1423663,1754490600,21684,6910,Vulturii Fărcăşeşti,U Craiova 1948,3,2,1.0,1.0
+1423677,1754490600,21686,6908,Ştefăneşti,Tunari,1,3,0.0,1.0
+1423669,1754490600,23382,6892,LPS HD Clinceni,Progresul Spartac,2,0,0.0,0.0
+1423687,1754490600,24361,19174,Axi Adunații-Copăceni,Cetatea,1,2,1.0,1.0
+1423688,1754490600,24840,6850,Soimii Gura Humorului,Bucovina Rădăuţi,3,1,2.0,0.0
+1423666,1754490600,24842,7469,Timişul Şag,Dumbrăviţa,0,3,0.0,2.0
+1424356,1754490600,26201,2616,Păușești,CSM Ramnicu Valcea,0,1,0.0,1.0
+1423665,1754490600,26202,2606,Sânandrei,FC Politehnica Timisoara,0,2,0.0,1.0
+1423676,1754490600,26203,22824,Voinţa Livezile,Gloria Bistriţa,0,4,0.0,3.0
+1423692,1754577000,7473,6883,Gheorgheni,Odorheiu Secuiesc,2,1,1.0,1.0
+1431025,1755009000,19851,20033,Viitorul Cluj,Bihor Oradea,0,0,0.0,0.0
+1431026,1755009000,21680,7469,Viitorul Arad,Dumbrăviţa,1,1,0.0,1.0
+1431028,1755095400,2606,6229,FC Politehnica Timisoara,CSM Reşiţa,1,0,1.0,0.0
+1431042,1755095400,6841,21430,Agricola Borcea,Gloria Băneasa,1,0,0.0,0.0
+1431041,1755095400,6887,24840,Paşcani,Soimii Gura Humorului,1,2,0.0,1.0
+1431038,1755095400,6891,2608,Popești-Leordeni,CS Afumati,1,1,1.0,1.0
+1431037,1755095400,6897,6875,Râmnicu Sărat,Metalul Buzău,3,4,1.0,2.0
+1431035,1755095400,6906,22208,Sănătatea Cluj,ACS Mediaş 2022,1,0,1.0,0.0
+1431027,1755095400,6908,2578,Tunari,FC Voluntari,1,2,1.0,0.0
+1431036,1755095400,6911,6927,Unirea Alba Iulia,Viitorul Şelimbăr,2,0,1.0,0.0
+1431043,1755095400,6923,6899,Viitorul Onesti,Sporting Lieşti,1,2,0.0,2.0
+1431032,1755095400,7473,22824,Gheorgheni,Gloria Bistriţa,1,5,1.0,1.0
+1431029,1755095400,14586,20034,Jiul Petroşani,Corvinul Hunedoara,0,2,0.0,0.0
+1431031,1755095400,14593,16279,Sighetu Marmaţiei,CSM Satu Mare,2,2,2.0,1.0
+1431030,1755095400,19179,6898,Oltul Curtişoara,Slatina,1,4,1.0,2.0
+1431040,1755095400,21684,2616,Vulturii Fărcăşeşti,CSM Ramnicu Valcea,3,2,0.0,2.0
+1431033,1755095400,22202,20831,ARO Muscelul Câmpulung,Muscelul Câmpulung Elite,0,2,0.0,0.0
+1431039,1755095400,23382,19170,LPS HD Clinceni,CS Dinamo București,0,1,0.0,0.0
+1431034,1755095400,24839,2586,Baicoi,Chindia Targoviste,2,2,1.0,0.0
+1431044,1755100800,19174,2580,Cetatea,Concordia,1,6,0.0,2.0
+1431045,1755181800,22000,6852,FC Bacau,Ceahlăul Piatra Neamţ,0,2,0.0,1.0
+1440266,1756224000,7466,2589,CSA Steaua Bucureşti,Uta Arad,0,2,0.0,0.0
+1440268,1756305000,2578,6230,FC Voluntari,Csikszereda,1,8,0.0,4.0
+1440270,1756305000,2606,19170,FC Politehnica Timisoara,CS Dinamo București,1,1,1.0,0.0
+1440278,1756305000,6841,2592,Agricola Borcea,Arges Pitesti,0,1,0.0,1.0
+1440274,1756305000,6875,6852,Metalul Buzău,Ceahlăul Piatra Neamţ,4,0,1.0,0.0
+1440273,1756305000,6899,2608,Sporting Lieşti,CS Afumati,2,1,0.0,1.0
+1440277,1756305000,6906,6916,Sănătatea Cluj,Unirea Slobozia,1,1,1.0,0.0
+1440269,1756305000,6911,2581,Unirea Alba Iulia,FC Botosani,0,1,0.0,1.0
+1440267,1756305000,7469,20033,Dumbrăviţa,Bihor Oradea,2,1,0.0,0.0
+1440279,1756305000,16279,6898,CSM Satu Mare,Slatina,0,3,0.0,1.0
+1440275,1756305000,20831,2604,Muscelul Câmpulung Elite,Metaloglobus,0,2,0.0,1.0
+1440271,1756305000,21684,2580,Vulturii Fărcăşeşti,Concordia,0,3,0.0,1.0
+1440276,1756305000,24839,22824,Baicoi,Gloria Bistriţa,2,3,1.0,1.0
+1440272,1756305000,24840,2585,Soimii Gura Humorului,Sepsi OSK Sfantu Gheorghe,0,2,0.0,1.0
+1440280,1756310400,2583,2598,Politehnica Iasi,Petrolul Ploiesti,1,1,0.0,1.0
+1440281,1756389600,20034,2596,Corvinul Hunedoara,Farul Constanta,0,1,0.0,0.0
+1484238,1761656400,6899,6886,Sporting Lieşti,Oţelul,3,3,1.0,1.0
+1484239,1761660000,6230,2585,Csikszereda,Sepsi OSK Sfantu Gheorghe,0,0,0.0,0.0
+1484240,1761669000,6898,2246,Slatina,CFR 1907 Cluj,0,4,0.0,2.0
+1484241,1761678000,19170,635,CS Dinamo București,Dinamo Bucuresti,1,3,0.0,2.0
+1484242,1761742800,2604,2592,Metaloglobus,Arges Pitesti,2,3,0.0,2.0
+1484243,1761742800,6875,2599,Metalul Buzău,Universitatea Cluj,1,2,1.0,0.0
+1484244,1761755400,6906,632,Sănătatea Cluj,Universitatea Craiova,1,4,1.0,0.0
+1484245,1761764400,22824,559,Gloria Bistriţa,FCSB,1,3,0.0,2.0
+1484246,1761829200,2580,2579,Concordia,AFC Hermannstadt,0,1,0.0,0.0
+1484247,1761836400,2589,2598,Uta Arad,Petrolul Ploiesti,1,1,1.0,0.0
+1484248,1761843600,2581,2596,FC Botosani,Farul Constanta,1,1,0.0,0.0
+1484249,1761850800,7469,6231,Dumbrăviţa,Rapid,0,4,0.0,2.0
+1484258,1764676800,7469,6898,Dumbrăviţa,Slatina,2,1,0.0,0.0
+1484260,1764687600,6230,6886,Csikszereda,Oţelul,1,2,0.0,1.0
+1484255,1764687600,19170,2580,CS Dinamo București,Concordia,0,3,0.0,1.0
+1484257,1764696600,2592,6231,Arges Pitesti,Rapid,2,1,1.0,1.0
+1484252,1764763200,6906,22824,Sănătatea Cluj,Gloria Bistriţa,1,2,0.0,1.0
+1484254,1764774000,2581,2579,FC Botosani,AFC Hermannstadt,1,3,1.0,1.0
+1484253,1764779400,2596,635,Farul Constanta,Dinamo Bucuresti,0,0,0.0,0.0
+1484250,1764788400,2589,559,Uta Arad,FCSB,3,0,0.0,0.0
+1484261,1764849600,6899,6875,Sporting Lieşti,Metalul Buzău,4,7,3.0,4.0
+1484259,1764857700,2585,2599,Sepsi OSK Sfantu Gheorghe,Universitatea Cluj,2,2,2.0,1.0
+1484256,1764865800,2604,2246,Metaloglobus,CFR 1907 Cluj,2,2,1.0,1.0
+1484251,1764874800,2598,632,Petrolul Ploiesti,Universitatea Craiova,0,4,0.0,2.0
+1484402,1770724800,6906,2598,Sănătatea Cluj,Petrolul Ploiesti,1,3,0.0,0.0
+1484394,1770746400,2246,6231,CFR 1907 Cluj,Rapid,1,1,0.0,0.0
+1484396,1770746400,7469,2592,Dumbrăviţa,Arges Pitesti,1,2,0.0,0.0
+1484398,1770811200,6898,2604,Slatina,Metaloglobus,2,2,2.0,2.0
+1484404,1770832800,2599,6886,Universitatea Cluj,Oţelul,2,0,0.0,0.0
+1484401,1770832800,6875,2585,Metalul Buzău,Sepsi OSK Sfantu Gheorghe,1,0,1.0,0.0
+1484403,1770832800,6899,6230,Sporting Lieşti,Csikszereda,0,5,0.0,0.0
+1484399,1770912000,635,2579,Dinamo Bucuresti,AFC Hermannstadt,2,0,0.0,0.0
+1484395,1770912000,2580,2581,Concordia,FC Botosani,2,3,1.0,1.0
+1484397,1770912000,19170,2596,CS Dinamo București,Farul Constanta,0,4,0.0,2.0
+1484405,1770921000,632,559,Universitatea Craiova,FCSB,2,2,1.0,1.0
+1484400,1770921000,22824,2589,Gloria Bistriţa,Uta Arad,1,0,1.0,0.0
+1522557,1772557200,2599,2579,Universitatea Cluj,AFC Hermannstadt,2,1,0.0,0.0
+1522556,1772638200,2592,22824,Arges Pitesti,Gloria Bistriţa,2,2,1.0,0.0
+1522558,1772649000,632,2246,Universitatea Craiova,CFR 1907 Cluj,1,1,0.0,0.0
+1522555,1772733600,635,6875,Dinamo Bucuresti,Metalul Buzău,1,0,1.0,0.0
+1530103,1776789000,2592,2599,Arges Pitesti,Universitatea Cluj,1,1,1.0,0.0
+1530102,1776965400,635,632,Dinamo Bucuresti,Universitatea Craiova,0,0,0.0,0.0
+1542714,1778691600,2599,632,Universitatea Cluj,Universitatea Craiova,0,0,0.0,0.0

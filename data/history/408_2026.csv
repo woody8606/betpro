@@ -100,3 +100,7 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1562125,1795284000,5354,668,Larne,Ballymena United,4,0,1,0
 1562130,1795808700,669,5351,Coleraine FC,Dungannon Swifts,0,1,0,1
 1562132,1795808700,5352,5354,Glentoran,Larne,1,1,0,0
+1562131,1795874400,697,583,Crusaders FC,Linfield,0,3,0,1
+1562129,1795878000,11112,5350,Bangor,Carrick Rangers,1,2,0,2
+1562133,1795878000,11114,5348,Limavady United,Portadown,2,0,1,0
+1562128,1795888800,668,2266,Ballymena United,Cliftonville FC,2,1,1,0

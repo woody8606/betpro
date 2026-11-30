@@ -113,3 +113,9 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1557484,1795878000,33,55,Manchester United,Brentford,0,4,0,2,2.47,2.42
 1557483,1795878000,63,1346,Leeds,Coventry,3,0,2,0,2.85,0.59
 1557482,1795887000,57,66,Ipswich,Aston Villa,2,2,1,2,0.88,2.24
+1557480,1795953600,45,40,Everton,Liverpool,1,1,1,1,0.75,1.52
+1557481,1795961100,36,35,Fulham,Bournemouth,1,2,1,1,1.54,1.76
+1557478,1795961100,51,34,Brighton,Newcastle,0,1,0,1,1.76,1.03
+1557479,1795961100,52,64,Crystal Palace,Hull City,2,3,0,1,0.86,1.23
+1557486,1795961100,746,47,Sunderland,Tottenham,0,2,0,1,0.71,1.57
+1557477,1795969800,42,50,Arsenal,Manchester City,2,2,1,1,1.97,1.12

@@ -168,3 +168,5 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1509229,1795532400,3505,2262,Gagra,Dinamo Tbilisi,1,2,0,1
 1509231,1795599000,10017,685,Samgurali,Torpedo Kutaisi,0,1,0,0
 1509230,1795618800,3501,13847,Rustavi,Meshakhte,2,1,0,1
+1509228,1795795200,705,3499,Dinamo Batumi,Dila,2,0,1,0
+1509225,1795944600,13847,2262,Meshakhte,Dinamo Tbilisi,3,0,2,0

@@ -1132,3 +1132,7 @@ date,kickoff,fid,league,match,kind,market,p,p_bot,p_ref,odds,book,book_id,edge,c
 2026-11-29,17:00,1573064,Spain - Segunda División RFEF - Group 4,Xerez - Linares Deportivo,bomba scor,CS_0_0,0.1579,0.1579,,8.5,Betfair,3.0,,,,,
 2026-11-29,19:45,1552833,France - Ligue 1,Lyon - Monaco,value,1,0.4689,0.5364,0.4238,2.3,Betfair,3.0,0.0784,,,,
 2026-11-29,22:00,1600700,Chile - Segunda División,Deportes Rengo - Provincial Ovalle,bomba scor,CS_1_0,0.1026,0.1026,,10.0,Betfair,3.0,,,,,
+2026-12-01,19:00,1564445,England - League One,Leyton Orient - Peterborough,top,1,0.4553,0.4532,0.4567,2.2,Betfair,3.0,0.0017,,,,
+2026-12-01,19:45,1564439,England - League One,Barnsley - Wycombe,top,O35,0.435,0.4714,0.4107,2.38,Betfair,3.0,0.0352,,,,
+2026-12-01,19:45,1564440,England - League One,Blackpool - Luton,top,O35,0.431,0.4615,0.4107,2.45,Betfair,3.0,0.056,,,,
+2026-12-01,19:45,1563898,England - League Two,York - Shrewsbury,value,1,0.5395,0.562,0.5246,1.9,Betfair,3.0,0.0251,,,,
