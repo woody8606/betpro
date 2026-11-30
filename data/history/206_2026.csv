@@ -1,0 +1,85 @@
+fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
+1637559,1789480800,13442,28380,Afyonkarahisarspor,Urgupspor,2,1,1,1
+1637560,1789491600,3566,19303,Altay,Söke 1970,2,4,0,2
+1637565,1789556400,6518,28389,Dersimspor,Gelecek Siirt,0,3,0,2
+1637569,1789556400,6526,6529,Karaman FK,Kepezspor,2,3,1,1
+1637574,1789556400,13374,28377,Sinopspor,Arit Kayadibi,0,3,0,1
+1637575,1789556400,21035,28387,Tokat Bld Plevnespor,Kesap,3,0,1,0
+1637562,1789556400,28378,28381,Bayburtspor,Borcka Spor,3,0,1,0
+1637573,1789556400,28383,21997,Osmaneli Belediyespor,Anadolu Üniversitesi,0,1,0,0
+1637570,1789556400,28385,6525,Kilis Birlikgucu,Kahta 02 Spor,0,2,0,1
+1637567,1789556400,28390,6527,Gole Spor,Kars 36,0,5,0,1
+1637566,1789560000,26465,24957,Galata,Yalova Yeşilovaspor,1,1,0,1
+1637568,1789560000,26467,3609,İnkılapspor,Beykoz Anadolu,1,3,1,0
+1637576,1789560000,28379,19301,Uzunkopruspor,Kartal Bulvarspor,1,5,1,2
+1637563,1789567200,7396,28388,Bucaspor 1928,Gaziemirspor,0,4,0,1
+1637571,1789574400,6531,6341,Kırıkkale Büyük Anadolu,Kırşehir Belediyespor,0,3,0,1
+1637577,1789578000,6546,6516,Yeni Mersin Idmanyurdu,Bucak Oğuzhanspor,5,1,2,1
+1637561,1789644600,19299,28382,Amasyaspor 1968,Cankirigucu,10,0,7,0
+1637572,1789660800,17261,28384,Orduspor 1967,Torul Belediye Genclik,10,0,6,0
+1640692,1791284400,3596,28378,Kırklarelispor,Bayburtspor,0,0,0,0
+1640677,1791284400,6513,21998,Bitlis Özgüzelderespor,Silifke Belediyespor,6,0,1,0
+1640700,1791295200,3602,28377,Sakaryaspor,Arit Kayadibi,2,0,0,0
+1640691,1791302400,7409,13442,Karsiyaka,Afyonkarahisarspor,3,1,1,1
+1640675,1791370800,3564,27999,Adanaspor,Adana Adaletgucu,0,2,0,2
+1640687,1791370800,3575,7408,Hatayspor,Karaköprü Belediyespor,1,2,0,0
+1640705,1791370800,3611,7399,Zonguldak Kömürspor,Düzcespor,0,1,0,0
+1640690,1791370800,6527,7404,Kars 36,Fatsa Belediyespor,1,0,1,0
+1640703,1791370800,6538,15361,Somaspor,Alanya 1221 FK,4,2,2,0
+1640698,1791370800,7418,6546,Osmaniyespor,Yeni Mersin Idmanyurdu,0,3,0,0
+1640699,1791370800,7420,7401,Pazarspor,Erbaaspor,3,1,0,0
+1640686,1791370800,13446,3563,Hakkari Zapspor,Adana Demirspor,6,1,3,0
+1640695,1791370800,20295,6341,Mazıdağı Fosfatspor,Kırşehir Belediyespor,1,0,1,0
+1640704,1791370800,21035,3587,Tokat Bld Plevnespor,Etimesgut SK,1,5,1,2
+1640696,1791370800,22445,6509,Niğde Belediyesispor,Ağrı 1970,0,2,0,2
+1640676,1791372600,6512,3568,Bigaspor,Balıkesirspor,0,3,0,1
+1640678,1791372600,6517,19299,Bursa Yıldırımspor,Amasyaspor 1968,2,0,1,0
+1640685,1791372600,7405,22448,Gölcükspor,Yozgat Bld Bozokspor,2,0,1,0
+1640689,1791372600,7407,26465,Karacabey Belediyespor,Galata,1,1,0,0
+1640701,1791372600,7422,19301,Silivrispor,Kartal Bulvarspor,3,2,0,1
+1640702,1791372600,19303,13407,Söke 1970,Ayvalikgucu,1,1,1,0
+1640693,1791372600,21994,24603,Küçükçekmece Sinopspor,Beykoz İshaklıspor,5,1,1,1
+1640681,1791372600,21997,6529,Anadolu Üniversitesi,Kepezspor,4,2,2,1
+1640684,1791372600,24602,3610,Nilüfer Belediye,Uşak Spor,2,0,0,0
+1640688,1791374400,20294,3609,Karabük İdman Yurdu,Beykoz Anadolu,1,0,1,0
+1640683,1791374400,28388,3590,Gaziemirspor,Fethiyespor,0,2,0,0
+1640694,1791381600,6541,28389,Yeşilyurt Belediyespor,Gelecek Siirt,3,1,1,0
+1640682,1791392400,3572,6508,Eskişehirspor,Akşehirspor,4,1,2,1
+1640680,1791457200,21995,6525,Talasgücü Belediyespor,Kahta 02 Spor,2,0,0,0
+1640679,1791468000,26470,7421,Denizli İYG,Serik Spor,0,1,0,1
+1640697,1791478800,17261,13369,Orduspor 1967,Karadeniz Ereğli BSK,4,1,0,0
+1645417,1793095200,6509,3578,Ağrı 1970,İstanbulspor,1,2,0,0
+1645428,1793097000,3587,3573,Etimesgut SK,Gaziantep FK,0,4,0,2
+1645442,1793097000,7420,21993,Pazarspor,Aliağa FAŞ,0,1,0,1
+1645432,1793097000,21996,24601,İnegöl Kafkas Gençlik, Kahramanmaraş İstiklal Spor,1,4,0,2
+1645425,1793102400,3571,21995,Elazığspor,Talasgücü Belediyespor,0,2,0,0
+1645445,1793102400,3605,13407,Sarıyer,Ayvalikgucu,1,0,0,0
+1645441,1793102400,17261,6342,Orduspor 1967,Vanspor FK,2,0,1,0
+1645416,1793102400,27999,1010,Adana Adaletgucu,Ankaragücü,1,2,1,0
+1645423,1793104200,3569,7409,Boluspor,Karsiyaka,1,1,1,0
+1645439,1793113200,7411,20295,Kocaelispor,Mazıdağı Fosfatspor,3,0,1,0
+1645449,1793116800,6546,6536,Yeni Mersin Idmanyurdu,Muş Sport Klübü,1,2,0,2
+1645418,1793122200,996,6504,Alanyaspor,12 Bingölspor,4,1,2,0
+1645436,1793181600,6527,1005,Kars 36,Antalyaspor,0,2,0,1
+1645420,1793183400,780,3596,Ankaraspor,Kırklarelispor,2,2,2,0
+1645419,1793183400,3581,24602,Ankara Demirspor,Nilüfer Belediye,0,1,0,1
+1645438,1793183400,3594,7392,Kastamonuspor,24 Erzincanspor,1,4,1,3
+1645440,1793183400,3599,7407,Menemen FK,Karacabey Belediyespor,0,1,0,0
+1645433,1793183400,3612,22010,İnegölspor,Sebat Gençlikspor,1,4,1,3
+1645431,1793183400,6511,6541,Güzide Gebzespor,Yeşilyurt Belediyespor,0,4,0,2
+1645424,1793183400,7399,6523,Düzcespor,Isparta 32 Spor,0,2,0,0
+1645446,1793183400,7421,13446,Serik Spor,Hakkari Zapspor,1,1,0,0
+1645447,1793183400,7422,7406,Silivrispor,Beyoğlu Yeni Çarşı,3,2,2,0
+1645426,1793183400,21997,6507,Anadolu Üniversitesi,68 Aksaray Belediyespor,3,1,0,0
+1645421,1793188800,3568,15101,Balıkesirspor,Arnavutköy Belediyespor,1,0,0,0
+1645448,1793188800,3577,21994,Ümraniyespor,Küçükçekmece Sinopspor,1,1,1,0
+1645435,1793188800,3589,6538,Fatih Karagümrük,Somaspor,0,0,0,0
+1645444,1793188800,3613,7405,Şanlıurfaspor,Gölcükspor,3,1,2,0
+1645415,1793188800,22009,11092,Adana 01 FK,Kütahyaspor,1,1,1,1
+1645443,1793199600,3602,6517,Sakaryaspor,Bursa Yıldırımspor,2,3,0,1
+1645414,1793208600,7426,6340,Yeni Orduspor,1461 Trabzon FK,0,2,0,2
+1645422,1793269800,6513,1001,Bitlis Özgüzelderespor,Kayserispor,4,1,2,0
+1645430,1793277000,997,7408,Gençlerbirliği S.K.,Karaköprü Belediyespor,5,0,3,0
+1645437,1793286000,1004,22451,Kasımpaşa,Çorluspor 1947,3,1,1,0
+1645427,1793295000,3572,17259,Eskişehirspor,Iğdır FK,1,0,0,0
+1645429,1793786400,3590,3588,Fethiyespor,Eyüpspor,2,4,1,2

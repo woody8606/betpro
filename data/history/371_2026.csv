@@ -71,3 +71,6 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1551492,1795435200,609,4331,Shkendija,Sileks,1,1,1,0
 1551497,1795777200,24781,4333,Shkëndija Haraçinë,Bregalnica Štip,0,0,0,0
 1551496,1795780800,22153,4332,Bashkimi Kumanovo,Skopje,1,2,0,0
+1551498,1795863600,4331,4346,Sileks,Struga,1,0,0,0
+1551495,1795863600,19753,574,Aresimi,Vardar Skopje,0,1,0,1
+1551499,1795867200,4348,609,Tikveš,Shkendija,0,2,0,0

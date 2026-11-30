@@ -1,0 +1,19 @@
+fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
+1649711,1795266000,10659,25709,Cheminots,KFA,1,0,,
+1649712,1795266000,16792,16791,JS Talangaï,Inter Club,1,1,,
+1649713,1795269600,8105,25710,Léopards de Dolisié,Ponténégrine,0,2,,
+1649714,1795273200,8082,18188,CARA Brazzaville,Nouvelle Génération,1,1,0.0,1.0
+1649715,1795273200,16798,16794,V.Club Mokanda,Nathaly's,1,1,,
+1649716,1795352400,6428,16793,Otôho d'Oyo,Kondzo,2,0,1.0,0.0
+1649717,1795359600,20462,22720,Jeunesse Unie de Kintélé,Vegas,0,0,0.0,0.0
+1649718,1795611600,16797,8077,Racing Club Brazzavile,Étoile du Congo,0,1,,
+1649719,1795618800,26606,3170,Red Stars,Diables Noirs,0,0,0.0,0.0
+1649720,1795784400,18188,16793,Nouvelle Génération,Kondzo,1,3,0.0,2.0
+1649721,1795791600,22720,16792,Vegas,JS Talangaï,0,1,,
+1649722,1795870800,3170,20462,Diables Noirs,Jeunesse Unie de Kintélé,1,0,0.0,0.0
+1649723,1795870800,25709,8105,KFA,Léopards de Dolisié,0,1,,
+1649724,1795878000,8077,8082,Étoile du Congo,CARA Brazzaville,0,0,0.0,0.0
+1649725,1795878000,16794,25710,Nathaly's,Ponténégrine,1,0,,
+1649726,1795957200,26606,16797,Red Stars,Racing Club Brazzavile,4,1,2.0,1.0
+1649727,1795960800,16798,10659,V.Club Mokanda,Cheminots,1,0,1.0,0.0
+1649728,1795964400,16791,6428,Inter Club,Otôho d'Oyo,1,1,0.0,1.0
