@@ -263,3 +263,11 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1510504,1795323600,2760,2758,Jeonnam Dragons,Ansan Greeners,1,2,1,0
 1510506,1795332600,2749,2753,Seoul E-Land FC,Asan Mugunghwa,1,1,0,0
 1510505,1795332600,7098,7060,Paju Citizen,Cheonan City,1,2,0,0
+1510509,1795842000,7076,2757,Gimhae City,Seongnam FC,0,2,0,0
+1510514,1795842000,9171,7098,Yongin City,Paju Citizen,1,2,0,0
+1510511,1795928400,2751,2749,Gyeongnam FC,Seoul E-Land FC,0,2,0,1
+1510507,1795928400,2753,2752,Asan Mugunghwa,Busan I Park,0,0,0,0
+1510513,1795928400,2756,7061,Suwon City FC,Cheongju,3,3,2,1
+1510512,1795928400,2760,2765,Jeonnam Dragons,Suwon Bluewings,2,2,1,1
+1510508,1795928400,7060,2747,Cheonan City,Daegu FC,1,1,0,1
+1510510,1795928400,7078,7087,Gimpo Citizen,Hwaseong,0,1,0,0

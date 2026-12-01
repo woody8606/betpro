@@ -236,3 +236,6 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1526039,1795860000,388,391,Bate Borisov,FC Isloch Minsk R.,1,1,0,0
 1526042,1795860000,750,394,Naftan,Dinamo Minsk,1,2,1,2
 1526040,1795860000,3384,7808,Belshina,ML Vitebsk,0,2,0,1
+1526046,1795946400,385,3383,Torpedo Zhodino,Baranovichi,1,2,0,1
+1526043,1795946400,387,389,Neman,FC Gomel,2,3,0,2
+1526044,1795946400,751,386,Slavia Mozyr,Dinamo Brest,0,1,0,1
