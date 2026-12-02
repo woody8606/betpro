@@ -1180,3 +1180,8 @@ date,kickoff,fid,league,match,kind,market,p,p_bot,p_ref,odds,book,book_id,edge,c
 2026-12-02,12:30,1628402,Albania - 1st Division,Korabi Peshkopi - Besëlidhja Lezhë,bomba scor,CS_0_0,0.3365,0.3365,,8.0,Betfair,3.0,,,,,
 2026-12-02,12:30,1628400,Albania - 1st Division,Bylis - Oriku,bomba scor,CS_1_0,0.2152,0.2152,,6.0,Betfair,3.0,,,,,
 2026-12-02,12:30,1628399,Albania - 1st Division,Burreli - Flamurtari,bomba scor,CS_0_1,0.1694,0.1694,,6.0,Betfair,3.0,,,,,
+2026-12-02,18:00,1646675,Switzerland - Schweizer Cup,Yverdon Sport - FC Thun,top,O35,0.4742,0.5333,0.4349,2.15,Betfair,3.0,0.0196,,,,
+2026-12-02,19:45,1556718,Scotland - Premiership,Dundee - Celtic,top,O35,0.4547,0.5058,0.4207,2.2,Betfair,3.0,0.0004,,,,
+2026-12-02,14:00,1648209,Poland - Cup,Tychy 71 - Chrobry Głogów,value,H15,0.4347,0.4875,0.3995,2.38,Betfair,3.0,0.0345,,,,
+2026-12-02,17:00,1648351,Germany - DFB Pokal,Bayer Leverkusen - RB Leipzig,value,1,0.5494,0.6155,0.5053,1.87,Betfair,3.0,0.0274,,,,
+2026-12-02,18:00,1640308,Egypt - League Cup,Masr - Wadi Degla,bomba scor,CS_0_0,0.1927,0.1927,,6.5,Betfair,3.0,,,,,
