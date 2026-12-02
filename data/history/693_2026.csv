@@ -44,3 +44,8 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1642648,1795352400,15229,24879,Asteras Varis,Nea Ionia,1,0,1,0
 1642647,1795352400,15235,13921,Ilioupoli,Ethnikos Asteras,1,1,1,1
 1642650,1795352400,24860,5064,Saronikos Anavyssou,Thyella Diastavroseos,1,2,1,1
+1642651,1795870800,2086,24860,Acharnaikos,Saronikos Anavyssou,1,0,0,0
+1642653,1795870800,13915,15229,Asteras Magoula,Asteras Varis,1,2,0,2
+1642652,1795870800,13921,5064,Ethnikos Asteras,Thyella Diastavroseos,4,1,0,0
+1642655,1795870800,15236,6304,Pannaxiakos,Ilisiakos,2,0,2,0
+1642654,1795870800,18057,15235,AE Mykonos,Ilioupoli,3,0,2,0

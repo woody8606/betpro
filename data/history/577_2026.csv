@@ -39,3 +39,12 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1620064,1794661200,28150,26578,Mpam,Iraklis Therm.,0,3,0,2
 1620065,1794661200,28152,26581,Panedessaikos,Akrites Sykeon,2,0,0,0
 1620066,1794747600,20056,28149,PAO Kristoni,Finikas Polichnis,1,1,0,1
+1620068,1795352400,12366,28152,Kilkisiakos,Panedessaikos,1,3,0,1
+1620069,1795352400,12372,28146,Makedonikos Neapolis,Agiou Nikolaou,1,0,0,0
+1620019,1795352400,26581,20056,Akrites Sykeon,PAO Kristoni,0,3,0,1
+1620067,1795352400,28149,26578,Finikas Polichnis,Iraklis Therm.,0,1,0,0
+1620070,1795352400,28154,12375,Polykastrou,Poseidon Nea Michaniona,0,0,0,0
+1620074,1795870800,12375,28146,Poseidon Nea Michaniona,Agiou Nikolaou,0,0,0,0
+1620071,1795870800,26581,28149,Akrites Sykeon,Finikas Polichnis,0,3,0,2
+1620072,1795870800,28150,28154,Mpam,Polykastrou,1,1,0,1
+1620073,1795870800,28152,12372,Panedessaikos,Makedonikos Neapolis,0,0,0,0

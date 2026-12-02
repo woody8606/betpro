@@ -1132,44 +1132,51 @@ date,kickoff,fid,league,match,kind,market,p,p_bot,p_ref,odds,book,book_id,edge,c
 2026-11-29,17:00,1573064,Spain - Segunda División RFEF - Group 4,Xerez - Linares Deportivo,bomba scor,CS_0_0,0.1579,0.1579,,8.5,Betfair,3.0,,,,pierdut,-1.0
 2026-11-29,19:45,1552833,France - Ligue 1,Lyon - Monaco,value,1,0.4689,0.5364,0.4238,2.3,Betfair,3.0,0.0784,2.25,0.0222,pierdut,-1.0
 2026-11-29,22:00,1600700,Chile - Segunda División,Deportes Rengo - Provincial Ovalle,bomba scor,CS_1_0,0.1026,0.1026,,10.0,Betfair,3.0,,,,pierdut,-1.0
-2026-12-01,19:00,1564445,England - League One,Leyton Orient - Peterborough,top,1,0.4553,0.4532,0.4567,2.2,Betfair,3.0,0.0017,,,,
-2026-12-01,19:45,1564439,England - League One,Barnsley - Wycombe,top,O35,0.435,0.4714,0.4107,2.38,Betfair,3.0,0.0352,,,,
-2026-12-01,19:45,1564440,England - League One,Blackpool - Luton,top,O35,0.431,0.4615,0.4107,2.45,Betfair,3.0,0.056,,,,
-2026-12-01,19:45,1563898,England - League Two,York - Shrewsbury,value,1,0.5395,0.562,0.5246,1.9,Betfair,3.0,0.0251,,,,
+2026-12-01,19:00,1564445,England - League One,Leyton Orient - Peterborough,top,1,0.4553,0.4532,0.4567,2.2,Betfair,3.0,0.0017,,,iesit,1.2
+2026-12-01,19:45,1564439,England - League One,Barnsley - Wycombe,top,O35,0.435,0.4714,0.4107,2.38,Betfair,3.0,0.0352,,,iesit,1.38
+2026-12-01,19:45,1564440,England - League One,Blackpool - Luton,top,O35,0.431,0.4615,0.4107,2.45,Betfair,3.0,0.056,,,pierdut,-1.0
+2026-12-01,19:45,1563898,England - League Two,York - Shrewsbury,value,1,0.5395,0.562,0.5246,1.9,Betfair,3.0,0.0251,2.1,-0.0952,iesit,0.9
 2026-11-30,12:00,1637730,Indonesia - Liga 2,Bekasi City - Semen Padang,value,1,0.4129,0.4554,0.3847,2.6,Betfair,3.0,0.0736,2.4,0.0833,pierdut,-1.0
 2026-11-30,10:00,1581986,Ukraine - Persha Liga,Chernihiv - Probiy Horodenka,bomba HT/FT,HTFT_1_1,0.2973,0.2973,0.2506,3.4,Betfair,3.0,,,,pierdut,-1.0
 2026-11-30,08:30,1637729,Indonesia - Liga 2,Persiku Kudus - PSMS Medan,bomba scor,CS_1_1,0.1173,0.1173,,11.0,Betfair,3.0,,,,pierdut,-1.0
 2026-11-30,22:05,1653345,Jamaica - Premier League,Waterhouse - Molynes United,bomba scor,CS_1_0,0.136,0.136,,8.0,Betfair,3.0,,,,pierdut,-1.0
 2026-11-30,20:00,1570467,Spain - La Liga,Espanyol - Getafe,bomba scor,CS_0_0,0.1255,0.1255,0.111,8.5,Betfair,3.0,,,,iesit,7.5
 2026-11-30,20:15,1575547,Portugal - Primeira Liga,Benfica - Famalicao,bomba scor,CS_1_0,0.1109,0.1109,0.1045,10.0,Betfair,3.0,,,,pierdut,-1.0
-2026-12-01,11:00,1598756,Portugal - Liga Revelação U23,Gil Vicente U23 - Torreense U23,top,H15,0.4512,0.5087,0.4128,2.25,Betfair,3.0,0.0151,,,,
-2026-12-01,12:30,1649104,Turkey - Türkiye Kupası,Manisa F.K. - Sebat Gençlikspor,top,A15,0.5027,0.5151,0.4944,2.1,Betfair,3.0,0.0556,,,,
-2026-12-01,17:30,1649099,Turkey - Türkiye Kupası,Karabük İdman Yurdu - Konyaspor,top,H15,0.4446,0.4846,0.418,2.38,Betfair,3.0,0.0582,,,,
-2026-12-01,17:45,1555562,Israel - Ligat Ha'al,Maccabi Petah Tikva - Hapoel Petah Tikva,top,H15,0.522,0.577,0.4854,2.0,Betfair,3.0,0.0441,,,,
-2026-12-01,18:00,1646042,World - World Cup - Women - Qualification Europe,Switzerland W - Austria W,top,H15,0.4889,0.5281,0.4628,2.1,Betfair,3.0,0.0267,,,,
-2026-12-01,12:15,1629995,World - AFC Champions League Elite,Buriram United - Kyoto Sanga,value,1,0.41,0.4761,0.366,2.5,Betfair,3.0,0.025,,,,
-2026-12-01,17:30,1649099,Turkey - Türkiye Kupası,Karabük İdman Yurdu - Konyaspor,value,H15,0.4446,0.4846,0.418,2.38,Betfair,3.0,0.0582,,,,
-2026-12-01,17:45,1555562,Israel - Ligat Ha'al,Maccabi Petah Tikva - Hapoel Petah Tikva,value,H15,0.522,0.577,0.4854,2.0,Betfair,3.0,0.0441,,,,
-2026-12-01,18:00,1646042,World - World Cup - Women - Qualification Europe,Switzerland W - Austria W,value,H15,0.4889,0.5281,0.4628,2.1,Betfair,3.0,0.0267,,,,
-2026-12-01,20:00,1557491,England - Premier League,Coventry - Ipswich,value,H15,0.5116,0.5834,0.4637,2.1,Betfair,3.0,0.0743,,,,
-2026-12-01,12:15,1629994,World - AFC Champions League Elite,Beijing Guoan - Ratchaburi,top,O35,0.5029,0.5667,0.4603,2.1,Betfair,3.0,0.056,,,,
-2026-12-01,19:00,1648052,Denmark - DBU Pokalen,Nykobing FC - Brondby,top,O35,0.4878,0.5426,0.4512,2.15,Betfair,3.0,0.0487,,,,
-2026-12-01,19:00,1645558,Bolivia - Primera División,Real Oruro - ABB,top,A15,0.5023,0.5216,0.4894,2.0,Betfair,3.0,0.0046,,,,
-2026-12-01,19:45,1563895,England - League Two,Northampton - Fleetwood Town,value,1,0.3965,0.4537,0.3583,2.6,Betfair,3.0,0.0308,,,,
-2026-12-01,01:00,1653346,Jamaica - Premier League,Arnett Gardens - Chapelton,bomba scor,CS_1_0,0.188,0.188,,7.0,Betfair,3.0,,,,,
-2026-12-01,23:30,1645560,Bolivia - Primera División,Real Potosí - Universitario de Vinto,bomba scor,CS_1_0,0.1601,0.1601,,8.0,Betfair,3.0,,,,,
-2026-12-01,17:30,1649099,Turkey - Türkiye Kupası,Karabük İdman Yurdu - Konyaspor,bomba scor,CS_1_0,0.1503,0.1503,,10.0,Betfair,3.0,,,,,
-2026-12-01,11:00,1635027,Vietnam - V.League 2,Hung Yen - Văn Hiến,top,O25,0.4788,0.5405,0.4377,2.1,Betfair,3.0,0.0055,,,,
-2026-12-01,13:30,1651128,South-Africa - Cup,Midlands Wanderers - Lerumo Lions,top,2,0.5041,0.5758,0.4564,2.05,Betfair,3.0,0.0335,,,,
-2026-12-01,19:30,1646669,Switzerland - Schweizer Cup,Lausanne - Grasshoppers,top,H15,0.4765,0.4965,0.4632,2.1,Betfair,3.0,0.0006,,,,
-2026-12-01,20:00,1651668,Spain - Copa del Rey,FC Cartagena - Elche,value,H15,0.4129,0.4777,0.3697,2.5,Betfair,3.0,0.0323,,,,
-2026-12-01,17:00,1635347,Uganda - Premier League,UPDF - Vipers,bomba HT/FT,HTFT_X_2,0.2501,0.2501,0.2135,4.2,Betfair,3.0,,,,,
-2026-12-01,17:00,1635347,Uganda - Premier League,UPDF - Vipers,bomba scor,CS_0_1,0.2172,0.2172,,5.0,Betfair,3.0,,,,,
-2026-12-01,08:30,1635026,Vietnam - V.League 2,Long An - Lam Dong,bomba scor,CS_1_0,0.1774,0.1774,,6.0,Betfair,3.0,,,,,
-2026-12-01,13:00,1611464,Algeria - Ligue 1,Olympique Akbou - Témouchent,bomba scor,CS_0_0,0.1581,0.1581,0.1283,6.5,Betfair,3.0,,,,,
+2026-12-01,11:00,1598756,Portugal - Liga Revelação U23,Gil Vicente U23 - Torreense U23,top,H15,0.4512,0.5087,0.4128,2.25,Betfair,3.0,0.0151,,,iesit,1.25
+2026-12-01,12:30,1649104,Turkey - Türkiye Kupası,Manisa F.K. - Sebat Gençlikspor,top,A15,0.5027,0.5151,0.4944,2.1,Betfair,3.0,0.0556,,,iesit,1.1
+2026-12-01,17:30,1649099,Turkey - Türkiye Kupası,Karabük İdman Yurdu - Konyaspor,top,H15,0.4446,0.4846,0.418,2.38,Betfair,3.0,0.0582,,,pierdut,-1.0
+2026-12-01,17:45,1555562,Israel - Ligat Ha'al,Maccabi Petah Tikva - Hapoel Petah Tikva,top,H15,0.522,0.577,0.4854,2.0,Betfair,3.0,0.0441,,,pierdut,-1.0
+2026-12-01,18:00,1646042,World - World Cup - Women - Qualification Europe,Switzerland W - Austria W,top,H15,0.4889,0.5281,0.4628,2.1,Betfair,3.0,0.0267,,,pierdut,-1.0
+2026-12-01,12:15,1629995,World - AFC Champions League Elite,Buriram United - Kyoto Sanga,value,1,0.41,0.4761,0.366,2.5,Betfair,3.0,0.025,2.15,0.1628,iesit,1.5
+2026-12-01,17:30,1649099,Turkey - Türkiye Kupası,Karabük İdman Yurdu - Konyaspor,value,H15,0.4446,0.4846,0.418,2.38,Betfair,3.0,0.0582,4.0,-0.405,pierdut,-1.0
+2026-12-01,17:45,1555562,Israel - Ligat Ha'al,Maccabi Petah Tikva - Hapoel Petah Tikva,value,H15,0.522,0.577,0.4854,2.0,Betfair,3.0,0.0441,1.83,0.0929,pierdut,-1.0
+2026-12-01,18:00,1646042,World - World Cup - Women - Qualification Europe,Switzerland W - Austria W,value,H15,0.4889,0.5281,0.4628,2.1,Betfair,3.0,0.0267,2.25,-0.0667,pierdut,-1.0
+2026-12-01,20:00,1557491,England - Premier League,Coventry - Ipswich,value,H15,0.5116,0.5834,0.4637,2.1,Betfair,3.0,0.0743,2.1,0.0,iesit,1.1
+2026-12-01,12:15,1629994,World - AFC Champions League Elite,Beijing Guoan - Ratchaburi,top,O35,0.5029,0.5667,0.4603,2.1,Betfair,3.0,0.056,,,pierdut,-1.0
+2026-12-01,19:00,1648052,Denmark - DBU Pokalen,Nykobing FC - Brondby,top,O35,0.4878,0.5426,0.4512,2.15,Betfair,3.0,0.0487,,,iesit,1.15
+2026-12-01,19:00,1645558,Bolivia - Primera División,Real Oruro - ABB,top,A15,0.5023,0.5216,0.4894,2.0,Betfair,3.0,0.0046,,,iesit,1.0
+2026-12-01,19:45,1563895,England - League Two,Northampton - Fleetwood Town,value,1,0.3965,0.4537,0.3583,2.6,Betfair,3.0,0.0308,2.9,-0.1034,pierdut,-1.0
+2026-12-01,01:00,1653346,Jamaica - Premier League,Arnett Gardens - Chapelton,bomba scor,CS_1_0,0.188,0.188,,7.0,Betfair,3.0,,,,pierdut,-1.0
+2026-12-01,23:30,1645560,Bolivia - Primera División,Real Potosí - Universitario de Vinto,bomba scor,CS_1_0,0.1601,0.1601,,8.0,Betfair,3.0,,,,pierdut,-1.0
+2026-12-01,17:30,1649099,Turkey - Türkiye Kupası,Karabük İdman Yurdu - Konyaspor,bomba scor,CS_1_0,0.1503,0.1503,,10.0,Betfair,3.0,,,,pierdut,-1.0
+2026-12-01,11:00,1635027,Vietnam - V.League 2,Hung Yen - Văn Hiến,top,O25,0.4788,0.5405,0.4377,2.1,Betfair,3.0,0.0055,,,iesit,1.1
+2026-12-01,13:30,1651128,South-Africa - Cup,Midlands Wanderers - Lerumo Lions,top,2,0.5041,0.5758,0.4564,2.05,Betfair,3.0,0.0335,,,pierdut,-1.0
+2026-12-01,19:30,1646669,Switzerland - Schweizer Cup,Lausanne - Grasshoppers,top,H15,0.4765,0.4965,0.4632,2.1,Betfair,3.0,0.0006,,,iesit,1.1
+2026-12-01,20:00,1651668,Spain - Copa del Rey,FC Cartagena - Elche,value,H15,0.4129,0.4777,0.3697,2.5,Betfair,3.0,0.0323,2.25,0.1111,iesit,1.5
+2026-12-01,17:00,1635347,Uganda - Premier League,UPDF - Vipers,bomba HT/FT,HTFT_X_2,0.2501,0.2501,0.2135,4.2,Betfair,3.0,,,,iesit,3.2
+2026-12-01,17:00,1635347,Uganda - Premier League,UPDF - Vipers,bomba scor,CS_0_1,0.2172,0.2172,,5.0,Betfair,3.0,,,,iesit,4.0
+2026-12-01,08:30,1635026,Vietnam - V.League 2,Long An - Lam Dong,bomba scor,CS_1_0,0.1774,0.1774,,6.0,Betfair,3.0,,,,pierdut,-1.0
+2026-12-01,13:00,1611464,Algeria - Ligue 1,Olympique Akbou - Témouchent,bomba scor,CS_0_0,0.1581,0.1581,0.1283,6.5,Betfair,3.0,,,,pierdut,-1.0
 2026-12-02,01:30,1651156,Colombia - Primera A,America de Cali - Millonarios,top,O25,0.4274,0.4608,0.4051,2.38,Betfair,3.0,0.0171,,,,
 2026-12-02,12:00,1635113,Bosnia - Premijer Liga,BSK Banja Luka - Siroki Brijeg,top,O25,0.4927,0.5509,0.4538,2.1,Betfair,3.0,0.0346,,,,
 2026-12-02,19:00,1651671,Spain - Copa del Rey,Mirandes - Leganes,top,1,0.4024,0.4655,0.3603,2.63,Betfair,3.0,0.0583,,,,
 2026-12-02,19:45,1648355,Germany - DFB Pokal,Eintracht Frankfurt - Borussia Dortmund,top,H15,0.489,0.5462,0.4508,2.1,Betfair,3.0,0.0268,,,,
 2026-12-02,12:00,1635113,Bosnia - Premijer Liga,BSK Banja Luka - Siroki Brijeg,value,O25,0.4927,0.5509,0.4538,2.1,Betfair,3.0,0.0346,,,,
 2026-12-02,19:45,1648355,Germany - DFB Pokal,Eintracht Frankfurt - Borussia Dortmund,value,H15,0.489,0.5462,0.4508,2.1,Betfair,3.0,0.0268,,,,
+2026-12-02,12:15,1629998,World - AFC Champions League Elite,Port FC - Kashima,top,O35,0.4909,0.548,0.4529,2.1,Betfair,3.0,0.031,,,,
+2026-12-02,15:00,1649633,Jordan - League,Doqarah - Al Buqa'a,top,O25,0.4814,0.521,0.455,2.1,Betfair,3.0,0.011,,,,
+2026-12-02,18:30,1646672,Switzerland - Schweizer Cup,FC WIL 1900 - FC Luzern,top,O35,0.5085,0.5728,0.4656,2.05,Betfair,3.0,0.0424,,,,
+2026-12-02,12:00,1649105,Turkey - Türkiye Kupası,Orduspor 1967 - Fatih Karagümrük,value,H15,0.4282,0.482,0.3923,2.5,Betfair,3.0,0.0704,,,,
+2026-12-02,12:30,1628402,Albania - 1st Division,Korabi Peshkopi - Besëlidhja Lezhë,bomba scor,CS_0_0,0.3365,0.3365,,8.0,Betfair,3.0,,,,,
+2026-12-02,12:30,1628400,Albania - 1st Division,Bylis - Oriku,bomba scor,CS_1_0,0.2152,0.2152,,6.0,Betfair,3.0,,,,,
+2026-12-02,12:30,1628399,Albania - 1st Division,Burreli - Flamurtari,bomba scor,CS_0_1,0.1694,0.1694,,6.0,Betfair,3.0,,,,,

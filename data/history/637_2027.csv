@@ -62,3 +62,7 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1635022,1795860000,9164,3668,Dong Thap,Binh Duong,1,1,0,0
 1635023,1795863600,3679,3672,Than Quang Ninh,Ho Chi Minh,2,1,1,0
 1635024,1795863600,9160,3677,Binh Dinh,Sanna Khanh Hoa,0,0,0,0
+1635025,1796113800,9162,9166,Bóng đá Huế,Pho Hien,0,5,0,0
+1635026,1796113800,9165,28215,Long An,Lam Dong,2,3,1,1
+1635027,1796122800,28214,26603,Hung Yen,Văn Hiến,4,0,1,0
+1635028,1796122800,28216,26745,Thai Nguyen,Xuan Thien Phu Tho,0,2,0,1

@@ -39,3 +39,13 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1620312,1794747600,6302,12382,Elassona,Digenis Neochori,1,1,1,0
 1620313,1794747600,12383,26584,Iraklis Larissa,Sarakinos,0,4,0,3
 1620315,1794747600,12384,5041,Pierikos,Ethnikos Neou Keramidiou,3,0,1,0
+1620320,1795352400,5041,2091,Ethnikos Neou Keramidiou,Trikala,1,3,1,2
+1620318,1795352400,6302,6306,Elassona,Karitsa,2,0,2,0
+1620317,1795352400,12382,28159,Digenis Neochori,Feraios,0,3,0,2
+1620316,1795352400,24871,26584,Anthoupoli,Sarakinos,0,3,0,0
+1620319,1795352400,26583,12384,Ermis Exochi,Pierikos,2,0,0,0
+1620321,1795870800,2091,26583,Trikala,Ermis Exochi,3,0,0,0
+1620322,1795870800,5041,24871,Ethnikos Neou Keramidiou,Anthoupoli,4,0,2,0
+1620324,1795870800,12383,12382,Iraklis Larissa,Digenis Neochori,1,2,1,1
+1620325,1795870800,12384,6302,Pierikos,Elassona,0,0,0,0
+1620323,1795870800,28159,6306,Feraios,Karitsa,1,0,0,0
