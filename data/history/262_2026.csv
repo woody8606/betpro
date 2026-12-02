@@ -156,3 +156,7 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1651503,1795662600,2282,2287,Monterrey,Club America,0,0,0,0,0.51,1.37
 1651504,1795741200,2292,2278,CF Pachuca,Guadalajara Chivas,2,1,0,1,0.75,0.43
 1651502,1795749000,2289,2295,Leon,Cruz Azul,0,4,0,2,1.2,1.45
+1651506,1795914000,2283,2281,Atlas,Toluca,2,2,2,0,2.08,2.07
+1651507,1795921800,2287,2282,Club America,Monterrey,0,2,0,0,0.88,3.26
+1651509,1796000820,2278,2292,Guadalajara Chivas,CF Pachuca,4,1,2,0,1.35,2.35
+1651508,1796007600,2295,2289,Cruz Azul,Leon,2,2,0,1,1.02,1.09

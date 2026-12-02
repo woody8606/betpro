@@ -110,3 +110,6 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1603087,1795781700,10509,2928,Al Kholood,Al Khaleej Saihat,2,1,1,1,2.5,1.15
 1603088,1795789200,2933,2944,Al-Qadisiyah FC,Al-Fayha,2,0,0,0,1.46,1.0
 1603086,1795800600,2938,10513,Al-Ittihad FC,NEOM,1,0,0,0,2.86,1.44
+1603085,1795868100,2945,2939,Al-Hazm,Al-Nassr,0,1,0,1,0.42,1.31
+1603082,1795875600,2934,2932,Al-Ettifaq,Al-Hilal Saudi FC,1,3,1,1,0.38,1.54
+1603081,1795887000,2929,2936,Al-Ahli Jeddah,Al Taawon,3,1,1,1,2.07,1.91
