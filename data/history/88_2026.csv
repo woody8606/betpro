@@ -121,5 +121,7 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1552240,1795887900,197,410,PSV Eindhoven,GO Ahead Eagles,4,0,2,0,2.45,1.67
 1552234,1795896000,420,426,Cambuur,Sparta Rotterdam,2,2,1,0,1.75,1.05
 1552235,1795950900,198,207,ADO Den Haag,Utrecht,3,4,1,2,2.57,1.78
-1552241,1795959000,205,210,Fortuna Sittard,Heerenveen,1,2,0,0,,
-1552237,1795959000,209,194,Feyenoord,Ajax,1,1,1,1,,
+1552241,1795959000,205,210,Fortuna Sittard,Heerenveen,1,2,0,0,1.6,2.47
+1552237,1795959000,209,194,Feyenoord,Ajax,1,1,1,1,1.85,0.63
+1552242,1795967100,193,201,PEC Zwolle,AZ Alkmaar,1,1,1,0,1.1,1.44
+1552239,1795978800,413,415,NEC Nijmegen,Twente,0,1,0,1,1.76,1.23

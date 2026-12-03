@@ -6,7 +6,7 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1641308,1791720000,4111,4120,Awassa Kenema,Mekelakeya,0,1,0,0
 1641304,1791720000,4116,26880,Ethiopia Bunna,Sheger Ketema,0,1,0,0
 1641306,1791720000,9983,4112,Hadiya Hosaena,Bahardar,0,1,0,1
-1641305,1791723600,28447,20030,Gamo Chencha,Ethiopian Medhin,0,2,0,1
+1641305,1791723900,28447,20030,Gamo Chencha,Ethiopian Medhin,0,2,0,1
 1641309,1791730800,4123,4130,Sidama Bunna,Ethiopia Nigd Bank,0,1,0,1
 1641313,1792152000,4127,26881,Mebrat Hayl,Negelle Arsi,0,0,0,0
 1641316,1792155600,28446,4112,Halaba Ketema,Bahardar,1,0,0,0
@@ -16,7 +16,7 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1641318,1792324800,4120,4130,Mekelakeya,Ethiopia Nigd Bank,0,1,0,0
 1641315,1792324800,9983,4124,Hadiya Hosaena,Welayta Dicha,1,1,0,0
 1641321,1792497600,4127,26880,Mebrat Hayl,Sheger Ketema,1,0,1,0
-1641325,1792501200,28446,4117,Halaba Ketema,Fasil Ketema,1,1,1,0
+1641325,1792500900,28446,4117,Halaba Ketema,Fasil Ketema,1,1,1,0
 1641322,1792584000,4116,26881,Ethiopia Bunna,Negelle Arsi,0,3,0,2
 1641326,1792670400,4111,4130,Awassa Kenema,Ethiopia Nigd Bank,1,1,1,0
 1641328,1792670400,4119,4110,Kedus Giorgis,Adama Kenema,1,1,0,1
@@ -47,6 +47,7 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1641350,1795350600,4127,28446,Mebrat Hayl,Halaba Ketema,1,0,0,0
 1641352,1795352400,4117,4130,Fasil Ketema,Ethiopia Nigd Bank,0,1,0,1
 1641353,1795352400,26881,28447,Negelle Arsi,Gamo Chencha,1,0,1,0
+1641385,1795602600,4130,9983,Ethiopia Nigd Bank,Hadiya Hosaena,2,2,0,1
 1641330,1795611600,4112,4125,Bahardar,Welwalo Adigrat Uni,1,1,0,1
 1641360,1795782600,4116,28446,Ethiopia Bunna,Halaba Ketema,1,1,0,0
 1641359,1795869000,4127,9983,Mebrat Hayl,Hadiya Hosaena,1,1,0,1
@@ -55,3 +56,5 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1641364,1795955400,4119,4124,Kedus Giorgis,Welayta Dicha,0,0,0,0
 1641358,1795957200,4112,4120,Bahardar,Mekelakeya,0,0,0,0
 1641362,1795964400,26881,4123,Negelle Arsi,Sidama Bunna,0,2,0,0
+1641365,1796040000,4125,4130,Welwalo Adigrat Uni,Ethiopia Nigd Bank,0,1,0,1
+1641363,1796050800,26880,28447,Sheger Ketema,Gamo Chencha,1,0,0,0

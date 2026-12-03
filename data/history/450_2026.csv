@@ -111,5 +111,8 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1616181,1795867200,9800,9798,Panadería Pulido,Las Palmas III,1,4,0.0,2.0
 1616185,1795867200,17605,9807,Unión Sur Yaiza,Villa Santa Brígida,1,2,0.0,0.0
 1616184,1795867200,25036,5269,Playas Sotavento,Mensajero,3,0,2.0,0.0
-1616180,1795870800,24611,28114,Los Llanos,Villaverde Norte,5,0,,
+1616180,1795870800,24611,28114,Los Llanos,Villaverde Norte,5,0,3.0,0.0
 1616179,1795885200,22143,26851,Laguna de Duero,Tenerife C,2,1,1.0,1.0
+1616177,1795953600,9799,27623,Marino,San Miguel,2,1,1.0,1.0
+1616183,1795953600,9804,22148,UD San Fernando,San Bartolomé,2,1,1.0,0.0
+1616155,1796235300,26851,24611,Tenerife C,Los Llanos,2,1,0.0,1.0

@@ -39,9 +39,18 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1650708,1795681800,15800,15810,Persegres Gresik United,Persibangga Purbalingga,2,1,0,1
 1650711,1795681800,28717,28716,Persipani Paniai,Persinab Nabire,1,1,0,0
 1650709,1795681800,15809,28720,Persiba Bantul,Pesinga Ngawi,0,1,0,1
-1650712,1795681800,28721,15814,Putra Sang Fajar,Persibo,1,0,0,0
 1650817,1795681800,15803,28710,Persekabpas Pasuruan,Ngada,1,1,1,0
-1650713,1795694400,28713,28711,Perseden Denpasar,Pasuruan United,0,0,0,0
+1650712,1795681800,28721,15814,Putra Sang Fajar,Persibo,1,0,0,0
 1650710,1795694400,28715,20076,Persika Karanganyar,Persipa Pati,3,1,3,0
-1650715,1795941000,11130,28718,Persekat,Persitara,8,2,4,1
+1650713,1795694400,28713,28711,Perseden Denpasar,Pasuruan United,0,0,0,0
 1650714,1795941000,20074,28719,Nusantara United,Pesik,3,2,3,0
+1650715,1795941000,11130,28718,Persekat,Persitara,8,2,4,1
+1650722,1796025600,28720,15814,Pesinga Ngawi,Persibo,0,1,0,1
+1650717,1796027400,28711,28710,Pasuruan United,Ngada,3,2,1,1
+1650718,1796027400,28712,28708,Pekanbaru,Batavia,3,0,3,0
+1650720,1796027400,28716,28714,Persinab Nabire,Persikutim,1,1,0,0
+1650723,1796027400,15810,15809,Persibangga Purbalingga,Persiba Bantul,1,3,0,1
+1650721,1796027400,28717,28709,Persipani Paniai,Donggala United,1,1,1,1
+1650716,1796040000,15800,20076,Persegres Gresik United,Persipa Pati,3,2,0,1
+1650719,1796040000,28715,28721,Persika Karanganyar,Putra Sang Fajar,0,0,0,0
+1650818,1796040000,28713,15803,Perseden Denpasar,Persekabpas Pasuruan,2,1,0,0

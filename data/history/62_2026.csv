@@ -114,3 +114,5 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1552531,1795201200,3012,99,Annecy,Clermont Foot,4,2,2,0,2.54,0.82
 1552533,1795266000,433,82,Laval,Montpellier,1,0,1,0,1.86,0.54
 1552538,1795287600,93,1063,Reims,Saint Etienne,0,1,0,0,0.86,1.4
+1552536,1795463100,83,101,Nantes,Grenoble,1,0,0,0,2.52,1.38
+1552539,1795463100,115,1304,Sochaux,Dunkerque,2,3,1,1,1.73,1.11

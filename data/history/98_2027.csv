@@ -156,3 +156,13 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1556155,1795600800,310,283,Fagiano Okayama,Shimizu S-pulse,2,0,0,0,1.12,0.52
 1556157,1795600800,285,294,V-varen Nagasaki,Kawasaki Frontale,1,2,1,1,1.08,2.57
 1556156,1795602600,287,291,Urawa,Cerezo Osaka,2,2,2,0,2.36,2.23
+1556164,1795842000,302,291,Kyoto Sanga,Cerezo Osaka,4,1,2,1,1.66,0.89
+1556168,1795842000,283,287,Shimizu S-pulse,Urawa,1,0,0,0,1.13,1.49
+1556161,1795845600,290,310,Kashima,Fagiano Okayama,1,1,0,0,1.13,0.34
+1556169,1795845600,289,301,Vissel Kobe,JEF United Chiba,3,1,1,0,2.61,1.62
+1556162,1795849200,281,282,Kashiwa Reysol,Sanfrecce Hiroshima,3,1,2,1,3.07,1.43
+1556170,1795928400,296,292,Yokohama F. Marinos,FC Tokyo,1,1,1,1,2.07,1.09
+1556166,1795928400,305,285,Mito Hollyhock,V-varen Nagasaki,1,0,0,0,1.55,0.66
+1556163,1795932000,294,293,Kawasaki Frontale,Gamba Osaka,1,2,1,0,0.82,0.67
+1556167,1795932000,288,316,Nagoya Grampus,Avispa Fukuoka,1,0,0,0,0.8,1.17
+1556165,1795935600,303,306,Machida Zelvia,Tokyo Verdy,4,1,2,0,3.55,0.92
