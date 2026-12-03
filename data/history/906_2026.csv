@@ -656,3 +656,5 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1612196,1795111200,18698,18680,Sarmiento Res.,Barracas Central Res.,2,0,1.0,0.0
 1651385,1795633200,18690,18695,Lanús Res.,River Plate Res.,1,2,1.0,2.0
 1651386,1795642200,18699,18685,Talleres Córdoba Res.,Estudiantes La Plata Res,2,1,1.0,1.0
+1651387,1795721400,18702,18681,Vélez Sársfield Res.,Boca Juniors Res.,0,4,0.0,2.0
+1651388,1795730400,18689,27272,Independiente Res.,Gimnasia Mendoza 2,3,1,2.0,0.0
