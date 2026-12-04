@@ -1218,3 +1218,5 @@ date,kickoff,fid,league,match,kind,market,p,p_bot,p_ref,odds,book,book_id,edge,c
 2026-12-04,14:00,1653328,Algeria - Ligue 2,MO Constantine - CA Batna,bomba scor,CS_0_0,0.2131,0.2131,,5.0,Betfair,3.0,,,,,
 2026-12-04,18:30,1617418,Spain - Tercera División RFEF - Group 16,Varea - Yagüe,bomba scor,CS_1_0,0.2089,0.2089,,6.5,Betfair,3.0,,,,,
 2026-12-04,12:00,1558572,Montenegro - First League,Mladost DG - Bokelj,bomba scor,CS_1_0,0.1942,0.1942,,6.0,Betfair,3.0,,,,,
+2026-12-04,15:15,1603089,Saudi-Arabia - Pro League,Al-Ahli Jeddah - Al-Faisaly FC,top,O35,0.4774,0.5441,0.433,2.1,Betfair,3.0,0.0026,,,,
+2026-12-04,20:00,1571244,Spain - Primera División RFEF - Group 2,Villarreal II - Alcorcon,bomba HT/FT,HTFT_1_1,0.2642,0.2642,0.22,4.0,Betfair,3.0,,,,,
