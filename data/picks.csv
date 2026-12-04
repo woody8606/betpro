@@ -1225,3 +1225,5 @@ date,kickoff,fid,league,match,kind,market,p,p_bot,p_ref,odds,book,book_id,edge,c
 2026-12-04,19:45,1649690,England - FA Cup,Wycombe - Milton Keynes Dons,value,H15,0.5431,0.6078,0.5,1.91,Betfair,3.0,0.0373,,,,
 2026-12-04,17:00,1632553,Rwanda - National Soccer League,APR - Amagaju,bomba scor,CS_0_0,0.1113,0.1113,,9.0,Betfair,3.0,,,,,
 2026-12-04,23:00,1632076,Paraguay - Division Profesional - Clausura,Club Guarani - Sportivo Trinidense,bomba scor,CS_0_0,0.0922,0.0922,0.0793,11.0,Betfair,3.0,,,,,
+2026-12-04,20:00,1563307,England - Championship,Sheffield Utd - West Ham,value,O25,0.55,0.6212,0.5026,1.9,Betfair,3.0,0.045,,,,
+2026-12-04,20:30,1632077,Paraguay - Division Profesional - Clausura,Olimpia - Club Sp. San Lorenzo,bomba scor,CS_1_0,0.0945,0.0945,0.0799,11.0,Betfair,3.0,,,,,
