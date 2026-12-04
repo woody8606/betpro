@@ -1220,3 +1220,8 @@ date,kickoff,fid,league,match,kind,market,p,p_bot,p_ref,odds,book,book_id,edge,c
 2026-12-04,12:00,1558572,Montenegro - First League,Mladost DG - Bokelj,bomba scor,CS_1_0,0.1942,0.1942,,6.0,Betfair,3.0,,,,,
 2026-12-04,15:15,1603089,Saudi-Arabia - Pro League,Al-Ahli Jeddah - Al-Faisaly FC,top,O35,0.4774,0.5441,0.433,2.1,Betfair,3.0,0.0026,,,,
 2026-12-04,20:00,1571244,Spain - Primera División RFEF - Group 2,Villarreal II - Alcorcon,bomba HT/FT,HTFT_1_1,0.2642,0.2642,0.22,4.0,Betfair,3.0,,,,,
+2026-12-04,17:00,1553251,Poland - Ekstraklasa,Wieczysta Kraków - Korona Kielce,top,1,0.4121,0.4558,0.383,2.45,Betfair,3.0,0.0097,,,,
+2026-12-04,18:00,1584095,Germany - 3. Liga,MSV Duisburg - Waldhof Mannheim,top,O35,0.445,0.4958,0.4112,2.38,Betfair,3.0,0.0591,,,,
+2026-12-04,19:45,1649690,England - FA Cup,Wycombe - Milton Keynes Dons,value,H15,0.5431,0.6078,0.5,1.91,Betfair,3.0,0.0373,,,,
+2026-12-04,17:00,1632553,Rwanda - National Soccer League,APR - Amagaju,bomba scor,CS_0_0,0.1113,0.1113,,9.0,Betfair,3.0,,,,,
+2026-12-04,23:00,1632076,Paraguay - Division Profesional - Clausura,Club Guarani - Sportivo Trinidense,bomba scor,CS_0_0,0.0922,0.0922,0.0793,11.0,Betfair,3.0,,,,,
