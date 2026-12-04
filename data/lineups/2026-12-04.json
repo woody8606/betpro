@@ -1,3 +1,105 @@
 {
- "_cache": {}
+ "1576552": {
+  "status": "ok",
+  "h": {
+   "team": "Leixoes",
+   "changes": 3,
+   "out": [
+    "Caio Secco",
+    "Cláudio Vítor Rodrigues Araújo",
+    "B. Rochez"
+   ],
+   "xi": [
+    "I. Stefanović",
+    "Fernando Fonseca",
+    "Lourenço Henriques",
+    "Matheus Costa",
+    "Simãozinho",
+    "Rafael Barbosa",
+    "Almedin Franca",
+    "Cláudio Vítor Rodrigues Araújo",
+    "Rúben Pina",
+    "B. Rochez",
+    "Bica"
+   ]
+  },
+  "a": {
+   "team": "Feirense",
+   "changes": 3,
+   "out": [],
+   "xi": [
+    "Diego Altube",
+    "João Oliveira",
+    "Antonio Leal",
+    "João Queirós",
+    "Diego Moreno",
+    "M. Diaby",
+    "Diogo Mendes",
+    "Samad Popoola",
+    "Luisinho",
+    "Alexandre Guedes",
+    "Henrique Pereira"
+   ]
+  },
+  "name": "Leixoes - Feirense",
+  "kickoff": "18:00",
+  "checked": "17:43"
+ },
+ "_cache": {
+  "244:2026-12-04": {
+   "ids": [
+    41486,
+    41527,
+    41720,
+    41746,
+    306862,
+    381611,
+    383198,
+    409217,
+    427378,
+    550936,
+    577969
+   ],
+   "players": [
+    "Caio Secco",
+    "Fernando Fonseca",
+    "Lourenço Henriques",
+    "Matheus Costa",
+    "Serif Nhaga",
+    "Rafael Barbosa",
+    "A. Balde",
+    "Cláudio Vítor Rodrigues Araújo",
+    "Rúben Pina",
+    "Bica",
+    "B. Rochez"
+   ]
+  },
+  "213:2026-12-04": {
+   "ids": [
+    41165,
+    41525,
+    41579,
+    41911,
+    80338,
+    90762,
+    153308,
+    162593,
+    195263,
+    428036
+   ],
+   "players": [
+    "Diego Altube",
+    "Luiz Gustavo",
+    "Pedro Pinto",
+    "João Queirós",
+    "Diego Moreno",
+    "M. Diaby",
+    "Diogo Mendes",
+    "Tiago Castro",
+    "Henrique Pereira",
+    "Alexandre Guedes",
+    "Pedro Henrique"
+   ]
+  }
+ }
 }
