@@ -56,3 +56,5 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1643067,1795265100,4912,2871,Khorfakkan,Al-Jazira,1,1,0,0
 1643068,1795274700,22321,2875,Dubai United,Al Wahda FC,1,1,1,0
 1643049,1795875300,2872,2873,Al-Wasl FC,Al-Dhafra,4,2,3,0
+1643069,1796301900,2875,2872,Al Wahda FC,Al-Wasl FC,1,2,0,1
+1643070,1796311500,2871,2865,Al-Jazira,Al Ain,2,1,2,0

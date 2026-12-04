@@ -45,3 +45,6 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1642076,1795954500,22812,4576,Reyady Abaseya,Shabab Al Sahel,1,1,1,0
 1642077,1795975200,26399,4573,Jwaaya FC,Safa,2,4,1,0
 1642079,1795978800,4569,4578,Al Ansar,Tripoli SC,5,1,1,1
+1642081,1796300100,4570,22812,Al Nejmeh,Reyady Abaseya,4,1,3,0
+1642080,1796300100,4576,4578,Shabab Al Sahel,Tripoli SC,2,1,1,1
+1642082,1796301900,4569,26399,Al Ansar,Jwaaya FC,1,0,0,0

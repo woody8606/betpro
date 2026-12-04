@@ -45,3 +45,5 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1643384,1795874400,17472,4531,Al Arabi,Al Faisaly,2,0,0,0
 1643385,1795883400,4534,4532,Al Ramtha,Al Hussein,1,3,0,3
 1649633,1796223600,22188,4530,Doqarah,Al Buqa'a,3,0,2,0
+1649634,1796302800,4535,17472,Al Salt,Al Arabi,1,2,0,1
+1649635,1796313600,4533,4532,Al Jazeera,Al Hussein,1,3,1,0

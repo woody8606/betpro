@@ -91,3 +91,7 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1600825,1795284000,14345,19838,Dodoma Jiji,Fountain Gate,0,0,0.0,0.0
 1600826,1795359600,12191,22175,Kagera Sugar,Tabora United,1,1,1.0,0.0
 1600827,1795368600,17752,22176,Geita Gold,Mashujaa,2,1,0.0,1.0
+1600835,1795698000,17752,12189,Geita Gold,Coastal Union,4,1,1.0,0.0
+1600828,1795784400,24707,12197,Pamba Jiji,Namungo,2,2,0.0,0.0
+1600829,1795795200,12191,14345,Kagera Sugar,Dodoma Jiji,0,0,0.0,0.0
+1600831,1795870800,22176,22175,Mashujaa,Tabora United,0,0,0.0,0.0
