@@ -141,3 +141,5 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1553240,1795969800,339,17115,Legia Warszawa,Wieczysta Kraków,2,0,2,0,2.56,0.34
 1553237,1795979700,336,4248,Jagiellonia,Radomiak Radom,2,1,1,1,2.56,0.39
 1553238,1796061600,346,350,Korona Kielce,Cracovia Krakow,0,1,0,1,1.76,0.76
+1553251,1796403600,17115,346,Wieczysta Kraków,Korona Kielce,2,3,2,1,0.56,2.15
+1553253,1796412600,345,338,Zaglebie Lubin,Wisla Krakow,1,0,1,0,0.91,1.0

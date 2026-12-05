@@ -527,3 +527,6 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1651122,1795908600,2242,9569,FC Cincinnati,Nashville SC,1,0,0,0,0.95,0.99
 1649502,1795915800,1616,20787,Los Angeles FC,St. Louis City,4,1,3,0,2.62,1.29
 1649504,1795923900,1617,1597,Portland Timbers,FC Dallas,2,2,0,1,1.84,1.63
+1653394,1796256000,1609,1599,New England Revolution,Philadelphia Union,2,1,1,1,1.0,0.84
+1653395,1796261400,20787,1616,St. Louis City,Los Angeles FC,1,0,0,0,1.2,0.5
+1653396,1796266800,1596,1600,San Jose Earthquakes,Houston Dynamo,3,1,1,1,0.77,1.17

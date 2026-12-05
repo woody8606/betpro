@@ -663,3 +663,5 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1650245,1795824000,469,448,Deportivo Moron,Colon Santa Fe,0,1,0,0
 1650246,1795824000,1965,1928,Tristan Suarez,Gimnasia Y Tiro,1,1,0,0
 1651070,1795906800,1929,479,Deportivo Madryn,Gimnasia Jujuy,2,1,1,0
+1653366,1796252400,448,1965,Colon Santa Fe,Tristan Suarez,1,0,0,0
+1653367,1796252400,1929,1948,Deportivo Madryn,Atlanta,2,1,0,1

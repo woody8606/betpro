@@ -27,3 +27,5 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1593706,1795240800,941,940,Central Coast Mariners,Perth Glory,0,0,0,0
 1593707,1795250400,947,943,Brisbane Roar,Sydney,0,0,0,0
 1593708,1795312800,942,15550,Wellington Phoenix,Macarthur,1,2,0,2
+1593709,1795768800,15550,945,Macarthur,Melbourne City,2,0,2,0
+1593710,1795855200,941,24608,Central Coast Mariners,Auckland,2,3,2,2

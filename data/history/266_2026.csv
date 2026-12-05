@@ -246,3 +246,5 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1650552,1795730400,2333,5644,Santiago Wanderers,Recoleta,2,4,0,2
 1650553,1795820400,2327,2343,Antofagasta,Deportes Copiapo,2,0,1,0
 1650554,1795899600,2336,2345,Magallanes,San Marcos de Arica,1,1,0,0
+1653473,1796248800,5644,2322,Recoleta,San Luis,2,3,1,1
+1653474,1796257800,2345,2327,San Marcos de Arica,Antofagasta,1,2,0,1

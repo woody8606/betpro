@@ -186,10 +186,16 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1580023,1795356000,5871,5864,Merelbeke,Lyra-Lierse Berlaar,0,1,0,0
 1580021,1795356000,5934,19957,Spouwen-Mopertingen,Oud-Heverlee Leuven II,0,3,0,1
 1580024,1795356000,5951,6001,Tienen,Zelzate,1,2,1,0
-1579878,1795888800,19047,6221,Standard Liège II,Olympic Charleroi,1,2,1,0
+1579878,1795888800,19047,6221,Standard Liège II,Olympic Charleroi,1,2,0,1
 1580026,1795892400,5864,5951,Lyra-Lierse Berlaar,Tienen,1,0,1,0
 1579873,1795892400,5872,5740,Meux,Albert Quévy-Mons,2,5,0,3
 1580025,1795892400,6217,16980,Heist,Roeselare Daisel,1,3,1,1
 1579874,1795892400,6224,5888,RWDM,Onhaye,1,1,1,0
 1580027,1795892400,6227,5871,Thes Sport,Merelbeke,4,1,1,0
 1579877,1795892400,19779,5814,Flénu,Habay-la-Neuve,0,1,0,0
+1580030,1795960800,5817,5829,Harelbeke,Houtvenne,0,1,0,0
+1580029,1795960800,5847,5825,Knokke,Hoogstraten,1,2,0,2
+1580032,1795960800,6001,6216,Zelzate,Dessel Sport,2,2,0,2
+1580028,1795960800,19897,5934,Cercle Brugge II,Spouwen-Mopertingen,2,1,0,0
+1580031,1795960800,19957,5868,Oud-Heverlee Leuven II,Mandel United,3,2,1,1
+1579876,1795960800,19959,262,Sporting Charleroi II,Tubize,1,3,0,0

@@ -406,3 +406,6 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1651153,1795912200,1139,1137,Santa Fe,Atletico Nacional,1,1,0,1
 1651154,1795995000,1128,1136,Independiente Medellin,Once Caldas,1,0,0,0
 1651155,1796167200,1131,1127,Bucaramanga,Deportivo Cali,4,1,2,0
+1651156,1796175000,1138,1125,America de Cali,Millonarios,0,1,0,0
+1651157,1796253600,1136,1128,Once Caldas,Independiente Medellin,2,1,1,0
+1651158,1796261400,1137,1139,Atletico Nacional,Santa Fe,1,1,1,1
