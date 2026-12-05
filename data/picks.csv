@@ -1256,3 +1256,7 @@ date,kickoff,fid,league,match,kind,market,p,p_bot,p_ref,odds,book,book_id,edge,c
 2026-12-05,19:00,1647682,World - CAF Champions League,Maghreb Fès - Al Hilal Omdurman,bomba scor,CS_0_0,0.2066,0.2066,,6.0,Betfair,3.0,,,,,
 2026-12-05,19:00,1647726,World - CAF Confederation Cup,Al Ahli Tripoli - FAR Rabat,bomba scor,CS_2_0,0.1526,0.1526,,12.0,Betfair,3.0,,,,,
 2026-12-05,18:30,1613439,Spain - Tercera División RFEF - Group 3,Velarde - Castro,bomba scor,CS_1_0,0.1452,0.1452,,8.0,Betfair,3.0,,,,,
+2026-12-05,16:00,1651749,Morocco - Botola Pro,Hassania Agadir - Widad Témara,top,O25,0.4172,0.4884,0.3697,2.55,Betfair,3.0,0.0638,,,,
+2026-12-05,17:00,1555092,Switzerland - Challenge League,FC Aarau - Yverdon Sport,top,O35,0.4369,0.4983,0.396,2.4,Betfair,3.0,0.0486,,,,
+2026-12-05,19:30,1651249,Uruguay - Segunda División,Atenas - Colón,top,O25,0.4173,0.4631,0.3868,2.4,Betfair,3.0,0.0015,,,,
+2026-12-05,16:30,1646683,Belgium - Cup,Zulte Waregem - Cercle Brugge,bomba HT/FT,HTFT_1_1,0.2543,0.2543,0.2132,4.0,Betfair,3.0,,,,,
