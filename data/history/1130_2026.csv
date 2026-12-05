@@ -51,3 +51,8 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1557236,1795302000,24663,24657,Tampa Bay Sun W,Brooklyn W,2,0,1,0
 1557237,1795311000,24660,24664,Dallas Trinity W,Lexington W,0,2,0,1
 1557234,1795561200,24663,24660,Tampa Bay Sun W,Dallas Trinity W,0,1,0,0
+1557238,1795906800,24657,24664,Brooklyn W,Lexington W,0,2,0,0
+1557239,1795906800,24658,24660,Carolina Ascent W,Dallas Trinity W,3,0,2,0
+1557240,1795906800,24661,24659,Fort Lauderdale United W,DC Power W,0,2,0,2
+1557241,1795906800,24663,25855,Tampa Bay Sun W,Sporting JAX W,0,2,0,2
+1653402,1796428800,24658,24664,Carolina Ascent W,Lexington W,2,2,0,0

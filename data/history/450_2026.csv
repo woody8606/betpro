@@ -116,3 +116,6 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1616177,1795953600,9799,27623,Marino,San Miguel,2,1,1.0,1.0
 1616183,1795953600,9804,22148,UD San Fernando,San Bartolomé,2,1,1.0,0.0
 1616155,1796235300,26851,24611,Tenerife C,Los Llanos,2,1,0.0,1.0
+1616191,1796416200,27623,20375,San Miguel,Real Unión de Tenerife,3,1,2.0,0.0
+1616193,1796418000,9807,20275,Villa Santa Brígida,Estrella,2,2,2.0,1.0
+1616186,1796418000,28113,22143,Anaza,Laguna de Duero,0,0,0.0,0.0

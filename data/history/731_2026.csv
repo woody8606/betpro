@@ -219,9 +219,20 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1578734,1794668400,4667,15602,Cowdenbeath,Tranent Juniors,0,3,0,2
 1578800,1794668400,6747,27925,Newton Stewart,Renfrew,0,3,0,2
 1578785,1794668400,19793,17768,Kilwinning Rangers,Cumnock Juniors,2,2,1,1
-1578738,1794668400,21900,6728,Beith,Auchinleck Talbot,2,4,0,2
+1578738,1794668400,21900,6728,Beith,Auchinleck Talbot,2,4,2,0
 1578781,1794944700,1390,7450,Brechin,Stirling University,0,0,0,0
+1578787,1794944700,6747,16845,Newton Stewart,Celtic II,4,0,1,0
 1578780,1794944700,7431,7443,Bonnyrigg Rose Athletic,Gala Fairydean Rovers,2,1,2,0
 1578783,1794944700,7436,19794,Cumbernauld Colts,Pollok,1,1,1,1
 1578786,1794944700,15600,6742,Musselburgh Athletic,Hill Of Beath Hawthorn,1,1,0,0
 1578782,1794944700,17025,6756,Clydebank,Albion Rovers,3,1,2,0
+1578789,1795031100,6728,27926,Auchinleck Talbot,Troon FC,3,0,0,0
+1578792,1795031100,7439,4667,East Stirlingshire,Cowdenbeath,2,2,1,2
+1578791,1795031100,15598,6744,Dunipace,Linlithgow Rose,0,5,0,2
+1578790,1795031100,21900,26605,Beith, Johnstone Burgh,0,1,0,0
+1578793,1795031100,27925,27924,Renfrew,Largs Thistle,0,3,0,0
+1578794,1795878000,6728,19794,Auchinleck Talbot,Pollok,1,0,1,0
+1578743,1795878000,6745,15598,Lochee United,Dunipace,1,0,0,0
+1578798,1795878000,7437,6756,Dalbeattie Star,Albion Rovers,0,2,0,0
+1578788,1795878000,15602,6731,Tranent Juniors,Broxburn Athletic,4,0,2,0
+1578820,1795878000,16845,19793,Celtic II,Kilwinning Rangers,2,0,0,0

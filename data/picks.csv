@@ -1204,29 +1204,29 @@ date,kickoff,fid,league,match,kind,market,p,p_bot,p_ref,odds,book,book_id,edge,c
 2026-12-03,16:00,1635348,Uganda - Premier League,Entebbe UPPC - Express,bomba scor,CS_1_0,0.2319,0.2319,,4.5,Betfair,3.0,,,,pierdut,-1.0
 2026-12-03,14:40,1603095,Saudi-Arabia - Pro League,Al Shabab - Al-Ettifaq,top,A15,0.4232,0.4912,0.3778,2.5,Betfair,3.0,0.0579,,,pierdut,-1.0
 2026-12-03,16:00,1621690,Israel - Liga Alef,Hapoel Marmorek - Hapoel Sderot,top,A15,0.4943,0.5384,0.4649,2.1,Betfair,3.0,0.038,,,iesit,1.1
-2026-12-04,13:00,1650309,Qatar - Stars League,Al Shahaniya - Al-Gharafa,top,H15,0.4668,0.518,0.4326,2.2,Betfair,3.0,0.0269,,,,
-2026-12-04,13:00,1601164,Malaysia - Super League,Kelantan Red Warrior FC - Negeri Sembilan,top,O35,0.4986,0.5626,0.456,2.05,Betfair,3.0,0.0222,,,,
-2026-12-04,18:00,1576552,Portugal - Segunda Liga,Leixoes - Feirense,top,O25,0.5112,0.5773,0.4672,2.05,Betfair,3.0,0.0481,,,,
-2026-12-04,19:30,1609152,Italy - Serie C - Girone C,Audace Cerignola - Sorrento,top,H15,0.5155,0.5823,0.4709,2.0,Betfair,3.0,0.0309,,,,
-2026-12-04,19:45,1585377,England - National League,Wealdstone - Woking,top,H15,0.5037,0.5667,0.4617,2.0,Betfair,3.0,0.0074,,,,
-2026-12-04,13:00,1650309,Qatar - Stars League,Al Shahaniya - Al-Gharafa,value,H15,0.4668,0.518,0.4326,2.2,Betfair,3.0,0.0269,,,,
-2026-12-04,17:30,1567977,Austria - 2. Liga,FC Liefering - SKU Amstetten,value,H15,0.5347,0.5966,0.4934,1.91,Betfair,3.0,0.0212,,,,
-2026-12-04,18:00,1576552,Portugal - Segunda Liga,Leixoes - Feirense,value,O25,0.5112,0.5773,0.4672,2.05,Betfair,3.0,0.0481,,,,
-2026-12-04,19:00,1552541,France - Ligue 2,Boulogne - PAU,value,H15,0.4113,0.4731,0.3701,2.5,Betfair,3.0,0.0283,,,,
-2026-12-04,19:30,1609152,Italy - Serie C - Girone C,Audace Cerignola - Sorrento,value,H15,0.5155,0.5823,0.4709,2.0,Betfair,3.0,0.0309,,,,
-2026-12-04,10:00,1581971,Ukraine - Persha Liga,Metal Kharkiv - Kulykiv,bomba HT/FT,HTFT_1_1,0.2663,0.2663,0.2191,4.0,Betfair,3.0,,,,,
-2026-12-04,14:00,1653328,Algeria - Ligue 2,MO Constantine - CA Batna,bomba scor,CS_0_0,0.2131,0.2131,,5.0,Betfair,3.0,,,,,
-2026-12-04,18:30,1617418,Spain - Tercera División RFEF - Group 16,Varea - Yagüe,bomba scor,CS_1_0,0.2089,0.2089,,6.5,Betfair,3.0,,,,,
-2026-12-04,12:00,1558572,Montenegro - First League,Mladost DG - Bokelj,bomba scor,CS_1_0,0.1942,0.1942,,6.0,Betfair,3.0,,,,,
-2026-12-04,15:15,1603089,Saudi-Arabia - Pro League,Al-Ahli Jeddah - Al-Faisaly FC,top,O35,0.4774,0.5441,0.433,2.1,Betfair,3.0,0.0026,,,,
-2026-12-04,20:00,1571244,Spain - Primera División RFEF - Group 2,Villarreal II - Alcorcon,bomba HT/FT,HTFT_1_1,0.2642,0.2642,0.22,4.0,Betfair,3.0,,,,,
-2026-12-04,17:00,1553251,Poland - Ekstraklasa,Wieczysta Kraków - Korona Kielce,top,1,0.4121,0.4558,0.383,2.45,Betfair,3.0,0.0097,,,,
-2026-12-04,18:00,1584095,Germany - 3. Liga,MSV Duisburg - Waldhof Mannheim,top,O35,0.445,0.4958,0.4112,2.38,Betfair,3.0,0.0591,,,,
-2026-12-04,19:45,1649690,England - FA Cup,Wycombe - Milton Keynes Dons,value,H15,0.5431,0.6078,0.5,1.91,Betfair,3.0,0.0373,,,,
-2026-12-04,17:00,1632553,Rwanda - National Soccer League,APR - Amagaju,bomba scor,CS_0_0,0.1113,0.1113,,9.0,Betfair,3.0,,,,,
-2026-12-04,23:00,1632076,Paraguay - Division Profesional - Clausura,Club Guarani - Sportivo Trinidense,bomba scor,CS_0_0,0.0922,0.0922,0.0793,11.0,Betfair,3.0,,,,,
-2026-12-04,20:00,1563307,England - Championship,Sheffield Utd - West Ham,value,O25,0.55,0.6212,0.5026,1.9,Betfair,3.0,0.045,,,,
-2026-12-04,20:30,1632077,Paraguay - Division Profesional - Clausura,Olimpia - Club Sp. San Lorenzo,bomba scor,CS_1_0,0.0945,0.0945,0.0799,11.0,Betfair,3.0,,,,,
+2026-12-04,13:00,1650309,Qatar - Stars League,Al Shahaniya - Al-Gharafa,top,H15,0.4668,0.518,0.4326,2.2,Betfair,3.0,0.0269,,,iesit,1.2
+2026-12-04,13:00,1601164,Malaysia - Super League,Kelantan Red Warrior FC - Negeri Sembilan,top,O35,0.4986,0.5626,0.456,2.05,Betfair,3.0,0.0222,,,anulat,0.0
+2026-12-04,18:00,1576552,Portugal - Segunda Liga,Leixoes - Feirense,top,O25,0.5112,0.5773,0.4672,2.05,Betfair,3.0,0.0481,,,pierdut,-1.0
+2026-12-04,19:30,1609152,Italy - Serie C - Girone C,Audace Cerignola - Sorrento,top,H15,0.5155,0.5823,0.4709,2.0,Betfair,3.0,0.0309,,,iesit,1.0
+2026-12-04,19:45,1585377,England - National League,Wealdstone - Woking,top,H15,0.5037,0.5667,0.4617,2.0,Betfair,3.0,0.0074,,,iesit,1.0
+2026-12-04,13:00,1650309,Qatar - Stars League,Al Shahaniya - Al-Gharafa,value,H15,0.4668,0.518,0.4326,2.2,Betfair,3.0,0.0269,2.25,-0.0222,iesit,1.2
+2026-12-04,17:30,1567977,Austria - 2. Liga,FC Liefering - SKU Amstetten,value,H15,0.5347,0.5966,0.4934,1.91,Betfair,3.0,0.0212,2.1,-0.0905,pierdut,-1.0
+2026-12-04,18:00,1576552,Portugal - Segunda Liga,Leixoes - Feirense,value,O25,0.5112,0.5773,0.4672,2.05,Betfair,3.0,0.0481,1.95,0.0513,pierdut,-1.0
+2026-12-04,19:00,1552541,France - Ligue 2,Boulogne - PAU,value,H15,0.4113,0.4731,0.3701,2.5,Betfair,3.0,0.0283,2.5,0.0,iesit,1.5
+2026-12-04,19:30,1609152,Italy - Serie C - Girone C,Audace Cerignola - Sorrento,value,H15,0.5155,0.5823,0.4709,2.0,Betfair,3.0,0.0309,1.8,0.1111,iesit,1.0
+2026-12-04,10:00,1581971,Ukraine - Persha Liga,Metal Kharkiv - Kulykiv,bomba HT/FT,HTFT_1_1,0.2663,0.2663,0.2191,4.0,Betfair,3.0,,,,pierdut,-1.0
+2026-12-04,14:00,1653328,Algeria - Ligue 2,MO Constantine - CA Batna,bomba scor,CS_0_0,0.2131,0.2131,,5.0,Betfair,3.0,,,,pierdut,-1.0
+2026-12-04,18:30,1617418,Spain - Tercera División RFEF - Group 16,Varea - Yagüe,bomba scor,CS_1_0,0.2089,0.2089,,6.5,Betfair,3.0,,,,iesit,5.5
+2026-12-04,12:00,1558572,Montenegro - First League,Mladost DG - Bokelj,bomba scor,CS_1_0,0.1942,0.1942,,6.0,Betfair,3.0,,,,pierdut,-1.0
+2026-12-04,15:15,1603089,Saudi-Arabia - Pro League,Al-Ahli Jeddah - Al-Faisaly FC,top,O35,0.4774,0.5441,0.433,2.1,Betfair,3.0,0.0026,,,pierdut,-1.0
+2026-12-04,20:00,1571244,Spain - Primera División RFEF - Group 2,Villarreal II - Alcorcon,bomba HT/FT,HTFT_1_1,0.2642,0.2642,0.22,4.0,Betfair,3.0,,,,pierdut,-1.0
+2026-12-04,17:00,1553251,Poland - Ekstraklasa,Wieczysta Kraków - Korona Kielce,top,1,0.4121,0.4558,0.383,2.45,Betfair,3.0,0.0097,,,pierdut,-1.0
+2026-12-04,18:00,1584095,Germany - 3. Liga,MSV Duisburg - Waldhof Mannheim,top,O35,0.445,0.4958,0.4112,2.38,Betfair,3.0,0.0591,,,iesit,1.38
+2026-12-04,19:45,1649690,England - FA Cup,Wycombe - Milton Keynes Dons,value,H15,0.5431,0.6078,0.5,1.91,Betfair,3.0,0.0373,1.8,0.0611,pierdut,-1.0
+2026-12-04,17:00,1632553,Rwanda - National Soccer League,APR - Amagaju,bomba scor,CS_0_0,0.1113,0.1113,,9.0,Betfair,3.0,,,,pierdut,-1.0
+2026-12-04,23:00,1632076,Paraguay - Division Profesional - Clausura,Club Guarani - Sportivo Trinidense,bomba scor,CS_0_0,0.0922,0.0922,0.0793,11.0,Betfair,3.0,,,,pierdut,-1.0
+2026-12-04,20:00,1563307,England - Championship,Sheffield Utd - West Ham,value,O25,0.55,0.6212,0.5026,1.9,Betfair,3.0,0.045,1.9,0.0,pierdut,-1.0
+2026-12-04,20:30,1632077,Paraguay - Division Profesional - Clausura,Olimpia - Club Sp. San Lorenzo,bomba scor,CS_1_0,0.0945,0.0945,0.0799,11.0,Betfair,3.0,,,,pierdut,-1.0
 2026-12-06,14:00,1642211,India - Indian Super League,NorthEast United - Chennaiyin,top,H15,0.4878,0.537,0.455,2.1,Betfair,3.0,0.0244,,,,
 2026-12-06,16:00,1593375,Greece - Super League 1,OFI - Iraklis 1908,top,H15,0.4787,0.5078,0.4593,2.1,Betfair,3.0,0.0053,,,,
 2026-12-06,16:30,1553248,Poland - Ekstraklasa,Piast Gliwice - Jagiellonia,top,H15,0.5007,0.5373,0.4763,2.0,Betfair,3.0,0.0015,,,,
@@ -1240,3 +1240,19 @@ date,kickoff,fid,league,match,kind,market,p,p_bot,p_ref,odds,book,book_id,edge,c
 2026-12-06,17:00,1549072,Denmark - Superliga,AC Horsens - FC Copenhagen,value,O25,0.5683,0.6298,0.5273,1.8,Betfair,3.0,0.0229,,,,
 2026-12-06,17:30,1570053,Spain - Segunda División,Sporting Gijon - Granada CF,value,O25,0.4923,0.5473,0.4557,2.1,Betfair,3.0,0.0339,,,,
 2026-12-06,22:00,1653401,Uruguay - Primera División,Penarol - Liverpool Montevideo,value,O25,0.4147,0.4747,0.3747,2.55,Betfair,3.0,0.0575,,,,
+2026-12-05,15:00,1649687,England - FA Cup,Shrewsbury - Burton Albion,top,O25,0.4934,0.5443,0.4595,2.1,Betfair,3.0,0.0362,,,,
+2026-12-05,15:00,1649688,England - FA Cup,Wigan - Barnsley,top,1,0.457,0.5044,0.4254,2.2,Betfair,3.0,0.0054,,,,
+2026-12-05,15:00,1585387,England - National League,Yeovil Town - Hartlepool,top,1,0.5209,0.5923,0.4733,2.0,Betfair,3.0,0.0417,,,,
+2026-12-05,16:30,1646678,Belgium - Cup,Charleroi - St. Truiden,top,1,0.4529,0.502,0.4201,2.25,Betfair,3.0,0.0189,,,,
+2026-12-05,16:30,1609151,Italy - Serie C - Girone C,Team Altamura - Crotone,top,O25,0.4581,0.5042,0.4275,2.2,Betfair,3.0,0.0079,,,,
+2026-12-05,14:30,1575245,Germany - Bundesliga,Union Berlin - Hamburger SV,value,1,0.4266,0.4834,0.3887,2.4,Betfair,3.0,0.0238,,,,
+2026-12-05,15:00,1649685,England - FA Cup,Rotherham - Bristol Rovers,value,H15,0.4081,0.4494,0.3806,2.5,Betfair,3.0,0.0203,,,,
+2026-12-05,15:00,1649687,England - FA Cup,Shrewsbury - Burton Albion,value,O25,0.4934,0.5443,0.4595,2.1,Betfair,3.0,0.0362,,,,
+2026-12-05,15:00,1585387,England - National League,Yeovil Town - Hartlepool,value,1,0.5209,0.5923,0.4733,2.0,Betfair,3.0,0.0417,,,,
+2026-12-05,16:00,1651749,Morocco - Botola Pro,Hassania Agadir - Widad Témara,value,O25,0.4179,0.4884,0.3709,2.55,Betfair,3.0,0.0657,,,,
+2026-12-05,18:00,1573067,Spain - Segunda División RFEF - Group 4,Estepona - Recreativo Huelva,value,1,0.4056,0.4702,0.3626,2.55,Betfair,3.0,0.0344,,,,
+2026-12-05,20:00,1570057,Spain - Segunda División,Tenerife - Eldense,bomba HT/FT,HTFT_1_1,0.2943,0.2943,0.2506,3.4,Betfair,3.0,,,,,
+2026-12-05,15:00,1651265,Bahrain - Premier League,Muharraq - A'Ali,bomba HT/FT,HTFT_X_1,0.255,0.255,0.221,4.0,Betfair,3.0,,,,,
+2026-12-05,19:00,1647682,World - CAF Champions League,Maghreb Fès - Al Hilal Omdurman,bomba scor,CS_0_0,0.2066,0.2066,,6.0,Betfair,3.0,,,,,
+2026-12-05,19:00,1647726,World - CAF Confederation Cup,Al Ahli Tripoli - FAR Rabat,bomba scor,CS_2_0,0.1526,0.1526,,12.0,Betfair,3.0,,,,,
+2026-12-05,18:30,1613439,Spain - Tercera División RFEF - Group 3,Velarde - Castro,bomba scor,CS_1_0,0.1452,0.1452,,8.0,Betfair,3.0,,,,,
