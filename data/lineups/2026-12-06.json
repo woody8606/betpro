@@ -1,0 +1,120 @@
+{
+ "1570053": {
+  "status": "ok",
+  "h": {
+   "team": "Sporting Gijon",
+   "changes": 8,
+   "out": [
+    "E. Arana",
+    "G. Rosas",
+    "E. Gularte",
+    "P. Vazquez",
+    "M. Loum",
+    "H. Guillamon",
+    "E. Prendes",
+    "D. Matabuena"
+   ],
+   "xi": [
+    "Rubén Yáñez",
+    "Guille Rosas",
+    "Aimar Duñabeitia",
+    "Jorge Sáenz",
+    "Andrés Cuenca",
+    "J. Otero",
+    "Nacho Martín",
+    "Álex Corredera",
+    "N. Iosifov",
+    "A. Sarco",
+    "Gaspar Campos"
+   ]
+  },
+  "a": {
+   "team": "Granada CF",
+   "changes": 8,
+   "out": [
+    "R. Lizoain",
+    "D. Hormigo",
+    "B. Gimber",
+    "B. Dembele",
+    "A. Garcia",
+    "D. Rodriguez",
+    "M. Jimenez Gambin",
+    "A. Marques"
+   ],
+   "xi": [
+    "Alberto Flores",
+    "Diego Hormigo",
+    "Juan José Flores Castro",
+    "Manu Lama",
+    "B. Diallo",
+    "Gumbau",
+    "D. Rodriguez",
+    "Pedro Alemañ",
+    "Sergio Rodelas",
+    "Jorge Pascual",
+    "K. Bamba"
+   ]
+  },
+  "name": "Sporting Gijon - Granada CF",
+  "kickoff": "17:30",
+  "checked": "17:39"
+ },
+ "_cache": {
+  "731:2026-12-06": {
+   "ids": [
+    384,
+    919,
+    51658,
+    104871,
+    182473,
+    182522,
+    189831,
+    286801,
+    363990,
+    414384,
+    616915
+   ],
+   "players": [
+    "E. Arana",
+    "G. Rosas",
+    "E. Gularte",
+    "P. Vazquez",
+    "D. Sanchez",
+    "G. Campos",
+    "M. Loum",
+    "H. Guillamon",
+    "E. Prendes",
+    "A. Sarco",
+    "D. Matabuena"
+   ]
+  },
+  "715:2026-12-06": {
+   "ids": [
+    25203,
+    46935,
+    47419,
+    47485,
+    162713,
+    335037,
+    403498,
+    551355,
+    611887,
+    611897,
+    663848
+   ],
+   "players": [
+    "R. Lizoain",
+    "D. Hormigo",
+    "B. Gimber",
+    "B. Dembele",
+    "A. Garcia",
+    "S. Rodelas",
+    "R. Alcaraz",
+    "D. Rodriguez",
+    "M. Jimenez Gambin",
+    "A. Marques",
+    "J. M. Arnaiz"
+   ]
+  }
+ }
+}
