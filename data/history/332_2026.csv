@@ -95,3 +95,7 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1551609,1795885200,656,10534,Slovan Bratislava,FK Košice,3,0,0,0,-1.0,-1.0
 1551608,1795962600,10542,3552,Skalica,Zemplín Michalovce,0,0,0,0,1.8,0.99
 1551610,1795971600,1120,655,Spartak Trnava,AS Trencin,1,0,0,0,2.7800000000000002,0.45999999999999996
+1551615,1796481000,3549,655,Ružomberok,AS Trencin,1,0,1,0,-1.0,-1.0
+1551614,1796481000,3552,656,Zemplín Michalovce,Slovan Bratislava,1,1,0,1,-1.0,-1.0
+1551612,1796481000,10535,10533,Komárno,Dukla Banská Bystrica,1,1,1,1,-1.0,-1.0
+1551616,1796490000,3554,1120,Žilina,Spartak Trnava,1,1,1,0,-1.0,-1.0

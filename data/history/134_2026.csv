@@ -519,3 +519,5 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1648330,1794957300,443,3975,Olimpo Bahia Blanca,Kimberley Mar del Plata,1,1,1,0
 1651117,1795377600,789,443,Douglas Haig,Olimpo Bahia Blanca,2,2,1,0
 1650520,1795386600,23255,1949,Sarmiento de La Banda,Cipolletti,0,0,0,0
+1650521,1795982400,1949,23255,Cipolletti,Sarmiento de La Banda,4,0,1,0
+1651118,1795993200,443,789,Olimpo Bahia Blanca,Douglas Haig,1,0,0,0

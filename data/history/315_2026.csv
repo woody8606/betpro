@@ -78,3 +78,6 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1635113,1796212800,21736,642,BSK Banja Luka,Siroki Brijeg,1,0,1,0
 1635114,1796230800,679,3381,FK Sarajevo,Velež,4,2,2,0
 1635117,1796239800,588,3364,Zrinjski,Borac Banja Luka,1,1,1,0
+1635120,1796473800,3359,21736,Radnik Bijeljina,BSK Banja Luka,0,0,0,0
+1635119,1796482800,3363,654,Čelik,Zeljeznicar Sarajevo,2,1,2,0
+1635121,1796558400,8504,679,Sloga Doboj,FK Sarajevo,1,4,0,1

@@ -177,3 +177,5 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1648333,1794757500,2549,2552,U. San Martin,Union Comercio,1,1,1,0
 1648335,1795377600,2552,2549,Union Comercio,U. San Martin,0,1,0,1
 1648334,1795393800,2551,22469,Carlos A. Mannucci,Deportiva Agropecuaria,0,1,0,1
+1651686,1795982400,2552,2551,Union Comercio,Carlos A. Mannucci,4,4,3,2
+1651534,1795982400,22469,2549,Deportiva Agropecuaria,U. San Martin,1,0,0,0

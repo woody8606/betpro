@@ -299,3 +299,6 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1639810,1795892400,1155,1158,Macara,LDU de Quito,0,2,0,1
 1639809,1795901400,1152,1156,Barcelona SC,Aucas,1,3,0,0
 1639841,1796070600,1162,1151,Mushuc Runa SC,Tecnico Universitario,1,3,0,1
+1639843,1796497200,1980,1162,Manta FC,Mushuc Runa SC,3,4,1,2
+1639812,1796506200,1156,1157,Aucas,Universidad Catolica,0,0,0,0
+1639814,1796506200,1158,1153,LDU de Quito,Independiente del Valle,2,1,0,1

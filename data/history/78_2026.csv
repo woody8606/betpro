@@ -99,3 +99,9 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1575232,1795969800,167,170,1899 Hoffenheim,FC Augsburg,0,4,0,4,1.18,2.05
 1575230,1795977000,165,168,Borussia Dortmund,Bayer Leverkusen,1,2,1,0,1.06,2.91
 1575239,1796412600,157,185,Bayern München,SC Paderborn 07,1,0,1,0,2.94,2.39
+1575242,1796481000,160,167,SC Freiburg,1899 Hoffenheim,1,1,1,1,2.03,1.54
+1575241,1796481000,168,163,Bayer Leverkusen,Borussia Mönchengladbach,3,1,0,1,3.97,0.77
+1575244,1796481000,170,192,FC Augsburg,1. FC Köln,2,0,0,0,1.2,1.05
+1575240,1796481000,173,164,RB Leipzig,FSV Mainz 05,1,3,1,1,1.03,1.94
+1575245,1796481000,182,175,Union Berlin,Hamburger SV,1,2,1,1,1.76,3.15
+1575243,1796491800,169,162,Eintracht Frankfurt,Werder Bremen,2,1,1,1,2.38,1.08
