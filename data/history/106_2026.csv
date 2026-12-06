@@ -143,3 +143,6 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1553238,1796061600,346,350,Korona Kielce,Cracovia Krakow,0,1,0,1,1.76,0.76
 1553251,1796403600,17115,346,Wieczysta Kraków,Korona Kielce,2,3,2,1,0.56,2.15
 1553253,1796412600,345,338,Zaglebie Lubin,Wisla Krakow,1,0,1,0,0.91,1.0
+1553245,1796478300,350,6962,Cracovia Krakow,Widzew Łódź,3,1,1,0,1.64,1.15
+1553247,1796488200,14562,347,Motor Lublin,Lech Poznan,2,2,1,1,1.2,1.09
+1553246,1796498100,3484,339,GKS Katowice,Legia Warszawa,1,1,0,1,1.53,1.26

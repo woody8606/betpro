@@ -70,3 +70,9 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1628392,1795869000,3323,577,Besëlidhja Lezhë,FK Kukesi,2,1,1.0,0.0
 1628396,1795869000,3333,3331,Oriku,Korabi Peshkopi,1,0,0.0,0.0
 1628395,1795869000,3839,3325,Sopoti Librazhd,Bylis,2,4,1.0,1.0
+1628403,1796214600,577,3330,FK Kukesi,Iliria Fushë-Krujë,2,2,0.0,1.0
+1628401,1796214600,3319,3334,Kastrioti Krujë,Pogradeci,1,3,1.0,0.0
+1628398,1796214600,3322,3839,Besa Kavajë,Sopoti Librazhd,2,0,1.0,0.0
+1628399,1796214600,3324,3317,Burreli,Flamurtari,0,3,0.0,1.0
+1628400,1796214600,3325,3333,Bylis,Oriku,0,0,0.0,0.0
+1628402,1796214600,3331,3323,Korabi Peshkopi,Besëlidhja Lezhë,0,3,0.0,2.0

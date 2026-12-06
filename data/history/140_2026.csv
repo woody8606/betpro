@@ -141,3 +141,7 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1570561,1796234400,548,541,Real Sociedad,Real Madrid,0,4,0,0,0.33,1.67
 1570555,1796243400,529,530,Barcelona,Atletico Madrid,2,1,1,0,2.63,0.63
 1570473,1796414400,542,540,Alaves,Espanyol,2,2,1,1,2.65,1.46
+1570479,1796475600,4665,544,Racing Santander,Deportivo La Coruna,1,2,1,1,2.0,0.97
+1570480,1796483700,728,539,Rayo Vallecano,Levante,2,1,1,0,2.89,0.94
+1570482,1796491800,533,548,Villarreal,Real Sociedad,3,1,0,0,2.36,0.76
+1570476,1796500800,529,538,Barcelona,Celta Vigo,4,1,1,0,3.37,1.05
