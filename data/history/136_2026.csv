@@ -145,3 +145,7 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1601638,1796479200,1693,507,Mantova,Ascoli,2,2,2,2,2.11,0.78
 1601640,1796487300,870,1584,Padova,Vicenza Virtus,1,1,0,1,2.52,0.77
 1601637,1796495400,863,506,Juve Stabia,Benevento,2,1,0,0,1.45,0.78
+1601635,1796565600,520,1687,Cremonese,Catanzaro,1,1,0,0,2.05,0.78
+1601633,1796565600,528,1578,Avellino,Sudtirol,1,1,0,0,1.33,0.84
+1601642,1796573700,504,522,Hellas Verona,Palermo,2,2,0,1,1.51,0.48
+1601636,1796581800,527,511,Virtus Entella,Empoli,1,1,0,0,0.79,0.84
