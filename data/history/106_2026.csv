@@ -146,3 +146,6 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1553245,1796478300,350,6962,Cracovia Krakow,Widzew Łódź,3,1,1,0,1.64,1.15
 1553247,1796488200,14562,347,Motor Lublin,Lech Poznan,2,2,1,1,1.2,1.09
 1553246,1796498100,3484,339,GKS Katowice,Legia Warszawa,1,1,0,1,1.53,1.26
+1553250,1796555700,4248,3491,Radomiak Radom,Raków Częstochowa,0,5,0,2,1.05,4.15
+1553249,1796564700,348,340,Pogon Szczecin,Gornik Zabrze,0,2,0,0,1.62,1.16
+1553248,1796574600,349,336,Piast Gliwice,Jagiellonia,0,1,0,0,2.33,1.74

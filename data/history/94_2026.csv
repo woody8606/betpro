@@ -110,3 +110,7 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1575559,1796484600,225,211,Nacional,Benfica,0,4,0,2,0.42,1.36
 1575561,1796493600,227,212,Santa Clara,FC Porto,2,2,0,0,0.76,1.07
 1575555,1796502600,217,240,SC Braga,Arouca,3,2,2,1,2.15,2.05
+1575560,1796571000,226,4716,Rio Ave,Casa Pia,2,2,2,1,0.79,2.02
+1575557,1796571000,15130,762,Estrela,GIL Vicente,1,0,1,0,0.36,1.24
+1575556,1796580000,230,224,Estoril,Vitória SC,0,0,0,0,0.9,0.96
+1575558,1796589000,242,238,Famalicao,Academico Viseu,3,1,1,0,2.5,1.26

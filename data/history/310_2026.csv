@@ -69,3 +69,7 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1590109,1796232600,3320,3339,Teuta Durrës,Vllaznia Shkodër,2,0,1,0
 1590107,1796319000,708,3327,Partizani,Egnatia Rrogozhinë,0,3,0,1
 1590105,1796319000,20406,694,AF Elbasani,Tirana,0,1,0,0
+1590112,1796569200,694,708,Tirana,Partizani,0,2,0,1
+1590111,1796569200,3327,2256,Egnatia Rrogozhinë,Laci,0,0,0,0
+1590114,1796646600,3340,20406,Vora,AF Elbasani,1,2,1,1
+1590113,1796655600,605,3320,Skenderbeu Korce,Teuta Durrës,1,2,0,1

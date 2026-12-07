@@ -225,3 +225,6 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1645565,1796342400,3637,15702,Aurora,Independiente Petrolero,1,1,0,0
 1652889,1796499000,17762,3707,Universitario de Vinto,Oriente Petrolero,0,0,0,0
 1652888,1796499000,20252,15708,Real Oruro,Real Tomayapo,0,1,0,1
+1652890,1796587200,3700,22266,Always Ready,Gualberto Villarroel SJ,5,0,1,0
+1652891,1796587200,3702,3637,Bolívar,Aurora,2,1,1,0
+1652892,1796587200,3704,17743,Guabirá,ABB,2,0,2,0
