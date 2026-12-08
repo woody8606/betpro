@@ -110,3 +110,7 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag
 1595304,1795869000,6250,8599,Slavonija Požega,Varteks Varaždin,4,0,1,0
 1595301,1795869000,8602,1472,Dugo Selo,Hrvatski Dragovoljac,2,1,1,0
 1595306,1795869000,8607,8589,Trnje,Uskok Klis,0,0,0,0
+1595315,1796385600,8589,5711,Uskok Klis,Križevci,3,1,0,0
+1595310,1796472000,1472,1480,Hrvatski Dragovoljac,Solin,0,3,0,0
+1595311,1796472000,8580,8602,Grobničan Čavle,Dugo Selo,1,2,0,1
+1595316,1796472000,8599,8607,Varteks Varaždin,Trnje,1,2,0,2

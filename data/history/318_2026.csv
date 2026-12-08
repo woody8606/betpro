@@ -86,3 +86,6 @@ fid,ts,home_id,away_id,home,away,hg,ag,hhg,hag,hxg,axg
 1603629,1796486400,2247,3415,Apoel Nicosia,Olympiakos,1,0,1,0,-1.0,-1.0
 1603633,1796565600,3403,3424,Pafos,Krasava Ypsonas,2,0,1,0,-1.0,-1.0
 1603627,1796576400,3396,602,AEL,Apollon Limassol,1,0,1,0,-1.0,-1.0
+1603632,1796662800,3416,3408,Omonia Aradippou,Aris,0,2,0,0,-1.0,-1.0
+1603628,1796666400,2269,614,Anorthosis,AEK Larnaca,2,3,1,1,-1.0,-1.0
+1603631,1796666400,14126,3402,Omonia 29is Maiou,Omonia Nicosia,1,6,0,3,-1.0,-1.0
