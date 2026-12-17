@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-14",
- "last_draw": "2026-12-12",
+ "updated": "2026-12-17",
+ "last_draw": "2026-12-16",
  "last_nums": [
-  1,
-  12,
-  19,
-  24,
-  44,
+  5,
+  10,
+  20,
+  41,
+  45,
   48
  ],
- "last_bonus": 50,
+ "last_bonus": 36,
  "next": {
   "calde": [
    6,
@@ -18,10 +18,10 @@
    15
   ],
   "reci": [
-   39,
+   11,
    52,
-   5,
-   25
+   39,
+   7
   ],
   "intarziate": [
    43,
@@ -32,62 +32,62 @@
   "mixt": [
    6,
    22,
-   39,
+   11,
    52
   ],
   "la intamplare": [
-   32,
-   9,
-   39,
-   10
+   14,
+   34,
+   11,
+   45
   ]
  },
  "backtest": {
   "calde": {
-   "extrageri": 1246,
-   "pus": 2492.0,
+   "extrageri": 1247,
+   "pus": 2494.0,
    "primit": 1830.0,
-   "profit": -662.0,
+   "profit": -664.0,
    "rtp": 73.4,
    "h2": 14.3,
    "h3": 0.93,
    "h4": 0.1
   },
   "reci": {
-   "extrageri": 1246,
-   "pus": 2492.0,
+   "extrageri": 1247,
+   "pus": 2494.0,
    "primit": 4005.67,
-   "profit": 1513.67,
-   "rtp": 160.7,
+   "profit": 1511.67,
+   "rtp": 160.6,
    "h2": 18.4,
    "h3": 2.53,
    "h4": 0.367
   },
   "intarziate": {
-   "extrageri": 1246,
-   "pus": 2492.0,
+   "extrageri": 1247,
+   "pus": 2494.0,
    "primit": 2457.0,
-   "profit": -35.0,
-   "rtp": 98.6,
+   "profit": -37.0,
+   "rtp": 98.5,
    "h2": 18.3,
    "h3": 3.37,
    "h4": 0.0
   },
   "mixt": {
-   "extrageri": 1246,
-   "pus": 2492.0,
+   "extrageri": 1247,
+   "pus": 2494.0,
    "primit": 1260.0,
-   "profit": -1232.0,
-   "rtp": 50.6,
+   "profit": -1234.0,
+   "rtp": 50.5,
    "h2": 14.3,
    "h3": 0.73,
    "h4": 0.0
   },
   "la intamplare": {
-   "extrageri": 1246,
-   "pus": 2492.0,
+   "extrageri": 1247,
+   "pus": 2494.0,
    "primit": 2176.33,
-   "profit": -315.67,
+   "profit": -317.67,
    "rtp": 87.3,
    "h2": 14.7,
    "h3": 1.37,
@@ -95,6 +95,6 @@
   }
  },
  "test_from": "2015-01-03",
- "test_to": "2026-12-12",
- "draws": 2635
+ "test_to": "2026-12-16",
+ "draws": 2636
 }
